@@ -3,6 +3,7 @@ import { nextTick, onUnmounted, ref, watch } from 'vue'
 import { animateAurora } from '../aurora'
 import { animateTextParallax } from '../parallax'
 import { blendSectionBackgrounds, sectionBackgroundSelector } from '../section-backgrounds'
+import { sectionShift } from '../section-spacing'
 import type { WeddingVariant } from '../design/variant-types'
 import type { getCountdown } from '../invitation'
 
@@ -31,22 +32,96 @@ onUnmounted(() => {
   window.removeEventListener('resize', updateRasterScale)
 })
 
-function updateText() {
+function updateCountdown() {
   const svg = host.value?.querySelector('svg')
   if (!svg) return
   for (const text of svg.querySelectorAll<SVGTextElement>('[data-countdown]')) {
     const unit = text.dataset.countdown as keyof typeof props.countdown
     const tspan = text.querySelector('tspan')
-    if (tspan) tspan.textContent = String(props.countdown[unit]).padStart(unit === 'days' ? 3 : 2, '0')
+    const value = String(props.countdown[unit]).padStart(unit === 'days' ? 3 : 2, '0')
+    if (tspan && tspan.textContent !== value) tspan.textContent = value
   }
+}
+
+function updateGuestName() {
+  const svg = host.value?.querySelector('svg')
+  if (!svg) return
   const placeholder = svg.querySelector<SVGElement>('[data-name-placeholder]')
   const enteredName = svg.querySelector<SVGTextElement>('[data-entered-name]')
   if (placeholder) placeholder.style.visibility = props.fullName.length ? 'hidden' : ''
   if (enteredName) {
     const tspan = enteredName.querySelector('tspan')
-    if (tspan) tspan.textContent = props.fullName
+    if (tspan && tspan.textContent !== props.fullName) tspan.textContent = props.fullName
     enteredName.setAttribute('transform', `translate(${-props.nameScroll} 0)`)
   }
+}
+
+function formatCountdown(scene: Element, variant: WeddingVariant, width: number) {
+  const targets = variant.targets.filter(target => target.kind.startsWith('timer-'))
+  const bounds = targets.map(target => target.bounds)
+  const center = variant.width / 2
+  const halfWidth = Math.max(...bounds.map(([left, , digitWidth]) => Math.max(center - left, left + digitWidth - center)))
+  const digitScale = Math.min(1, (width / 2 - 16) / halfWidth)
+  const top = Math.min(...bounds.map(bounds => bounds[1]))
+  if (digitScale < 1) {
+    const transform = `translate(${center} ${top}) scale(${digitScale}) translate(${-center} ${-top})`
+    for (const part of scene.querySelectorAll('[data-countdown], [id=":"], [id=":_2"], [id=":_3"]')) {
+      part.setAttribute('transform', `${transform} ${part.getAttribute('transform') || ''}`.trim())
+    }
+  }
+
+  const { fontSize, baseline } = variant.timerLabels
+  const labelScale = variant.targets.find(target => target.kind === 'attendance')!.fontSize / fontSize
+  if (digitScale === 1 && labelScale === 1) return
+
+  // Keep the outlined labels under the fitted digits and size them like the form choices.
+  const y = top + (baseline - top) * digitScale
+  for (const { kind, bounds: [left, , digitWidth] } of targets) {
+    const label = scene.querySelector(`[id="${kind.slice(6)}"]`)
+    if (!label) continue
+    const columnCenter = left + digitWidth / 2
+    const x = center + (columnCenter - center) * digitScale
+    const transform = `translate(${x} ${y}) scale(${labelScale}) translate(${-columnCenter} ${-baseline})`
+    label.setAttribute('transform', `${transform} ${label.getAttribute('transform') || ''}`.trim())
+  }
+}
+
+function centerHeroDate(svg: SVGSVGElement, frameWidth: number) {
+  const day = svg.querySelector<SVGGraphicsElement>('[id="25"]')
+  const month = svg.querySelector<SVGGraphicsElement>('[id="07"]')
+  const heart = svg.querySelector('g[filter] > path[fill="#B2181F"]')?.closest<SVGGElement>('g')
+  if (!day || !month || !heart) return
+
+  const dayBox = day.getBBox()
+  const heartBox = heart.getBBox()
+  const monthBox = month.getBBox()
+  const center = frameWidth / 2
+  const rowCenter = dayBox.y + dayBox.height / 2
+  const gap = 21
+  const parts = [
+    { node: day, box: dayBox, x: center - heartBox.width / 2 - gap - dayBox.width / 2 },
+    { node: heart, box: heartBox, x: center },
+    { node: month, box: monthBox, x: center + heartBox.width / 2 + gap + monthBox.width / 2 },
+  ]
+  for (const { node, box, x } of parts) {
+    const dx = x - box.x - box.width / 2
+    const dy = rowCenter - box.y - box.height / 2
+    node.setAttribute('transform', `translate(${dx} ${dy})`)
+  }
+}
+
+function centerHeroNames(svg: SVGSVGElement, frameWidth: number) {
+  const nikita = svg.querySelector<SVGGraphicsElement>('[id="Nikita &"]')
+  const anna = svg.querySelector<SVGGraphicsElement>('[id="Anna"]')
+  if (!nikita || !anna) return
+
+  const first = nikita.getBBox()
+  const last = anna.getBBox()
+  const gap = Math.round(first.height * 0.4)
+  const left = (frameWidth - first.width - gap - last.width) / 2
+  const rowCenter = last.y + last.height / 2
+  nikita.setAttribute('transform', `translate(${left - first.x} ${rowCenter - first.y - first.height / 2})`)
+  anna.setAttribute('transform', `translate(${left + first.width + gap - last.x} 0)`)
 }
 
 watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
@@ -64,9 +139,14 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   const svg = doc.documentElement
   svg.setAttribute('aria-hidden', 'true')
   svg.setAttribute('data-rendered-frame', String(variant.frame))
+  const height = variant.height + sectionShift(variant, variant.height)
+  svg.setAttribute('width', String(props.canvasWidth))
+  svg.setAttribute('height', String(height))
+  svg.setAttribute('viewBox', `0 0 ${props.canvasWidth} ${height}`)
   const ratio = props.canvasWidth / variant.width
   const scene = Array.from(svg.children).find(node => node.localName === 'g')!
   const defs = svg.querySelector('defs')!
+  formatCountdown(scene, variant, props.canvasWidth)
 
   // The name is dynamic SVG text at Figma's exact baseline. A real HTML input
   // supplies keyboard, selection, autocomplete and form validation.
@@ -99,8 +179,6 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   }
 
   if (ratio !== 1) {
-    svg.setAttribute('width', String(props.canvasWidth))
-    svg.setAttribute('viewBox', `0 0 ${props.canvasWidth} ${variant.height}`)
     const clipId = scene.getAttribute('clip-path')?.match(/url\(#(.+)\)/)?.[1]
     const sceneClip = Array.from(defs.querySelectorAll('clipPath')).find(node => node.id === clipId)
     sceneClip?.querySelector('rect')?.setAttribute('width', String(props.canvasWidth))
@@ -153,7 +231,7 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   for (const layer of variant.layers.filter(layer => layer.background)) {
     const rect = svg.querySelector(`rect[data-variant-layer="${layer.index}"]`)
     if (!rect) continue
-    const flatSection = rect.id === 'Rectangle 58' || rect.id === 'Rectangle 59'
+    const flatSection = rect.id === 'Rectangle 58'
     const gradient = /url\(#paint/.test(rect.getAttribute('fill') || '')
     if (!flatSection && !gradient) continue
     if (fractionalScale || flatSection || rect.id === 'Rectangle 49') {
@@ -168,11 +246,16 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   markup.value = new XMLSerializer().serializeToString(svg)
   await nextTick()
   if (version !== renderVersion) return
-  updateText()
-  stopAurora = animateAurora(host.value!.querySelector('svg')!)
-  stopParallax = animateTextParallax(host.value!.querySelector('svg')!, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant)
+  updateCountdown()
+  updateGuestName()
+  const renderedSvg = host.value!.querySelector('svg')!
+  centerHeroDate(renderedSvg, variant.width)
+  centerHeroNames(renderedSvg, variant.width)
+  stopAurora = animateAurora(renderedSvg)
+  stopParallax = animateTextParallax(renderedSvg, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant)
 }, { immediate: true })
-watch([() => props.countdown, () => props.fullName, () => props.nameScroll], updateText, { flush: 'post' })
+watch(() => props.countdown, updateCountdown, { flush: 'post' })
+watch([() => props.fullName, () => props.nameScroll], updateGuestName, { flush: 'post' })
 </script>
 
 <template><div ref="host" class="variant-artwork" v-html="markup"></div></template>

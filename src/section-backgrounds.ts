@@ -1,7 +1,9 @@
 import type { WeddingVariant } from './design/variant-types'
+import { curtainTrim, sectionShift } from './section-spacing'
 
 const ns = 'http://www.w3.org/2000/svg'
 const heroSelector = 'rect[id*="12_27_59"]'
+const dateCurtainSelector = 'rect[id*="13_20_55"]'
 const giftsCurtainSelector = 'rect[id*="16_37_30"][transform]'
 const timerCurtainSelector = 'rect[id$="16_37_30 2"]'
 const portraitSelector = 'rect[id="Group 424 1"], rect[id="Group 461 1"], rect[id="5656 1"]'
@@ -10,7 +12,7 @@ const seamColor = '#290201'
 const overlap = 2
 
 const curtainFades = [
-  { selector: 'rect[id*="13_20_55"]', id: 'date-curtain-fade', topColor: heroSeamColor, bottomColor: '#fde2e1' },
+  { selector: dateCurtainSelector, id: 'date-curtain-fade', topColor: heroSeamColor, bottomColor: '#fde2e1' },
   { selector: 'rect[id$="16_37_30 1"]', id: 'dress-curtain-fade', topColor: '#fd9999', bottomColor: seamColor },
   { selector: timerCurtainSelector, id: 'timer-curtain-fade', topColor: '#fc9b9c', bottomColor: seamColor },
 ]
@@ -38,8 +40,8 @@ function gradient(defs: Element, id: string, attributes: Record<string, string |
   return `url(#${id})`
 }
 
-function backgroundLayer(scene: Element, rect: SVGRectElement) {
-  return rect.parentElement === scene ? rect : rect.parentElement!
+function sceneLayer(scene: Element, node: Element) {
+  return node.parentElement === scene ? node : node.parentElement!
 }
 
 function blendCurtain(defs: Element, after: Element, { id, width, top, bottom, topColor, bottomColor }: CurtainFade) {
@@ -49,9 +51,37 @@ function blendCurtain(defs: Element, after: Element, { id, width, top, bottom, t
     [0.96, bottomColor, 0.96], [0.99, bottomColor], [1, bottomColor],
   ])
   // Place the fade above both the static curtain and its displaced copy.
-  after.after(element(defs.ownerDocument, 'rect', {
+  const fade = element(defs.ownerDocument, 'rect', {
     y: top - overlap, width, height: bottom - top + 2 * overlap, fill,
-  }))
+  })
+  after.after(fade)
+  return fade
+}
+
+function compactSections(scene: Element, variant: WeddingVariant, fades: Map<number, SVGRectElement>) {
+  for (const node of scene.querySelectorAll<SVGElement>('[data-variant-layer]')) {
+    const index = Number(node.dataset.variantLayer)
+    const curtain = variant.curtains.find(curtain => curtain.index === index)
+    const shift = sectionShift(variant, curtain?.top ?? variant.layers[index]!.centerY)
+    if (!curtain && !shift) continue
+
+    let transform = `translate(0 ${shift})`
+    if (curtain) {
+      const { top, height } = curtain
+      const scale = (height - curtainTrim(height)) / height
+      transform = `translate(0 ${top + shift}) scale(1 ${scale}) translate(0 ${-top})`
+      fades.get(index)?.setAttribute('transform', transform)
+    }
+
+    const layer = sceneLayer(scene, node)
+    if (layer === node) {
+      const wrapper = element(scene.ownerDocument, 'g', { transform })
+      node.before(wrapper)
+      wrapper.append(node)
+    } else {
+      layer.setAttribute('transform', `${transform} ${layer.getAttribute('transform')}`)
+    }
+  }
 }
 
 function imageMask(defs: Element, id: string, x2: number, y2: number, stops: GradientStop[]) {
@@ -63,19 +93,20 @@ function imageMask(defs: Element, id: string, x2: number, y2: number, stops: Gra
   return `url(#${id})`
 }
 
-function patternImage(defs: Element, rect: SVGRectElement) {
-  const doc = defs.ownerDocument
+export function patternImage(rect: SVGRectElement) {
+  const doc = rect.ownerDocument
   const patternId = rect.getAttribute('fill')?.match(/^url\(#(.+)\)$/)?.[1]
-  const use = patternId && doc.getElementById(patternId)?.querySelector<SVGUseElement>('use')
+  const pattern = patternId ? doc.getElementById(patternId) : null
+  const use = pattern?.querySelector<SVGUseElement>('use')
   const imageId = use && (use.getAttribute('href') || use.getAttribute('xlink:href'))?.slice(1)
   const source = imageId && doc.getElementById(imageId)
   const href = source && (source.getAttribute('href') || source.getAttribute('xlink:href'))
-  if (!use || !source || !href) return
-  return { use, href, width: Number(source.getAttribute('width')), height: Number(source.getAttribute('height')) }
+  if (!pattern || !use || !source || !href) return
+  return { pattern, use, href, width: Number(source.getAttribute('width')), height: Number(source.getAttribute('height')) }
 }
 
 function coverHero(scene: Element, defs: Element, hero: SVGRectElement, width: number, frameWidth: number) {
-  const source = patternImage(defs, hero)
+  const source = patternImage(hero)
   const transform = source?.use.transform.baseVal.consolidate()?.matrix
   if (!source || !transform) return
 
@@ -102,14 +133,30 @@ function coverHero(scene: Element, defs: Element, hero: SVGRectElement, width: n
   const clip = element(doc, 'clipPath', { id: 'hero-photo-clip' })
   clip.append(element(doc, 'rect', { width, height: bottom + overlap }))
   defs.append(clip)
-  backgroundLayer(scene, hero).replaceWith(element(doc, 'image', {
+  sceneLayer(scene, hero).replaceWith(element(doc, 'image', {
     id: hero.id, 'data-variant-layer': hero.dataset.variantLayer!,
     href: source.href, x, y, width: imageWidth, height: imageHeight, 'clip-path': 'url(#hero-photo-clip)',
   }))
 }
 
+function extendHeroShade(scene: Element, curtainTop: number) {
+  const shade = scene.querySelector('rect[id="Rectangle 20"]')
+  const gradientId = shade?.getAttribute('fill')?.match(/^url\(#(.+)\)$/)?.[1]
+  const lastStop = gradientId && scene.ownerDocument.getElementById(gradientId)?.lastElementChild
+  if (!shade || !lastStop) return
+
+  // The shade becomes opaque before the photo ends and continues to the curtain.
+  lastStop.setAttribute('offset', '0.97')
+  lastStop.setAttribute('stop-color', heroSeamColor)
+  lastStop.removeAttribute('stop-opacity')
+  shade.setAttribute('height', String(curtainTop - Number(shade.getAttribute('y')) + overlap))
+
+  const intro = scene.querySelector<SVGRectElement>('rect[id="Rectangle 59"]')
+  if (intro) sceneLayer(scene, intro).remove()
+}
+
 function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, width: number, top: number, height: number) {
-  const source = patternImage(defs, portrait)
+  const source = patternImage(portrait)
   if (!source) return
 
   const doc = defs.ownerDocument
@@ -139,20 +186,23 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
     href: source.href, x: (width - imageWidth) / 2, y: imageTop, width: imageWidth, height: imageHeight, mask: verticalMask,
   }))
   layer.append(element(doc, 'rect', { y: top - overlap, width, height: height + 2 * overlap, fill }), imageGroup)
-  backgroundLayer(scene, portrait).replaceWith(layer)
+  sceneLayer(scene, portrait).replaceWith(layer)
 }
 
 export function blendSectionBackgrounds(scene: Element, defs: Element, width: number, variant: WeddingVariant) {
   const hero = scene.querySelector<SVGRectElement>(heroSelector)
   if (hero) coverHero(scene, defs, hero, width, variant.width)
-  scene.querySelector('rect[id="Rectangle 59"]')?.setAttribute('fill', heroSeamColor)
+  const dateCurtain = scene.querySelector(dateCurtainSelector)
+  if (dateCurtain) extendHeroShade(scene, Number(dateCurtain.getAttribute('y')))
 
+  const fades = new Map<number, SVGRectElement>()
   for (const fade of curtainFades) {
     const curtain = scene.querySelector<SVGRectElement>(fade.selector)
     if (!curtain) continue
     const top = Number(curtain.getAttribute('y'))
     const bottom = top + Number(curtain.getAttribute('height'))
-    blendCurtain(defs, backgroundLayer(scene, curtain), { ...fade, width, top, bottom })
+    const overlay = blendCurtain(defs, sceneLayer(scene, curtain), { ...fade, width, top, bottom })
+    fades.set(Number(curtain.dataset.variantLayer), overlay)
   }
 
   const giftsCurtain = scene.querySelector<SVGRectElement>(giftsCurtainSelector)
@@ -163,9 +213,10 @@ export function blendSectionBackgrounds(scene: Element, defs: Element, width: nu
     const bottom = Number(giftsCurtain.getAttribute('y'))
     const giftsBottom = Number(gifts.getAttribute('y')) + Number(gifts.getAttribute('height'))
     const top = Math.max(giftsBottom, bottom - Number(giftsCurtain.getAttribute('height')))
-    blendCurtain(defs, backgroundLayer(scene, gifts), {
+    const overlay = blendCurtain(defs, sceneLayer(scene, gifts), {
       id: 'gifts-curtain-fade', width, top, bottom, topColor: gifts.getAttribute('fill')!, bottomColor: '#fda2a1',
     })
+    fades.set(Number(giftsCurtain.dataset.variantLayer), overlay)
   }
 
   const timerCurtain = scene.querySelector<SVGRectElement>(timerCurtainSelector)
@@ -174,4 +225,5 @@ export function blendSectionBackgrounds(scene: Element, defs: Element, width: nu
     const top = Number(timerCurtain.getAttribute('y')) + Number(timerCurtain.getAttribute('height'))
     fitPortrait(scene, defs, portrait, width, top, variant.height - top)
   }
+  compactSections(scene, variant, fades)
 }

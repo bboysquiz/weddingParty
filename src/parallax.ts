@@ -1,4 +1,5 @@
 import type { WeddingVariant } from './design/variant-types'
+import { sectionShift } from './section-spacing'
 
 const ns = 'http://www.w3.org/2000/svg'
 const maxOffset = 64
@@ -9,11 +10,19 @@ const smoothing = 12
 export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, variant: WeddingVariant) {
   const scale = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width
   const canvasTop = canvas.getBoundingClientRect().top
+  let pageTop = canvasTop + window.scrollY
   const formTargets = variant.targets.filter(target => ['name', 'attendance', 'submit'].includes(target.kind))
-  const formTop = Math.min(...formTargets.map(target => target.bounds[1]))
-  const formBottom = Math.max(...formTargets.map(target => target.bounds[1] + target.bounds[3]))
+  const formBounds = formTargets.map(({ bounds: [, y, , height] }) => {
+    const top = y + sectionShift(variant, y + height / 2)
+    return { top, bottom: top + height }
+  })
+  const formTop = Math.min(...formBounds.map(bounds => bounds.top))
+  const formBottom = Math.max(...formBounds.map(bounds => bounds.bottom))
   const timerTargets = variant.targets.filter(target => target.kind.startsWith('timer-'))
-  const timerAnchor = timerTargets.reduce((sum, target) => sum + target.bounds[1] + target.bounds[3] / 2, 0) / timerTargets.length
+  const timerAnchor = timerTargets.reduce((sum, { bounds: [, y, , height] }) => {
+    const center = y + height / 2
+    return sum + center + sectionShift(variant, center)
+  }, 0) / timerTargets.length
   const layers = variant.layers.filter(layer => !layer.background).map(layer => {
     const node = svg.querySelector<SVGGraphicsElement>(`[data-variant-layer="${layer.index}"]`)!
     // An empty editable SVG text has a zero-origin bounding box. Measure the
@@ -25,10 +34,12 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
     if (node.hasAttribute('data-countdown') || node.querySelector('[data-countdown]') || /^(days|hours|minutes|seconds|:\w*)$/.test(node.id)) anchor = timerAnchor
     const wrapper = document.createElementNS(ns, 'g')
     wrapper.dataset.parallaxLayer = String(layer.index)
+    return { node, wrapper, anchor, current: 0, applied: '', controls: [] as HTMLElement[] }
+  })
+  for (const { node, wrapper } of layers) {
     node.before(wrapper)
     wrapper.append(node)
-    return { node, wrapper, anchor, current: 0, controls: [] as HTMLElement[] }
-  })
+  }
   for (const control of canvas.querySelectorAll<HTMLElement>('[data-parallax-target]')) {
     const artwork = svg.querySelector(`[id="${CSS.escape(control.dataset.parallaxTarget!)}"]`)
     const wrapper = artwork?.closest('[data-parallax-layer]')
@@ -40,7 +51,7 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
   let previousTime = 0
   function paint(now: number, immediate = false) {
     frame = 0
-    const top = canvas.getBoundingClientRect().top
+    const top = pageTop - window.scrollY
     const viewportCenter = window.innerHeight / 2
     const travel = viewportCenter + 200 * scale
     const elapsed = previousTime ? Math.min((now - previousTime) / 1000, 0.1) : 1 / 60
@@ -55,6 +66,8 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
       if (Math.abs(target - layer.current) < 0.01) layer.current = target
       else moving = true
       const offset = layer.current.toFixed(3)
+      if (offset === layer.applied) continue
+      layer.applied = offset
       layer.wrapper.setAttribute('transform', `translate(0 ${offset})`)
       for (const control of layer.controls) control.style.transform = `translateY(${offset}px)`
     }
@@ -63,6 +76,10 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
   }
   function schedule() {
     if (!frame && !document.hidden) frame = requestAnimationFrame(paint)
+  }
+  function resize() {
+    pageTop = canvas.getBoundingClientRect().top + window.scrollY
+    schedule()
   }
   function changeMotion() {
     cancelAnimationFrame(frame)
@@ -76,7 +93,7 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
     } else schedule()
   }
   window.addEventListener('scroll', schedule, { passive: true })
-  window.addEventListener('resize', schedule)
+  window.addEventListener('resize', resize)
   document.addEventListener('visibilitychange', changeVisibility)
   reducedMotion.addEventListener('change', changeMotion)
   paint(performance.now(), true)
@@ -84,7 +101,7 @@ export function animateTextParallax(svg: SVGSVGElement, canvas: HTMLElement, var
   return () => {
     cancelAnimationFrame(frame)
     window.removeEventListener('scroll', schedule)
-    window.removeEventListener('resize', schedule)
+    window.removeEventListener('resize', resize)
     document.removeEventListener('visibilitychange', changeVisibility)
     reducedMotion.removeEventListener('change', changeMotion)
     for (const layer of layers) {

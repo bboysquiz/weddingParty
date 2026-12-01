@@ -72,10 +72,28 @@ for (const [frame, minWidth] of definitions) {
   write(path.join(root, 'public', svg.slice(1)), serializer.serializeToString(outlined))
   write(path.join(root, 'design/current-references', `frame-${frame}.svg`), serializer.serializeToString(plain))
   const measured = measurements.find(v => v.frame === frame)
-  variants.push({ frame, minWidth, width, height, svg,
+  const daysLabel = original.get('days')
+  const timerLabels = {
+    fontSize: Number(daysLabel.getAttribute('font-size')),
+    baseline: Number(daysLabel.getElementsByTagName('tspan')[0].getAttribute('y')),
+  }
+  const gifts = layers.find(layer => layer.id === 'Rectangle 58')?.attributes
+  const giftsBottom = gifts ? Number(gifts.y) + Number(gifts.height) : 0
+  const curtains = layers.flatMap(({ index, id, tag, attributes }) => {
+    const bounds = measured?.layers[index]
+    if (!bounds || tag !== 'rect' || !/16_37_30|13_20_55/.test(id || '')) return []
+    const [, y, , height] = bounds
+    // The flipped curtain can start behind the gifts block.
+    const top = Math.round(attributes.transform ? Math.max(y, giftsBottom) : y)
+    return [{ index, top, height: Math.round(y + height) - top }]
+  }).sort((first, second) => first.top - second.top)
+  variants.push({ frame, minWidth, width, height, svg, timerLabels, curtains,
     targets: targets.map(t => ({ ...t, ...measured?.targets.find(m => m.id === t.id),
       originalText: t.kind === 'name' ? t.originalText : undefined })),
-    layers: layers.map(({ index, tag }) => ({ index, background: tag === 'rect' })),
+    layers: layers.map(({ index, tag }) => {
+      const [, y, , height] = measured?.layers[index] ?? [0, 0, 0, 0]
+      return { index, background: tag === 'rect', centerY: Math.round(y + height / 2) }
+    }),
   })
   inventory.push({ frame, width, height, texts: textInventory, layers })
 }

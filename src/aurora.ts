@@ -1,140 +1,161 @@
+import { patternImage } from './section-backgrounds'
+
 const ns = 'http://www.w3.org/2000/svg'
-const deformationMultiplier = 2
-const deformationPasses = Math.ceil(deformationMultiplier)
 
-function element<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<string, string>) {
-  const node = document.createElementNS(ns, tag)
-  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value)
-  return node
-}
+function createCurtain(rect: SVGRectElement, index: number, viewport: DOMRect) {
+  const source = patternImage(rect)
+  const matrix = source?.use.transform.baseVal.consolidate()?.matrix
+  if (!source || !matrix) return
 
-// A one-dimensional field moves each curtain column coherently. Displacement
-// returns to zero at both seams. The original supplies only the protected edges
-// underneath the opaque animated body, avoiding subpixel filter seams.
-export function animateAurora(svg: SVGSVGElement) {
-  const defs = svg.querySelector('defs')!
-  const definitions: SVGElement[] = []
-  const regions = Array.from(svg.querySelectorAll<SVGRectElement>('rect[data-variant-layer]'))
-    .filter(rect => /16_37_30|13_20_55/.test(rect.id))
-    .map((rect, index) => {
-      const id = `aurora-${svg.dataset.renderedFrame}-${index}`
-      const filter = element('filter', {
-        id, x: '-25%', y: '-15%', width: '150%', height: '130%',
-        'color-interpolation-filters': 'sRGB',
-      })
-      const noise = element('feTurbulence', {
-        type: 'fractalNoise', baseFrequency: '0.003 0',
-        numOctaves: '1', seed: String(11 + index * 7), result: 'noise',
-      })
-      const offset = element('feOffset', { in: 'noise', dx: '0', dy: '0', result: 'moving-noise' })
-      // Turbulence also generates alpha noise. Make the scalar field opaque
-      // before arithmetic, otherwise unpremultiplication changes its values.
-      const opaqueNoise = element('feColorMatrix', {
-        in: 'moving-noise', type: 'matrix', result: 'opaque-noise',
-        values: '1 0 0 0 0  0 0.82 0 0 0.09  0 0 1 0 0  0 0 0 0 1',
-      })
-      // This is an internal scalar field, never displayed as artwork. Its
-      // triangular envelope anchors the top and bottom of the existing image.
-      const envelopeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="512"><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="black"/><stop offset=".130769" stop-color="black"/><stop offset=".5" stop-color="white"/><stop offset=".869231" stop-color="black"/><stop offset="1" stop-color="black"/></linearGradient></defs><rect width="1" height="512" fill="url(#fade)"/></svg>'
-      const x = Number(rect.getAttribute('x'))
-      const y = Number(rect.getAttribute('y'))
-      const width = Number(rect.getAttribute('width'))
-      const height = Number(rect.getAttribute('height'))
-      const envelope = element('feImage', {
-        href: `data:image/svg+xml,${encodeURIComponent(envelopeSvg)}`,
-        x: String(x - width * 0.25), y: String(y - height * 0.15),
-        width: String(width * 1.5), height: String(height * 1.3),
-        preserveAspectRatio: 'none', result: 'envelope',
-      })
-      // (noise - 0.5) * envelope + 0.5: neutral at the seams, moving inside.
-      const anchored = element('feComposite', {
-        in: 'opaque-noise', in2: 'envelope', operator: 'arithmetic',
-        k1: '1', k2: '0', k3: '-0.5', k4: '0.5', result: 'anchored-noise',
-      })
-      // A neutral red channel preserves horizontal texture coordinates.
-      const vertical = element('feColorMatrix', {
-        in: 'anchored-noise', type: 'matrix', result: 'vertical-wave',
-        values: '0 0 0 0 0.5  0 1 0 0 0  0 0 0 0 0.5  0 0 0 0 1',
-      })
-      const displacements = Array.from({ length: deformationPasses }, (_, pass) => element('feDisplacementMap', {
-        in: pass ? `wave-pass-${pass}` : 'SourceGraphic', in2: 'vertical-wave', scale: '0',
-        xChannelSelector: 'R', yChannelSelector: 'G', result: `wave-pass-${pass + 1}`,
-      }))
-      filter.append(noise, offset, opaqueNoise, envelope, anchored, vertical, ...displacements)
-      const clip = element('clipPath', { id: `${id}-clip`, clipPathUnits: 'userSpaceOnUse' })
-      const shape = rect.cloneNode() as SVGRectElement
-      shape.removeAttribute('id')
-      shape.removeAttribute('data-variant-layer')
-      shape.removeAttribute('fill')
-      const edgeInset = Math.min(4, height * 0.02)
-      shape.setAttribute('y', String(y + edgeInset))
-      shape.setAttribute('height', String(height - edgeInset * 2))
-      clip.appendChild(shape)
-      definitions.push(filter, clip)
-      defs.append(filter, clip)
+  const bounds = rect.getBoundingClientRect()
+  const visibleLeft = Math.max(bounds.left, viewport.left)
+  const visibleRight = Math.min(bounds.right, viewport.right)
+  const visibleWidth = visibleRight - visibleLeft
+  if (visibleWidth <= 0 || bounds.height <= 0) return
 
-      const group = element('g', {
-        'data-aurora-region': String(index), 'data-aurora-active': 'false',
-        'clip-path': `url(#${id}-clip)`,
-        'pointer-events': 'none',
-      })
-      const moving = rect.cloneNode() as SVGRectElement
-      moving.removeAttribute('id')
-      moving.removeAttribute('data-variant-layer')
-      moving.setAttribute('filter', `url(#${id})`)
-      group.appendChild(moving)
-      rect.after(group)
-      return { rect, group, offset, opaqueNoise, displacements, index, visible: false,
-        originalVisibility: rect.style.visibility,
-        maxAmplitude: Number(rect.getAttribute('height')) * 0.9,
-        amplitude: Math.min(258, Number(rect.getAttribute('height')) * 0.71) }
-    })
+  // Some mobile frames use a texture wider than the viewport.
+  const flipped = rect.transform.baseVal.numberOfItems > 0 && rect.transform.baseVal.getItem(0).matrix.a < 0
+  const start = (flipped ? bounds.right - visibleRight : visibleLeft - bounds.left) / bounds.width
+  const fraction = visibleWidth / bounds.width
+  const designWidth = rect.width.baseVal.value
+  // The textures are already soft. A bounded raster keeps the drawing cost
+  // stable on high-DPI phones and ultrawide screens.
+  const pixelRatio = Math.min(window.devicePixelRatio, 1, 1152 / visibleWidth, 384 / bounds.height)
+  const width = Math.max(1, Math.round(visibleWidth * pixelRatio))
+  const height = Math.max(2, Math.round(bounds.height * pixelRatio))
+  const canvas = document.createElement('canvas')
+  canvas.width = width
+  canvas.height = height
+  canvas.style.cssText = 'display:block;width:100%;height:100%'
+  const context = canvas.getContext('2d')
+  if (!context) return
 
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-  let frame = 0
-  function updateMotion(now: number) {
-    // One continuous clock for every transition, including after scrolling or
-    // rebuilding the SVG at another screen width. Never restart from zero.
-    const t = now / 1000
-    for (const region of regions) {
-      if (!region.visible) continue
-      const phase = region.index * 1.7
-      const dx = Math.sin(t / 0.8 + phase) * 64 + Math.sin(t / 1.7 + phase * 0.7) * 24
-      const dy = Math.cos(t / 0.8 + phase) * 24 + Math.sin(t / 1.5 + phase) * 10
-      region.offset.setAttribute('dx', dx.toFixed(2))
-      // Move the whole column vertically without introducing variation in y.
-      const bias = (0.09 + dy / 425).toFixed(5)
-      region.opaqueNoise.setAttribute('values', `1 0 0 0 0  0 0.82 0 0 ${bias}  0 0 1 0 0  0 0 0 0 1`)
-      // Compose bounded deformations to increase strength without folding the
-      // texture. Each pass and their composition preserve vertical pixel order.
-      const perPass = region.amplitude * deformationMultiplier / deformationPasses
-      const strength = Math.min(perPass, region.maxAmplitude) * (0.88 + Math.sin(t / 3.7 + phase) * 0.12)
-      for (const displacement of region.displacements) displacement.setAttribute('scale', strength.toFixed(2))
+  const overlay = document.createElementNS(ns, 'foreignObject')
+  for (const attribute of ['y', 'height', 'transform']) {
+    const value = rect.getAttribute(attribute)
+    if (value !== null) overlay.setAttribute(attribute, value)
+  }
+  overlay.setAttribute('x', String(rect.x.baseVal.value + start * designWidth))
+  overlay.setAttribute('width', String(fraction * designWidth))
+  overlay.dataset.auroraRegion = String(index)
+  overlay.dataset.auroraActive = 'false'
+  overlay.style.display = 'none'
+  overlay.append(canvas)
+  rect.after(overlay)
+
+  const middle = Math.round(height / 2)
+  const strength = Math.min(0.17, 72 / rect.height.baseVal.value) * height
+  const count = Math.min(88, Math.ceil(width / 7))
+  const strips = Array.from({ length: count }, (_, column) => {
+    const left = Math.round(column * width / count)
+    const right = Math.round((column + 1) * width / count)
+    const position = (start + (left + right) * fraction / (2 * width)) * designWidth
+    return { left, width: right - left, position }
+  })
+  const phase = index * 1.7
+  const imageX = (Number(source.pattern.getAttribute('x')) + matrix.e - start) * width / fraction
+  const imageY = (Number(source.pattern.getAttribute('y')) + matrix.f) * height
+  const imageWidth = source.width * matrix.a * width / fraction
+  const imageHeight = source.height * matrix.d * height
+  let texture: HTMLCanvasElement | undefined
+
+  function prepare(image: HTMLImageElement) {
+    const bitmap = document.createElement('canvas')
+    bitmap.width = width
+    bitmap.height = height
+    const buffer = bitmap.getContext('2d')
+    if (!buffer) return false
+    buffer.drawImage(image, imageX, imageY, imageWidth, imageHeight)
+    texture = bitmap
+    return true
+  }
+
+  const draw = (now: number) => {
+    if (!texture) return
+
+    const time = now / 1000
+    const slide = Math.sin(time / 0.8 + phase) * 64 + Math.sin(time / 1.7 + phase * 0.7) * 24
+    const lift = 0.18 * Math.sin(time * 1.32 + phase)
+    context.clearRect(0, 0, width, height)
+    for (const strip of strips) {
+      const bend = 0.48 * Math.sin((strip.position + slide) * 0.012 + phase)
+        + 0.34 * Math.sin((strip.position - slide * 0.65) * 0.0068 - time * 0.85 + phase) + lift
+      const split = Math.min(height - 1, Math.max(1, middle + Math.round(strength * bend)))
+      // Move each column as a unit, keeping both edges pinned to the fades.
+      context.drawImage(texture, strip.left, 0, strip.width, middle, strip.left, 0, strip.width, split)
+      context.drawImage(texture, strip.left, middle, strip.width, height - middle, strip.left, split, strip.width, height - split)
     }
   }
+
+  function dispose() {
+    overlay.remove()
+    canvas.width = 0
+    if (texture) texture.width = 0
+  }
+
+  return { rect, overlay, href: source.href, prepare, draw, dispose, visible: false, loading: false, ready: false, active: false }
+}
+
+export function animateAurora(svg: SVGSVGElement) {
+  const viewport = svg.getBoundingClientRect()
+  const regions = Array.from(svg.querySelectorAll<SVGRectElement>('rect[data-variant-layer]'))
+    .filter(rect => /16_37_30|13_20_55/.test(rect.id))
+    .map((rect, index) => createCurtain(rect, index, viewport))
+    .filter(region => region !== undefined)
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+  const images = new Map<string, Promise<HTMLImageElement | null>>()
+  let frame = 0
+  let stopped = false
+
+  function loadImage(href: string) {
+    let loading = images.get(href)
+    if (!loading) {
+      const image = new Image()
+      image.src = href
+      loading = image.decode().then(() => image, () => null).finally(() => images.delete(href))
+      images.set(href, loading)
+    }
+    return loading
+  }
+
   function tick(now: number) {
-    frame = 0
-    updateMotion(now)
+    for (const region of regions) {
+      if (region.active) region.draw(now)
+    }
     frame = requestAnimationFrame(tick)
   }
+
   function sync() {
+    if (stopped) return
     const enabled = !reducedMotion.matches && !document.hidden
     let running = false
     for (const region of regions) {
-      const active = enabled && region.visible
-      region.rect.style.visibility = region.originalVisibility
-      region.group.style.display = active ? '' : 'none'
-      region.group.dataset.auroraActive = String(active)
+      const visible = enabled && region.visible
+      if (visible && !region.loading) {
+        region.loading = true
+        void loadImage(region.href).then(image => {
+          if (!image || stopped) return
+          region.ready = region.prepare(image)
+          sync()
+        })
+      }
+
+      const active = visible && region.ready
+      if (region.active !== active) {
+        if (active) region.draw(performance.now())
+        region.active = active
+        region.overlay.style.display = active ? '' : 'none'
+        region.overlay.dataset.auroraActive = String(active)
+      }
       running ||= active
     }
-    if (running && !frame) {
-      updateMotion(performance.now())
-      frame = requestAnimationFrame(tick)
-    } else if (!running && frame) {
+    if (running && !frame) frame = requestAnimationFrame(tick)
+    else if (!running && frame) {
       cancelAnimationFrame(frame)
       frame = 0
     }
   }
+
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       const region = regions.find(item => item.rect === entry.target)!
@@ -145,17 +166,14 @@ export function animateAurora(svg: SVGSVGElement) {
   for (const region of regions) observer.observe(region.rect)
   reducedMotion.addEventListener('change', sync)
   document.addEventListener('visibilitychange', sync)
-  sync()
 
   return () => {
+    stopped = true
     cancelAnimationFrame(frame)
     observer.disconnect()
     reducedMotion.removeEventListener('change', sync)
     document.removeEventListener('visibilitychange', sync)
-    for (const region of regions) {
-      region.rect.style.visibility = region.originalVisibility
-      region.group.remove()
-    }
-    for (const definition of definitions) definition.remove()
+    for (const region of regions) region.dispose()
+    images.clear()
   }
 }

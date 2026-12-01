@@ -4,6 +4,7 @@ import VariantArtwork from './VariantArtwork.vue'
 import exportedVariants from '../design/variants.json'
 import type { Bounds, DesignTarget, WeddingVariant } from '../design/variant-types'
 import { getCountdown, sendRsvp, type RsvpReply } from '../invitation'
+import { sectionShift } from '../section-spacing'
 
 const variants = exportedVariants as unknown as WeddingVariant[]
 const viewportWidth = ref(window.innerWidth)
@@ -11,6 +12,7 @@ const availableWidth = ref(document.documentElement.clientWidth)
 const variant = computed(() => [...variants].reverse().find(item => viewportWidth.value >= item.minWidth) || variants[0]!)
 const scale = computed(() => Math.min(1, availableWidth.value / 320))
 const canvasWidth = computed(() => availableWidth.value / scale.value)
+const canvasHeight = computed(() => variant.value.height + sectionShift(variant.value, variant.value.height))
 const contentOffset = computed(() => (canvasWidth.value - variant.value.width) / 2)
 const fullName = ref('')
 const attendance = ref('')
@@ -47,8 +49,9 @@ const nameTarget = computed(() => target('name'))
 const submitTarget = computed(() => target('submit'))
 const options = computed(() => variant.value.targets.filter(item => item.kind === 'attendance'))
 const contacts = computed(() => variant.value.targets.filter(item => item.kind === 'telegram'))
-function position(bounds: Bounds) {
-  return { left: `${bounds[0] + contentOffset.value}px`, top: `${bounds[1]}px`, width: `${bounds[2]}px`, height: `${bounds[3]}px` }
+function position([x, y, width, height]: Bounds) {
+  const top = y + sectionShift(variant.value, y + height / 2)
+  return { left: `${x + contentOffset.value}px`, top: `${top}px`, width: `${width}px`, height: `${height}px` }
 }
 const nameStyle = computed(() => {
   const item = nameTarget.value
@@ -59,8 +62,9 @@ const nameStyle = computed(() => {
 const replyMessageStyle = computed(() => {
   const [x, y, width, height] = submitTarget.value.bounds
   const messageWidth = Math.min(440, canvasWidth.value - 32)
+  const shift = sectionShift(variant.value, y + height / 2)
   return {
-    top: `${y + height + 12}px`,
+    top: `${y + height + 12 + shift}px`,
     left: `${x + contentOffset.value + (width - messageWidth) / 2}px`,
     width: `${messageWidth}px`,
   }
@@ -101,8 +105,8 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 </script>
 
 <template>
-  <div class="wedding-viewport" :style="{ height: `${variant.height * scale}px` }">
-    <main class="wedding-canvas" :data-frame="variant.frame" :style="{ width: `${canvasWidth}px`, height: `${variant.height}px`, transform: `scale(${scale})` }" aria-label="Свадьба Никиты и Анны">
+  <div class="wedding-viewport" :style="{ height: `${canvasHeight * scale}px` }">
+    <main class="wedding-canvas" :data-frame="variant.frame" :style="{ width: `${canvasWidth}px`, height: `${canvasHeight}px`, transform: `scale(${scale})` }" aria-label="Свадьба Никиты и Анны">
       <VariantArtwork :variant="variant" :canvas-width="canvasWidth" :countdown="countdown" :full-name="fullName" :name-scroll="nameScroll" />
       <h1 class="sr-only">Wedding party — Nikita &amp; Anna</h1>
       <div class="sr-only">

@@ -5,6 +5,32 @@
     "width": 373,
     "height": 4816,
     "svg": "/figma/variants/frame-291.svg",
+    "timerLabels": {
+      "fontSize": 14,
+      "baseline": 4759.67
+    },
+    "curtains": [
+      {
+        "index": 20,
+        "top": 679,
+        "height": 372
+      },
+      {
+        "index": 10,
+        "top": 1567,
+        "height": 360
+      },
+      {
+        "index": 4,
+        "top": 2906,
+        "height": 339
+      },
+      {
+        "index": 11,
+        "top": 4026,
+        "height": 315
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -217,179 +243,223 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 2408
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 340
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 340
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 418
       },
       {
         "index": 4,
-        "background": true
+        "background": true,
+        "centerY": 3076
       },
       {
         "index": 5,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 7,
-        "background": false
+        "background": false,
+        "centerY": 273
       },
       {
         "index": 8,
-        "background": true
+        "background": true,
+        "centerY": 2306
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 1309
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 1747
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 4184
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 2306
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 4579
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 3635
       },
       {
         "index": 15,
-        "background": false
+        "background": false,
+        "centerY": 2152
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 1954
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 1278
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 1586
       },
       {
         "index": 20,
-        "background": true
+        "background": true,
+        "centerY": 865
       },
       {
         "index": 21,
-        "background": true
+        "background": true,
+        "centerY": 2796
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 2786
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 980
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 1093
       },
       {
         "index": 25,
-        "background": false
+        "background": false,
+        "centerY": 1465
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 3234
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3430
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3578
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 4756
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 4723
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 4725
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 4725
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 4725
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 4755
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 4723
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 4755
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 4723
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 4755
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 4723
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 4633
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 3694
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 3894
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 675
       }
     ]
   },
@@ -399,6 +469,32 @@
     "width": 413,
     "height": 4986,
     "svg": "/figma/variants/frame-290.svg",
+    "timerLabels": {
+      "fontSize": 14,
+      "baseline": 4937.67
+    },
+    "curtains": [
+      {
+        "index": 21,
+        "top": 770,
+        "height": 372
+      },
+      {
+        "index": 11,
+        "top": 1658,
+        "height": 360
+      },
+      {
+        "index": 5,
+        "top": 2997,
+        "height": 339
+      },
+      {
+        "index": 12,
+        "top": 4204,
+        "height": 315
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -611,171 +707,213 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 2493
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 385
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 385
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 453
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 399
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 3167
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 7,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 8,
-        "background": false
+        "background": false,
+        "centerY": 274
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2397
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 1400
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 1838
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 4362
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 2397
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 4749
       },
       {
         "index": 15,
-        "background": true
+        "background": true,
+        "centerY": 3770
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2289
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 2065
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 1369
       },
       {
         "index": 20,
-        "background": false
+        "background": false,
+        "centerY": 1677
       },
       {
         "index": 21,
-        "background": true
+        "background": true,
+        "centerY": 956
       },
       {
         "index": 22,
-        "background": true
+        "background": true,
+        "centerY": 2887
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 2877
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 1071
       },
       {
         "index": 25,
-        "background": false
+        "background": false,
+        "centerY": 1184
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 1556
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3347
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3475
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 3492
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 3588
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 3711
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 4906
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 4803
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 3832
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 3989
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 4133
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 4107
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 4111
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 4160
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 4164
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 760
       }
     ]
   },
@@ -785,6 +923,32 @@
     "width": 639,
     "height": 5514,
     "svg": "/figma/variants/frame-289.svg",
+    "timerLabels": {
+      "fontSize": 20,
+      "baseline": 5403.39
+    },
+    "curtains": [
+      {
+        "index": 24,
+        "top": 896,
+        "height": 372
+      },
+      {
+        "index": 11,
+        "top": 1784,
+        "height": 360
+      },
+      {
+        "index": 5,
+        "top": 3296,
+        "height": 339
+      },
+      {
+        "index": 12,
+        "top": 4503,
+        "height": 315
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -997,183 +1161,228 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 2757
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 448
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 448
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 536
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 470
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 3466
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 7,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 8,
-        "background": false
+        "background": false,
+        "centerY": 275
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2639
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 1526
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 1964
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 4661
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 2639
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 5186
       },
       {
         "index": 15,
-        "background": true
+        "background": true,
+        "centerY": 4069
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2499
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 803
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 2246
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 49
       },
       {
         "index": 20,
-        "background": false
+        "background": false,
+        "centerY": 1409
       },
       {
         "index": 21,
-        "background": false
+        "background": false,
+        "centerY": 1545
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 1828
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 1761
       },
       {
         "index": 24,
-        "background": true
+        "background": true,
+        "centerY": 1082
       },
       {
         "index": 25,
-        "background": true
+        "background": true,
+        "centerY": 3215
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 3171
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3256
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3089
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 1198
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 1310
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 1682
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 3646
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 3774
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 3791
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 3887
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 4010
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 5301
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 4131
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 4288
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 4432
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 4406
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 4410
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 4459
       },
       {
         "index": 44,
-        "background": false
+        "background": false,
+        "centerY": 4463
       }
     ]
   },
@@ -1183,6 +1392,32 @@
     "width": 767,
     "height": 5819,
     "svg": "/figma/variants/frame-292.svg",
+    "timerLabels": {
+      "fontSize": 30,
+      "baseline": 5669.08
+    },
+    "curtains": [
+      {
+        "index": 20,
+        "top": 896,
+        "height": 372
+      },
+      {
+        "index": 11,
+        "top": 1784,
+        "height": 360
+      },
+      {
+        "index": 5,
+        "top": 3414,
+        "height": 339
+      },
+      {
+        "index": 12,
+        "top": 4621,
+        "height": 315
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -1395,187 +1630,233 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 2910
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 448
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 448
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 559
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 483
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 3584
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 53
       },
       {
         "index": 7,
-        "background": false
+        "background": false,
+        "centerY": 53
       },
       {
         "index": 8,
-        "background": false
+        "background": false,
+        "centerY": 303
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2673
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 1526
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 1964
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 4779
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 2673
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 5378
       },
       {
         "index": 15,
-        "background": true
+        "background": true,
+        "centerY": 4187
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2527
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 820
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 2251
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 52
       },
       {
         "index": 20,
-        "background": true
+        "background": true,
+        "centerY": 1082
       },
       {
         "index": 21,
-        "background": true
+        "background": true,
+        "centerY": 3308
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 3261
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 3374
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 3177
       },
       {
         "index": 25,
-        "background": false
+        "background": false,
+        "centerY": 1519
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 3753
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3888
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3909
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 4009
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 4162
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 5661
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 5591
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 5594
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 5594
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 5594
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 5658
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 5591
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 5658
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 5591
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 5658
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 5591
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 5467
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 5398
       },
       {
         "index": 44,
-        "background": false
+        "background": false,
+        "centerY": 4262
       },
       {
         "index": 45,
-        "background": false
+        "background": false,
+        "centerY": 4504
       }
     ]
   },
@@ -1585,6 +1866,32 @@
     "width": 1023,
     "height": 6850,
     "svg": "/figma/variants/frame-293.svg",
+    "timerLabels": {
+      "fontSize": 30,
+      "baseline": 6647.08
+    },
+    "curtains": [
+      {
+        "index": 19,
+        "top": 1008,
+        "height": 372
+      },
+      {
+        "index": 11,
+        "top": 2000,
+        "height": 360
+      },
+      {
+        "index": 5,
+        "top": 3913,
+        "height": 339
+      },
+      {
+        "index": 12,
+        "top": 5358,
+        "height": 315
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -1797,175 +2104,218 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 3425
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 504
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 504
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 629
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 553
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 4083
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 66
       },
       {
         "index": 7,
-        "background": false
+        "background": false,
+        "centerY": 66
       },
       {
         "index": 8,
-        "background": false
+        "background": false,
+        "centerY": 329
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2976
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 1690
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 2180
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 5516
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 2976
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 6262
       },
       {
         "index": 15,
-        "background": true
+        "background": true,
+        "centerY": 4805
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2752
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 2472
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 64
       },
       {
         "index": 19,
-        "background": true
+        "background": true,
+        "centerY": 1194
       },
       {
         "index": 20,
-        "background": true
+        "background": true,
+        "centerY": 3752
       },
       {
         "index": 21,
-        "background": false
+        "background": false,
+        "centerY": 3708
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 1669
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 914
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 4287
       },
       {
         "index": 25,
-        "background": false
+        "background": false,
+        "centerY": 4457
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 4576
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 4745
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 6639
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 6563
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 6569
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 6569
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 6569
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 6636
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 6563
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 6636
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 6563
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 6636
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 6563
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 6434
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 6349
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 4867
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 5126
       }
     ]
   },
@@ -1975,6 +2325,32 @@
     "width": 1279,
     "height": 6865,
     "svg": "/figma/variants/frame-294.svg",
+    "timerLabels": {
+      "fontSize": 30,
+      "baseline": 6656.08
+    },
+    "curtains": [
+      {
+        "index": 27,
+        "top": 959,
+        "height": 372
+      },
+      {
+        "index": 9,
+        "top": 2000,
+        "height": 360
+      },
+      {
+        "index": 5,
+        "top": 3900,
+        "height": 426
+      },
+      {
+        "index": 10,
+        "top": 5497,
+        "height": 348
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
@@ -2187,251 +2563,313 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 3433
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 424
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 424
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 514
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 457
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 4113
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 295
       },
       {
         "index": 7,
-        "background": true
+        "background": true,
+        "centerY": 2976
       },
       {
         "index": 8,
-        "background": true
+        "background": true,
+        "centerY": 1666
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2180
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 5671
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 6355
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 2976
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 904
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 4911
       },
       {
         "index": 15,
-        "background": false
+        "background": false,
+        "centerY": 2760
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2782
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 2898
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 2663
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 2814
       },
       {
         "index": 20,
-        "background": false
+        "background": false,
+        "centerY": 2725
       },
       {
         "index": 21,
-        "background": false
+        "background": false,
+        "centerY": 2663
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 2604
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 2449
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 70
       },
       {
         "index": 25,
-        "background": false
+        "background": false,
+        "centerY": 70
       },
       {
         "index": 26,
-        "background": false
+        "background": false,
+        "centerY": 70
       },
       {
         "index": 27,
-        "background": true
+        "background": true,
+        "centerY": 1145
       },
       {
         "index": 28,
-        "background": true
+        "background": true,
+        "centerY": 3746
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 3719
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 1640
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 1984
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 1304
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 1440
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 1818
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 897
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 801
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 4319
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 4492
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 4513
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 4626
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 4805
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 6648
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 6645
       },
       {
         "index": 44,
-        "background": false
+        "background": false,
+        "centerY": 6645
       },
       {
         "index": 45,
-        "background": false
+        "background": false,
+        "centerY": 6645
       },
       {
         "index": 46,
-        "background": false
+        "background": false,
+        "centerY": 6562
       },
       {
         "index": 47,
-        "background": false
+        "background": false,
+        "centerY": 6567
       },
       {
         "index": 48,
-        "background": false
+        "background": false,
+        "centerY": 6567
       },
       {
         "index": 49,
-        "background": false
+        "background": false,
+        "centerY": 6567
       },
       {
         "index": 50,
-        "background": false
+        "background": false,
+        "centerY": 6562
       },
       {
         "index": 51,
-        "background": false
+        "background": false,
+        "centerY": 6562
       },
       {
         "index": 52,
-        "background": false
+        "background": false,
+        "centerY": 6562
       },
       {
         "index": 53,
-        "background": false
+        "background": false,
+        "centerY": 6420
       },
       {
         "index": 54,
-        "background": false
+        "background": false,
+        "centerY": 6335
       },
       {
         "index": 55,
-        "background": false
+        "background": false,
+        "centerY": 4984
       },
       {
         "index": 56,
-        "background": false
+        "background": false,
+        "centerY": 5222
       },
       {
         "index": 57,
-        "background": false
+        "background": false,
+        "centerY": 5409
       },
       {
         "index": 58,
-        "background": false
+        "background": false,
+        "centerY": 5371
       },
       {
         "index": 59,
-        "background": false
+        "background": false,
+        "centerY": 5377
       },
       {
         "index": 60,
-        "background": false
+        "background": false,
+        "centerY": 5447
       },
       {
         "index": 61,
-        "background": false
+        "background": false,
+        "centerY": 5453
       }
     ]
   },
@@ -2441,6 +2879,32 @@
     "width": 1439,
     "height": 6986,
     "svg": "/figma/variants/frame-295.svg",
+    "timerLabels": {
+      "fontSize": 24,
+      "baseline": 6856.37
+    },
+    "curtains": [
+      {
+        "index": 25,
+        "top": 959,
+        "height": 372
+      },
+      {
+        "index": 9,
+        "top": 2000,
+        "height": 420
+      },
+      {
+        "index": 5,
+        "top": 3900,
+        "height": 476
+      },
+      {
+        "index": 10,
+        "top": 5547,
+        "height": 444
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
@@ -2653,231 +3117,288 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 3493
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 337
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 424
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 512
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 454
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 4138
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 295
       },
       {
         "index": 7,
-        "background": true
+        "background": true,
+        "centerY": 2976
       },
       {
         "index": 8,
-        "background": true
+        "background": true,
+        "centerY": 1666
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 2210
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 5769
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 6565
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 3006
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 904
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 4961
       },
       {
         "index": 15,
-        "background": false
+        "background": false,
+        "centerY": 2769
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2791
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 2908
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 2673
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 2823
       },
       {
         "index": 20,
-        "background": false
+        "background": false,
+        "centerY": 2735
       },
       {
         "index": 21,
-        "background": false
+        "background": false,
+        "centerY": 2673
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 2613
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 2477
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 63
       },
       {
         "index": 25,
-        "background": true
+        "background": true,
+        "centerY": 1145
       },
       {
         "index": 26,
-        "background": true
+        "background": true,
+        "centerY": 3746
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3707
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3826
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 3591
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 1639
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 1982
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 1304
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 1439
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 1816
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 879
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 790
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 4363
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 4542
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 4563
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 4676
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 4855
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 6850
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 6848
       },
       {
         "index": 44,
-        "background": false
+        "background": false,
+        "centerY": 6848
       },
       {
         "index": 45,
-        "background": false
+        "background": false,
+        "centerY": 6848
       },
       {
         "index": 46,
-        "background": false
+        "background": false,
+        "centerY": 6768
       },
       {
         "index": 47,
-        "background": false
+        "background": false,
+        "centerY": 6773
       },
       {
         "index": 48,
-        "background": false
+        "background": false,
+        "centerY": 6773
       },
       {
         "index": 49,
-        "background": false
+        "background": false,
+        "centerY": 6773
       },
       {
         "index": 50,
-        "background": false
+        "background": false,
+        "centerY": 6768
       },
       {
         "index": 51,
-        "background": false
+        "background": false,
+        "centerY": 6768
       },
       {
         "index": 52,
-        "background": false
+        "background": false,
+        "centerY": 6768
       },
       {
         "index": 53,
-        "background": false
+        "background": false,
+        "centerY": 6618
       },
       {
         "index": 54,
-        "background": false
+        "background": false,
+        "centerY": 6539
       },
       {
         "index": 55,
-        "background": false
+        "background": false,
+        "centerY": 5043
       },
       {
         "index": 56,
-        "background": false
+        "background": false,
+        "centerY": 5379
       }
     ]
   },
@@ -2887,6 +3408,32 @@
     "width": 1919,
     "height": 7185,
     "svg": "/figma/variants/frame-296.svg",
+    "timerLabels": {
+      "fontSize": 24,
+      "baseline": 7000.37
+    },
+    "curtains": [
+      {
+        "index": 25,
+        "top": 1043,
+        "height": 487
+      },
+      {
+        "index": 10,
+        "top": 2084,
+        "height": 446
+      },
+      {
+        "index": 5,
+        "top": 4070,
+        "height": 472
+      },
+      {
+        "index": 11,
+        "top": 5718,
+        "height": 446
+      }
+    ],
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
@@ -3099,215 +3646,268 @@
     "layers": [
       {
         "index": 0,
-        "background": true
+        "background": true,
+        "centerY": 3593
       },
       {
         "index": 1,
-        "background": true
+        "background": true,
+        "centerY": 393
       },
       {
         "index": 2,
-        "background": true
+        "background": true,
+        "centerY": 452
       },
       {
         "index": 3,
-        "background": false
+        "background": false,
+        "centerY": 575
       },
       {
         "index": 4,
-        "background": false
+        "background": false,
+        "centerY": 523
       },
       {
         "index": 5,
-        "background": true
+        "background": true,
+        "centerY": 4267
       },
       {
         "index": 6,
-        "background": false
+        "background": false,
+        "centerY": 390
       },
       {
         "index": 7,
-        "background": true
+        "background": true,
+        "centerY": 3146
       },
       {
         "index": 8,
-        "background": true
+        "background": true,
+        "centerY": 6674
       },
       {
         "index": 9,
-        "background": true
+        "background": true,
+        "centerY": 1807
       },
       {
         "index": 10,
-        "background": true
+        "background": true,
+        "centerY": 2307
       },
       {
         "index": 11,
-        "background": true
+        "background": true,
+        "centerY": 5941
       },
       {
         "index": 12,
-        "background": true
+        "background": true,
+        "centerY": 3146
       },
       {
         "index": 13,
-        "background": true
+        "background": true,
+        "centerY": 973
       },
       {
         "index": 14,
-        "background": true
+        "background": true,
+        "centerY": 5130
       },
       {
         "index": 15,
-        "background": false
+        "background": false,
+        "centerY": 2877
       },
       {
         "index": 16,
-        "background": false
+        "background": false,
+        "centerY": 2961
       },
       {
         "index": 17,
-        "background": false
+        "background": false,
+        "centerY": 3068
       },
       {
         "index": 18,
-        "background": false
+        "background": false,
+        "centerY": 2843
       },
       {
         "index": 19,
-        "background": false
+        "background": false,
+        "centerY": 2993
       },
       {
         "index": 20,
-        "background": false
+        "background": false,
+        "centerY": 2959
       },
       {
         "index": 21,
-        "background": false
+        "background": false,
+        "centerY": 2843
       },
       {
         "index": 22,
-        "background": false
+        "background": false,
+        "centerY": 2793
       },
       {
         "index": 23,
-        "background": false
+        "background": false,
+        "centerY": 2647
       },
       {
         "index": 24,
-        "background": false
+        "background": false,
+        "centerY": 63
       },
       {
         "index": 25,
-        "background": true
+        "background": true,
+        "centerY": 1287
       },
       {
         "index": 26,
-        "background": true
+        "background": true,
+        "centerY": 3916
       },
       {
         "index": 27,
-        "background": false
+        "background": false,
+        "centerY": 3877
       },
       {
         "index": 28,
-        "background": false
+        "background": false,
+        "centerY": 3996
       },
       {
         "index": 29,
-        "background": false
+        "background": false,
+        "centerY": 3761
       },
       {
         "index": 30,
-        "background": false
+        "background": false,
+        "centerY": 1758
       },
       {
         "index": 31,
-        "background": false
+        "background": false,
+        "centerY": 1001
       },
       {
         "index": 32,
-        "background": false
+        "background": false,
+        "centerY": 912
       },
       {
         "index": 33,
-        "background": false
+        "background": false,
+        "centerY": 4488
       },
       {
         "index": 34,
-        "background": false
+        "background": false,
+        "centerY": 4667
       },
       {
         "index": 35,
-        "background": false
+        "background": false,
+        "centerY": 4688
       },
       {
         "index": 36,
-        "background": false
+        "background": false,
+        "centerY": 4801
       },
       {
         "index": 37,
-        "background": false
+        "background": false,
+        "centerY": 4980
       },
       {
         "index": 38,
-        "background": false
+        "background": false,
+        "centerY": 6994
       },
       {
         "index": 39,
-        "background": false
+        "background": false,
+        "centerY": 6992
       },
       {
         "index": 40,
-        "background": false
+        "background": false,
+        "centerY": 6992
       },
       {
         "index": 41,
-        "background": false
+        "background": false,
+        "centerY": 6992
       },
       {
         "index": 42,
-        "background": false
+        "background": false,
+        "centerY": 6912
       },
       {
         "index": 43,
-        "background": false
+        "background": false,
+        "centerY": 6917
       },
       {
         "index": 44,
-        "background": false
+        "background": false,
+        "centerY": 6917
       },
       {
         "index": 45,
-        "background": false
+        "background": false,
+        "centerY": 6917
       },
       {
         "index": 46,
-        "background": false
+        "background": false,
+        "centerY": 6912
       },
       {
         "index": 47,
-        "background": false
+        "background": false,
+        "centerY": 6912
       },
       {
         "index": 48,
-        "background": false
+        "background": false,
+        "centerY": 6912
       },
       {
         "index": 49,
-        "background": false
+        "background": false,
+        "centerY": 6762
       },
       {
         "index": 50,
-        "background": false
+        "background": false,
+        "centerY": 6683
       },
       {
         "index": 51,
-        "background": false
+        "background": false,
+        "centerY": 5169
       },
       {
         "index": 52,
-        "background": false
+        "background": false,
+        "centerY": 5503
       }
     ]
   }

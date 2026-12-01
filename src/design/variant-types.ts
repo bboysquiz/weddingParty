@@ -17,6 +17,8 @@ export interface WeddingVariant {
   width: number
   height: number
   svg: string
+  timerLabels: { fontSize: number; baseline: number }
+  curtains: { index: number; top: number; height: number }[]
   targets: DesignTarget[]
-  layers: { index: number; background: boolean }[]
+  layers: { index: number; background: boolean; centerY: number }[]
 }
