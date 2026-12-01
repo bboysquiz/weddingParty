@@ -1,0 +1,178 @@
+<script setup lang="ts">
+import { nextTick, onUnmounted, ref, watch } from 'vue'
+import { animateAurora } from '../aurora'
+import { animateTextParallax } from '../parallax'
+import { blendSectionBackgrounds, sectionBackgroundSelector } from '../section-backgrounds'
+import type { WeddingVariant } from '../design/variant-types'
+import type { getCountdown } from '../invitation'
+
+const props = defineProps<{
+  variant: WeddingVariant
+  canvasWidth: number
+  countdown: ReturnType<typeof getCountdown>
+  fullName: string
+  nameScroll: number
+}>()
+const host = ref<HTMLDivElement>()
+const markup = ref('')
+const cache = new Map<string, Promise<string>>()
+let renderVersion = 0
+let stopAurora = () => {}
+let stopParallax = () => {}
+const ns = 'http://www.w3.org/2000/svg'
+const readPixelScale = () => window.devicePixelRatio * Math.min(1, window.innerWidth / 320)
+const rasterScale = ref(readPixelScale())
+const updateRasterScale = () => { rasterScale.value = readPixelScale() }
+window.addEventListener('resize', updateRasterScale)
+onUnmounted(() => {
+  renderVersion++
+  stopAurora()
+  stopParallax()
+  window.removeEventListener('resize', updateRasterScale)
+})
+
+function updateText() {
+  const svg = host.value?.querySelector('svg')
+  if (!svg) return
+  for (const text of svg.querySelectorAll<SVGTextElement>('[data-countdown]')) {
+    const unit = text.dataset.countdown as keyof typeof props.countdown
+    const tspan = text.querySelector('tspan')
+    if (tspan) tspan.textContent = String(props.countdown[unit]).padStart(unit === 'days' ? 3 : 2, '0')
+  }
+  const placeholder = svg.querySelector<SVGElement>('[data-name-placeholder]')
+  const enteredName = svg.querySelector<SVGTextElement>('[data-entered-name]')
+  if (placeholder) placeholder.style.visibility = props.fullName.length ? 'hidden' : ''
+  if (enteredName) {
+    const tspan = enteredName.querySelector('tspan')
+    if (tspan) tspan.textContent = props.fullName
+    enteredName.setAttribute('transform', `translate(${-props.nameScroll} 0)`)
+  }
+}
+
+watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
+  const version = ++renderVersion
+  stopAurora()
+  stopParallax()
+  const variant = props.variant
+  if (!cache.has(variant.svg)) cache.set(variant.svg, fetch(variant.svg).then(response => {
+    if (!response.ok) throw new Error(`Unable to load Figma frame ${variant.frame}`)
+    return response.text()
+  }))
+  const source = await cache.get(variant.svg)!
+  if (version !== renderVersion) return
+  const doc = new DOMParser().parseFromString(source, 'image/svg+xml')
+  const svg = doc.documentElement
+  svg.setAttribute('aria-hidden', 'true')
+  svg.setAttribute('data-rendered-frame', String(variant.frame))
+  const ratio = props.canvasWidth / variant.width
+  const scene = Array.from(svg.children).find(node => node.localName === 'g')!
+  const defs = svg.querySelector('defs')!
+
+  // The name is dynamic SVG text at Figma's exact baseline. A real HTML input
+  // supplies keyboard, selection, autocomplete and form validation.
+  const name = variant.targets.find(target => target.kind === 'name')!
+  const placeholder = scene.querySelector('[data-name-placeholder]')!
+  const enteredName = new DOMParser().parseFromString(name.originalText!, 'image/svg+xml').documentElement
+  enteredName.removeAttribute('id')
+  enteredName.setAttribute('data-entered-name', '')
+  enteredName.querySelector('tspan')!.textContent = ''
+  const clipId = `entered-name-clip-${variant.frame}`
+  const clip = doc.createElementNS(ns, 'clipPath')
+  clip.id = clipId
+  const clipRect = doc.createElementNS(ns, 'rect')
+  const [x, y, width] = name.line!
+  clipRect.setAttribute('x', String(x))
+  clipRect.setAttribute('y', String(y - name.fontSize * 2.5))
+  clipRect.setAttribute('width', String(width))
+  clipRect.setAttribute('height', String(name.fontSize * 3))
+  clip.appendChild(clipRect)
+  defs.appendChild(clip)
+  const nameWrapper = doc.createElementNS(ns, 'g')
+  nameWrapper.setAttribute('clip-path', `url(#${clipId})`)
+  nameWrapper.appendChild(doc.importNode(enteredName, true))
+  const nameArtwork = doc.createElementNS(ns, 'g')
+  placeholder.before(nameArtwork)
+  nameArtwork.append(placeholder, nameWrapper)
+  if (placeholder.hasAttribute('data-variant-layer')) {
+    nameArtwork.setAttribute('data-variant-layer', placeholder.getAttribute('data-variant-layer')!)
+    placeholder.removeAttribute('data-variant-layer')
+  }
+
+  if (ratio !== 1) {
+    svg.setAttribute('width', String(props.canvasWidth))
+    svg.setAttribute('viewBox', `0 0 ${props.canvasWidth} ${variant.height}`)
+    const clipId = scene.getAttribute('clip-path')?.match(/url\(#(.+)\)/)?.[1]
+    const sceneClip = Array.from(defs.querySelectorAll('clipPath')).find(node => node.id === clipId)
+    sceneClip?.querySelector('rect')?.setAttribute('width', String(props.canvasWidth))
+    for (const layer of Array.from(scene.children)) {
+      const index = layer.hasAttribute('data-variant-layer') ? Number(layer.getAttribute('data-variant-layer')) : -1
+      const background = variant.layers.find(item => item.index === index)?.background
+      const wrapper = doc.createElementNS(ns, 'g')
+      wrapper.setAttribute('transform', background ? `scale(${ratio} 1)` : `translate(${(props.canvasWidth - variant.width) / 2} 0)`)
+      layer.before(wrapper)
+      wrapper.appendChild(layer)
+      // These backgrounds keep their own photo and curtain framing.
+      if (!background || layer.matches(sectionBackgroundSelector)) continue
+      const patternId = layer.getAttribute('fill')?.match(/url\(#(pattern[^)]+)\)/)?.[1]
+      const pattern = patternId && Array.from(defs.querySelectorAll('pattern')).find(node => node.id === patternId)
+      const use = pattern && pattern.querySelector('use')
+      if (!use) continue
+      const transform = use.getAttribute('transform')?.match(/(matrix|scale)\(([^)]*)\)/)
+      if (!transform) continue
+      const values = transform[2]!.trim().split(/[ ,]+/).map(Number)
+      const matrix = transform[1] === 'scale' ? [values[0]!, 0, 0, values[1] ?? values[0]!, 0, 0] : values
+      const imageId = (use.getAttribute('xlink:href') || use.getAttribute('href'))?.slice(1)
+      const image = Array.from(defs.querySelectorAll('image')).find(node => node.id === imageId)
+      const rotated = /rotate\(-?90\b/.test(layer.getAttribute('transform') || '')
+      const capacity = Math.abs(rotated ? matrix[3]! * Number(image?.getAttribute('height')) : matrix[0]! * Number(image?.getAttribute('width')))
+      const imageScale = Math.max(1, ratio / capacity)
+      const xScale = rotated ? imageScale : imageScale / ratio
+      const yScale = rotated ? imageScale / ratio : imageScale
+      matrix[0]! *= xScale; matrix[3]! *= yScale
+      matrix[4] = 0.5 + (matrix[4]! - 0.5) * xScale
+      matrix[5] = 0.5 + (matrix[5]! - 0.5) * yScale
+      use.setAttribute('transform', `matrix(${matrix.join(' ')})`)
+    }
+  }
+  blendSectionBackgrounds(scene, defs, props.canvasWidth, variant)
+  // At fractional device scales, guard against filtering across tile borders.
+  const pixelScale = rasterScale.value
+  const fractionalScale = !Number.isInteger(pixelScale)
+  if (fractionalScale) {
+    // Keep the opposite edge of an image tile out of the sampling footprint.
+    // Compensate the tile origin so the Figma image coordinates stay unchanged.
+    for (const pattern of defs.querySelectorAll('pattern[patternContentUnits="objectBoundingBox"]')) {
+      pattern.setAttribute('y', '-0.01')
+      pattern.setAttribute('height', '1.02')
+      const use = pattern.querySelector('use')
+      if (use) use.setAttribute('transform', `translate(0 0.01) ${use.getAttribute('transform') || ''}`)
+    }
+  }
+  // Gradient bleed covers partially rendered seams at fractional scales.
+  // The section backgrounds also need to reach both sides at 1x.
+  for (const layer of variant.layers.filter(layer => layer.background)) {
+    const rect = svg.querySelector(`rect[data-variant-layer="${layer.index}"]`)
+    if (!rect) continue
+    const flatSection = rect.id === 'Rectangle 58' || rect.id === 'Rectangle 59'
+    const gradient = /url\(#paint/.test(rect.getAttribute('fill') || '')
+    if (!flatSection && !gradient) continue
+    if (fractionalScale || flatSection || rect.id === 'Rectangle 49') {
+      rect.setAttribute('x', String(Number(rect.getAttribute('x')) - 2))
+      rect.setAttribute('width', String(Number(rect.getAttribute('width')) + 4))
+    }
+    if (gradient && (fractionalScale || rect.id === 'Rectangle 50')) {
+      rect.setAttribute('y', String(Number(rect.getAttribute('y')) - 2))
+      rect.setAttribute('height', String(Number(rect.getAttribute('height')) + 4))
+    }
+  }
+  markup.value = new XMLSerializer().serializeToString(svg)
+  await nextTick()
+  if (version !== renderVersion) return
+  updateText()
+  stopAurora = animateAurora(host.value!.querySelector('svg')!)
+  stopParallax = animateTextParallax(host.value!.querySelector('svg')!, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant)
+}, { immediate: true })
+watch([() => props.countdown, () => props.fullName, () => props.nameScroll], updateText, { flush: 'post' })
+</script>
+
+<template><div ref="host" class="variant-artwork" v-html="markup"></div></template>

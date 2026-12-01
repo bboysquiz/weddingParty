@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-10",
+  "browser": "Chrome",
+  "nativeWidths": [373, 413, 639, 767, 1023, 1279, 1439, 1919],
+  "frames": [291, 290, 289, 292, 293, 294, 295, 296],
+  "foregroundLayerCounts": [31, 29, 32, 33, 30, 48, 43, 39],
+  "controlsPerLayout": 8,
+  "maximumHtmlSvgOffsetErrorPx": 0.000001,
+  "formOffsetSpreadPx": 0,
+  "timerOffsetSpreadPx": 0,
+  "horizontalOverflowPx": 0,
+  "namePreservedAcrossAllLayouts": true,
+  "scrollChangesOffset": true,
+  "narrowViewport": {
+    "width": 300,
+    "scale": 0.9375,
+    "inputHitTest": "guest-name",
+    "formOffsetSpreadPx": 0,
+    "horizontalOverflowPx": 0
+  },
+  "reducedMotion": {
+    "frame": 292,
+    "width": 767,
+    "allParallaxOffsets": 0,
+    "differentPixelsFromFigma": 0
+  }
+}

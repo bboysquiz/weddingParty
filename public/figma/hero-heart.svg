@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="949 901 21 21"><defs><filter id="filter6_f_1860_12710" x="949" y="901" width="21" height="21" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB" xmlns="http://www.w3.org/2000/svg">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_1860_12710"/>
+</filter></defs><g id="Vector_5" filter="url(#filter6_f_1860_12710)" xmlns="http://www.w3.org/2000/svg">
+<path d="M967.802 907.969C966.768 912.757 963.646 916.737 959.501 920C955.355 916.738 952.232 912.757 951.199 907.969C950.906 906.613 950.809 905.066 951.827 904.005C952.81 902.98 954.63 902.754 956.055 903.259C957.479 903.765 958.526 904.873 959.155 906.089C959.285 906.339 959.399 906.593 959.5 906.851C959.601 906.593 959.715 906.339 959.845 906.089C960.474 904.873 961.521 903.765 962.945 903.259C964.37 902.754 966.19 902.98 967.173 904.005C968.191 905.066 968.094 906.613 967.801 907.969H967.802Z" fill="#FC8B8B"/>
+</g></svg>

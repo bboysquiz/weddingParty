@@ -1,0 +1,827 @@
+[
+  {
+    "index": 0,
+    "id": "frame-background",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 518,
+      "height": 5409
+    },
+    "blend": null,
+    "file": "layer-00.svg"
+  },
+  {
+    "index": 1,
+    "id": "fxn 2026-09-08 152920569C67518C17 2",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 594,
+      "height": 876
+    },
+    "blend": null,
+    "file": "layer-01.svg"
+  },
+  {
+    "index": 2,
+    "id": "Rectangle 44",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 518,
+      "height": 876
+    },
+    "blend": "color-dodge",
+    "file": "layer-02.svg"
+  },
+  {
+    "index": 3,
+    "id": "Rectangle 20",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 518,
+      "height": 876
+    },
+    "blend": null,
+    "file": "layer-03.svg"
+  },
+  {
+    "index": 4,
+    "id": "Anna",
+    "text": "Anna",
+    "background": false,
+    "originalText": "<text id=\"Anna\" fill=\"white\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"14\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"282\" y=\"519.673\">Anna</tspan></text>",
+    "bounds": {
+      "x": 281.916,
+      "y": 510.004,
+      "width": 32.029,
+      "height": 10.15
+    },
+    "blend": null,
+    "file": "layer-04.svg"
+  },
+  {
+    "index": 5,
+    "id": "Nikita &",
+    "text": "Nikita &",
+    "background": false,
+    "originalText": "<text id=\"Nikita &amp;\" fill=\"white\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"14\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"200\" y=\"465.673\">Nikita &amp;</tspan></text>",
+    "bounds": {
+      "x": 201.078,
+      "y": 456.004,
+      "width": 47.354,
+      "height": 10.15
+    },
+    "blend": null,
+    "file": "layer-05.svg"
+  },
+  {
+    "index": 6,
+    "id": "25",
+    "text": "25",
+    "background": false,
+    "originalText": "<text id=\"25\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"14\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"40\" y=\"53.806\">25</tspan></text>",
+    "bounds": {
+      "x": 40.546,
+      "y": 44.004,
+      "width": 14.5413,
+      "height": 10.192
+    },
+    "blend": null,
+    "file": "layer-06.svg"
+  },
+  {
+    "index": 7,
+    "id": "07",
+    "text": "07",
+    "background": false,
+    "originalText": "<text id=\"07\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"14\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"461\" y=\"53.806\">07</tspan></text>",
+    "bounds": {
+      "x": 461.504,
+      "y": 44.004,
+      "width": 14.471,
+      "height": 10.192
+    },
+    "blend": null,
+    "file": "layer-07.svg"
+  },
+  {
+    "index": 8,
+    "id": "eddin",
+    "text": "eddin",
+    "background": false,
+    "originalText": "<text id=\"eddin\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"67.0196\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"249\" y=\"211.766\">eddin</tspan></text>",
+    "bounds": {
+      "x": 251.279,
+      "y": 164.148,
+      "width": 153.847,
+      "height": 48.79
+    },
+    "blend": null,
+    "file": "layer-08.svg"
+  },
+  {
+    "index": 9,
+    "id": "art",
+    "text": "art",
+    "background": false,
+    "originalText": "<text id=\"art\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"67.0196\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"304.07\" y=\"323.323\">art</tspan></text>",
+    "bounds": {
+      "x": 306.215,
+      "y": 278.586,
+      "width": 71.509,
+      "height": 45.909
+    },
+    "blend": null,
+    "file": "layer-09.svg"
+  },
+  {
+    "index": 10,
+    "id": "p",
+    "text": "p",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 84.3867,
+      "y": 215.78,
+      "width": 244.408,
+      "height": 244.409
+    },
+    "blend": null,
+    "file": "layer-10.svg"
+  },
+  {
+    "index": 11,
+    "id": "y",
+    "text": "y",
+    "background": false,
+    "originalText": "<text id=\"y\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Nautica\" font-size=\"101.986\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"384.658\" y=\"324.64\">y</tspan></text>",
+    "bounds": {
+      "x": 361.428,
+      "y": 285.295,
+      "width": 63.798,
+      "height": 69.578
+    },
+    "blend": null,
+    "file": "layer-11.svg"
+  },
+  {
+    "index": 12,
+    "id": "g",
+    "text": "g",
+    "background": false,
+    "originalText": "<text id=\"g\" fill=\"#B72128\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Nautica\" font-size=\"101.986\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"413.23\" y=\"212.382\">g</tspan></text>",
+    "bounds": {
+      "x": 390.567,
+      "y": 173.037,
+      "width": 63.798,
+      "height": 69.578
+    },
+    "blend": null,
+    "file": "layer-12.svg"
+  },
+  {
+    "index": 13,
+    "id": "W",
+    "text": "W",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 59.1426,
+      "y": 95.7224,
+      "width": 306.291,
+      "height": 196.825
+    },
+    "blend": null,
+    "file": "layer-13.svg"
+  },
+  {
+    "index": 14,
+    "id": "Rectangle 48",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 2460,
+      "width": 519,
+      "height": 711
+    },
+    "blend": null,
+    "file": "layer-14.svg"
+  },
+  {
+    "index": 15,
+    "id": "Group 90",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 876,
+      "width": 519,
+      "height": 1625
+    },
+    "blend": null,
+    "file": "layer-15.svg"
+  },
+  {
+    "index": 16,
+    "id": "dress",
+    "text": "dress",
+    "background": false,
+    "originalText": "<text id=\"dress\" fill=\"url(#paint3_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"112\" letter-spacing=\"-0.04em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"77\" y=\"2327.29\">dress</tspan></text>",
+    "bounds": {
+      "x": 81.032,
+      "y": 2247.03,
+      "width": 248.563,
+      "height": 81.2
+    },
+    "blend": null,
+    "file": "layer-16.svg"
+  },
+  {
+    "index": 17,
+    "id": "code",
+    "text": "code",
+    "background": false,
+    "originalText": "<text id=\"code\" fill=\"url(#paint4_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"112\" letter-spacing=\"-0.04em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"204\" y=\"2404.29\">code</tspan></text>",
+    "bounds": {
+      "x": 208.032,
+      "y": 2324.03,
+      "width": 230.8777,
+      "height": 81.2
+    },
+    "blend": null,
+    "file": "layer-17.svg"
+  },
+  {
+    "index": 18,
+    "id": "Rectangle 49",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 2428,
+      "width": 518,
+      "height": 743
+    },
+    "blend": null,
+    "file": "layer-18.svg"
+  },
+  {
+    "index": 19,
+    "id": "Rectangle 46",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 2411,
+      "width": 518,
+      "height": 777
+    },
+    "blend": "screen",
+    "file": "layer-19.svg"
+  },
+  {
+    "index": 20,
+    "id": "Rectangle 49_2",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 2411,
+      "width": 518,
+      "height": 777
+    },
+    "blend": null,
+    "file": "layer-20.svg"
+  },
+  {
+    "index": 21,
+    "id": "Rectangle 50",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": -1,
+      "y": 3767.9999,
+      "width": 519.0001,
+      "height": 755.0001
+    },
+    "blend": null,
+    "file": "layer-21.svg"
+  },
+  {
+    "index": 22,
+    "id": "Rectangle 51",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": -1,
+      "y": 4880.9999,
+      "width": 519.0001,
+      "height": 528.0001
+    },
+    "blend": null,
+    "file": "layer-22.svg"
+  },
+  {
+    "index": 23,
+    "id": "c3a8b16172eb27440e0ca5f2f60223b3 2_2",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": -1,
+      "y": 3188,
+      "width": 519.0001,
+      "height": 580
+    },
+    "blend": "luminosity",
+    "file": "layer-23.svg"
+  },
+  {
+    "index": 24,
+    "id": "c3a8b16172eb27440e0ca5f2f60223b3 2_3",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 4523,
+      "width": 519,
+      "height": 358
+    },
+    "blend": "luminosity",
+    "file": "layer-24.svg"
+  },
+  {
+    "index": 25,
+    "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑ Ð¸ ÑÑÐµÐ¿ÐµÑâ¨Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+    "text": "дорогие друзья и родные!\nприглашаем вас разделить\nс нами радость и трепет\nдня нашей свадьбы",
+    "background": false,
+    "originalText": "<text id=\"Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑ Ð¸ ÑÑÐµÐ¿ÐµÑâ¨Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ\" fill=\"#FFE6E8\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"14\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"172.648\" y=\"863.673\">дорогие друзья и родные!\n</tspan><tspan x=\"169.23\" y=\"895.673\">приглашаем вас разделить </tspan><tspan x=\"178.233\" y=\"912.673\">с нами радость и трепет </tspan><tspan x=\"194.4\" y=\"929.673\">дня нашей свадьбы</tspan></text>",
+    "bounds": {
+      "x": 170.126,
+      "y": 854.004,
+      "width": 178.249,
+      "height": 78.194
+    },
+    "blend": null,
+    "file": "layer-25.svg"
+  },
+  {
+    "index": 26,
+    "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+    "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+    "background": false,
+    "originalText": "<text id=\"ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ\" fill=\"url(#paint9_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"24\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"41\" y=\"2480.87\">элегантность\n</tspan><tspan x=\"41\" y=\"2504.87\">романтизм </tspan><tspan x=\"41\" y=\"2528.87\">лаконичность\n</tspan><tspan x=\"41\" y=\"2552.87\">минимализм\n</tspan><tspan x=\"41\" y=\"2576.87\">утонченность\n</tspan><tspan x=\"41\" y=\"2600.87\">комфорт\n</tspan><tspan x=\"41\" y=\"2624.87\">расслабленность\n</tspan><tspan x=\"41\" y=\"2648.87\">креатив\n</tspan><tspan x=\"41\" y=\"2672.87\">выразительность</tspan></text>",
+    "bounds": {
+      "x": 41.192,
+      "y": 2468.3,
+      "width": 196.311,
+      "height": 209.4299
+    },
+    "blend": null,
+    "file": "layer-26.svg"
+  },
+  {
+    "index": 27,
+    "id": "Vector",
+    "text": "",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 251,
+      "y": 805,
+      "width": 17,
+      "height": 17
+    },
+    "blend": null,
+    "file": "layer-27.svg"
+  },
+  {
+    "index": 28,
+    "id": "Group 114",
+    "text": "подарки\nне ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 84.1382,
+      "y": 3197.9988,
+      "width": 349.7998,
+      "height": 190.1511
+    },
+    "blend": null,
+    "file": "layer-28.svg"
+  },
+  {
+    "index": 29,
+    "id": "Vector_3",
+    "text": "",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 251,
+      "y": 40,
+      "width": 17,
+      "height": 17
+    },
+    "blend": null,
+    "file": "layer-29.svg"
+  },
+  {
+    "index": 30,
+    "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+    "text": "\n\nул. Рубинштейна, 40/11\nСезоны в Social Club",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 127.551,
+      "y": 1420.46,
+      "width": 259.298,
+      "height": 51.48
+    },
+    "blend": null,
+    "file": "layer-30.svg"
+  },
+  {
+    "index": 31,
+    "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+    "text": "открыть\nкарту",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 42.1716,
+      "y": 1507.59,
+      "width": 433.6364,
+      "height": 178.55
+    },
+    "blend": null,
+    "file": "layer-31.svg"
+  },
+  {
+    "index": 32,
+    "id": "16:00",
+    "text": "16:00",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 128.771,
+      "y": 1837.37,
+      "width": 266.429,
+      "height": 80.87
+    },
+    "blend": null,
+    "file": "layer-32.svg"
+  },
+  {
+    "index": 33,
+    "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+    "text": "сбор гостей",
+    "background": false,
+    "originalText": "<text id=\"ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹\" fill=\"#B2181F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"24\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"191\" y=\"1812.37\">сбор гостей</tspan></text>",
+    "bounds": {
+      "x": 191.864,
+      "y": 1794.46,
+      "width": 133.364,
+      "height": 22.27
+    },
+    "blend": null,
+    "file": "layer-33.svg"
+  },
+  {
+    "index": 34,
+    "id": "IMG_2386 1",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": -1,
+      "y": 4720,
+      "width": 520,
+      "height": 718
+    },
+    "blend": "color-dodge",
+    "file": "layer-34.svg"
+  },
+  {
+    "index": 35,
+    "id": "Rectangle 52",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": -1,
+      "y": 4880.9999,
+      "width": 519.0001,
+      "height": 528.0001
+    },
+    "blend": null,
+    "file": "layer-35.svg"
+  },
+  {
+    "index": 36,
+    "id": "25.07.27",
+    "text": "25.07.27",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 43.6954,
+      "y": 1217.37,
+      "width": 429.0106,
+      "height": 80.87
+    },
+    "blend": null,
+    "file": "layer-36.svg"
+  },
+  {
+    "index": 37,
+    "id": "Vector_4",
+    "text": "",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 251,
+      "y": 1352,
+      "width": 17,
+      "height": 17
+    },
+    "blend": null,
+    "file": "layer-37.svg"
+  },
+  {
+    "index": 38,
+    "id": "Vector_5",
+    "text": "",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 251,
+      "y": 1735,
+      "width": 17,
+      "height": 17
+    },
+    "blend": null,
+    "file": "layer-38.svg"
+  },
+  {
+    "index": 39,
+    "id": "Group 124",
+    "text": "планируете ли\nбыть с нами\nв этот день?\nимя и фамилия\nобязательно буду!\nдам ответ позже\nк сожалению, не получится\nотправить",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 40,
+      "y": 3697.55,
+      "width": 438,
+      "height": 444.3
+    },
+    "blend": null,
+    "file": "layer-39.svg"
+  },
+  {
+    "index": 40,
+    "id": "days",
+    "text": "days",
+    "background": false,
+    "originalText": "<text id=\"days\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"20\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"74\" y=\"5298.39\">days</tspan></text>",
+    "bounds": {
+      "x": 74.72,
+      "y": 5283.7202,
+      "width": 41.278,
+      "height": 18.4199
+    },
+    "blend": null,
+    "file": "layer-40.svg"
+  },
+  {
+    "index": 41,
+    "id": "365",
+    "text": "365",
+    "background": false,
+    "originalText": "<text id=\"365\" fill=\"url(#paint17_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"66\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"40.4893\" y=\"5261.89\">365</tspan></text>",
+    "bounds": {
+      "x": 42.4654,
+      "y": 5215.21,
+      "width": 104.9656,
+      "height": 47.52
+    },
+    "blend": null,
+    "file": "layer-41.svg"
+  },
+  {
+    "index": 42,
+    "id": ":",
+    "text": ":",
+    "background": false,
+    "originalText": "<text id=\":\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"50\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"162.042\" y=\"5255.97\">:</tspan></text>",
+    "bounds": {
+      "x": 166.192,
+      "y": 5230.1499,
+      "width": 5.55,
+      "height": 25.8501
+    },
+    "blend": null,
+    "file": "layer-42.svg"
+  },
+  {
+    "index": 43,
+    "id": ":_2",
+    "text": ":",
+    "background": false,
+    "originalText": "<text id=\":_2\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"50\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"270.042\" y=\"5255.97\">:</tspan></text>",
+    "bounds": {
+      "x": 274.192,
+      "y": 5230.1499,
+      "width": 5.55,
+      "height": 25.8501
+    },
+    "blend": null,
+    "file": "layer-43.svg"
+  },
+  {
+    "index": 44,
+    "id": ":_3",
+    "text": ":",
+    "background": false,
+    "originalText": "<text id=\":_3\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"50\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"378.042\" y=\"5255.97\">:</tspan></text>",
+    "bounds": {
+      "x": 382.192,
+      "y": 5230.1499,
+      "width": 5.55,
+      "height": 25.8501
+    },
+    "blend": null,
+    "file": "layer-44.svg"
+  },
+  {
+    "index": 45,
+    "id": "hours",
+    "text": "hours",
+    "background": false,
+    "originalText": "<text id=\"hours\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"20\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"198\" y=\"5298.39\">hours</tspan></text>",
+    "bounds": {
+      "x": 199.28,
+      "y": 5283.7202,
+      "width": 48.491,
+      "height": 14.5
+    },
+    "blend": null,
+    "file": "layer-45.svg"
+  },
+  {
+    "index": 46,
+    "id": "20",
+    "text": "20",
+    "background": false,
+    "originalText": "<text id=\"20\" fill=\"url(#paint18_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"66\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"186.326\" y=\"5261.89\">20</tspan></text>",
+    "bounds": {
+      "x": 187.91,
+      "y": 5215.21,
+      "width": 69.014,
+      "height": 47.52
+    },
+    "blend": null,
+    "file": "layer-46.svg"
+  },
+  {
+    "index": 47,
+    "id": "minutes",
+    "text": "minutes",
+    "background": false,
+    "originalText": "<text id=\"minutes\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"20\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"296\" y=\"5298.39\">minutes</tspan></text>",
+    "bounds": {
+      "x": 297.28,
+      "y": 5283.7202,
+      "width": 68.882,
+      "height": 14.5
+    },
+    "blend": null,
+    "file": "layer-47.svg"
+  },
+  {
+    "index": 48,
+    "id": "50",
+    "text": "50",
+    "background": false,
+    "originalText": "<text id=\"50\" fill=\"url(#paint19_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"66\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"294.326\" y=\"5261.89\">50</tspan></text>",
+    "bounds": {
+      "x": 296.636,
+      "y": 5215.21,
+      "width": 68.288,
+      "height": 47.52
+    },
+    "blend": null,
+    "file": "layer-48.svg"
+  },
+  {
+    "index": 49,
+    "id": "seconds",
+    "text": "seconds",
+    "background": false,
+    "originalText": "<text id=\"seconds\" fill=\"#F16F6F\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"20\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"403\" y=\"5298.39\">seconds</tspan></text>",
+    "bounds": {
+      "x": 403.62,
+      "y": 5283.7202,
+      "width": 74.718,
+      "height": 14.5
+    },
+    "blend": null,
+    "file": "layer-49.svg"
+  },
+  {
+    "index": 50,
+    "id": "40",
+    "text": "40",
+    "background": false,
+    "originalText": "<text id=\"40\" fill=\"url(#paint20_linear_2101_199)\" style=\"white-space: pre\" xml:space=\"preserve\" font-family=\"Helvetica Neue\" font-size=\"66\" letter-spacing=\"0em\" xmlns=\"http://www.w3.org/2000/svg\"><tspan x=\"403.326\" y=\"5261.89\">40</tspan></text>",
+    "bounds": {
+      "x": 405.174,
+      "y": 5215.21,
+      "width": 68.75,
+      "height": 47.52
+    },
+    "blend": null,
+    "file": "layer-50.svg"
+  },
+  {
+    "index": 51,
+    "id": "Group 121",
+    "text": "до встречи в этот\nособенный день через:",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 129.079,
+      "y": 5088.999,
+      "width": 259.682,
+      "height": 89.731
+    },
+    "blend": null,
+    "file": "layer-51.svg"
+  },
+  {
+    "index": 52,
+    "id": "Group 123",
+    "text": "",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 216,
+      "y": 4251.999,
+      "width": 87,
+      "height": 13.001
+    },
+    "blend": null,
+    "file": "layer-52.svg"
+  },
+  {
+    "index": 53,
+    "id": "Group 125",
+    "text": "смело обращайтесь\nпо любым вопросам\nНикита\nтелеграм\nАнна\nтелеграм",
+    "background": false,
+    "originalText": null,
+    "bounds": {
+      "x": 38.6492,
+      "y": 4359.4502,
+      "width": 440.6778,
+      "height": 226.2798
+    },
+    "blend": null,
+    "file": "layer-53.svg"
+  },
+  {
+    "index": 54,
+    "id": "Group 126",
+    "text": "",
+    "background": true,
+    "originalText": null,
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 518,
+      "height": 5567
+    },
+    "blend": "soft-light",
+    "file": "layer-54.svg"
+  }
+]

@@ -1,0 +1,7 @@
+<svg aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17" height="17" viewBox="251 40 17 17" preserveAspectRatio="none"><g id="Vector_3" filter="url(#filter5_f_2101_199)" xmlns="http://www.w3.org/2000/svg">
+<path d="M265.848 45.7998C265.058 49.4616 262.67 52.5048 259.501 55C256.33 52.5052 253.942 49.4612 253.152 45.7998C252.928 44.7628 252.854 43.5801 253.632 42.7682C254.384 41.9846 255.776 41.8117 256.865 42.1983C257.954 42.5848 258.755 43.4324 259.237 44.3621C259.335 44.553 259.423 44.7474 259.5 44.9446C259.577 44.7474 259.664 44.553 259.763 44.3621C260.245 43.4324 261.046 42.5848 262.135 42.1983C263.224 41.8117 264.616 41.9846 265.368 42.7682C266.146 43.5801 266.072 44.7628 265.848 45.7998H265.848Z" fill="#B2181F"/>
+</g><defs><filter id="filter5_f_2101_199" x="251" y="40" width="17" height="17" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB" xmlns="http://www.w3.org/2000/svg">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_2101_199"/>
+</filter></defs></svg>

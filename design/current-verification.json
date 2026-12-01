@@ -1,0 +1,206 @@
+{
+  "date": "2026-10-10",
+  "method": "Chrome SVG raster comparison at each frame's native dimensions; live countdown digit regions excluded",
+  "comparisons": [
+    {
+      "frame": 291,
+      "width": 373,
+      "height": 4816,
+      "differentPixels": 0
+    },
+    {
+      "frame": 290,
+      "width": 413,
+      "height": 4986,
+      "differentPixels": 0
+    },
+    {
+      "frame": 289,
+      "width": 639,
+      "height": 5514,
+      "differentPixels": 0
+    },
+    {
+      "frame": 292,
+      "width": 767,
+      "height": 5819,
+      "differentPixels": 0
+    },
+    {
+      "frame": 293,
+      "width": 1023,
+      "height": 6850,
+      "differentPixels": 0
+    },
+    {
+      "frame": 294,
+      "width": 1279,
+      "height": 6865,
+      "differentPixels": 0
+    },
+    {
+      "frame": 295,
+      "width": 1439,
+      "height": 6986,
+      "differentPixels": 0
+    },
+    {
+      "frame": 296,
+      "width": 1919,
+      "height": 7185,
+      "differentPixels": 0
+    }
+  ],
+  "responsive": {
+    "mode": "fixed foreground size, proportional backgrounds",
+    "widths": [
+      320,
+      374,
+      375,
+      413,
+      414,
+      639,
+      640,
+      767,
+      768,
+      1023,
+      1024,
+      1279,
+      1280,
+      1439,
+      1440,
+      1919,
+      2560
+    ],
+    "horizontalOverflow": false
+  },
+  "form": {
+    "mobileRendering": true,
+    "validation": true,
+    "interceptedTelegramDraft": true,
+    "testMessageSent": false
+  },
+  "aurora": {
+    "date": "2026-10-10",
+    "layoutsChecked": 8,
+    "transitionsPerLayout": 4,
+    "horizontalOverflow": false,
+    "mobileRendering": true,
+    "reducedMotion": {
+      "frame": 296,
+      "differentPixels": 0
+    },
+    "activeComparisons": [
+      {
+        "frame": 296,
+        "texture": "bottom",
+        "differenceBounds": [
+          0,
+          5718,
+          1919,
+          6164
+        ],
+        "outsideTextureChanges": false
+      },
+      {
+        "frame": 296,
+        "texture": "inverted",
+        "differenceBounds": [
+          0,
+          4069,
+          1919,
+          4541
+        ],
+        "outsideTextureChanges": false
+      }
+    ],
+    "performanceMeasurement": "Browser frame timings were throttled even with animation disabled; no reliable FPS benchmark claimed.",
+    "continuousMotion": {
+      "date": "2026-10-10",
+      "sharedClock": true,
+      "scrollReturnStrength": 106.57,
+      "frame": 296,
+      "differenceBounds": [
+        0,
+        5718,
+        1919,
+        6164
+      ],
+      "outsideTextureChanges": false,
+      "maxPixelDifference": 57,
+      "buildPassed": true
+    },
+    "coherentCurtains": {
+      "date": "2026-10-10",
+      "userAmplitude": [
+        258,
+        0.71
+      ],
+      "verticalNoiseFrequency": 0,
+      "staticCopyHiddenWhileAnimating": true,
+      "seamsAnchored": true,
+      "coverageChecks": [
+        {
+          "index": 0,
+          "lostCoveragePixels": 0
+        },
+        {
+          "index": 1,
+          "lostCoveragePixels": 0
+        },
+        {
+          "index": 2,
+          "lostCoveragePixels": 0
+        },
+        {
+          "index": 3,
+          "lostCoveragePixels": 0
+        }
+      ],
+      "latestComparison": {
+        "frame": 292,
+        "differenceBounds": [
+          0,
+          4630,
+          767,
+          4927
+        ],
+        "outsideTextureChanges": false,
+        "lostCoveragePixels": 0
+      },
+      "reducedMotion": {
+        "frame": 292,
+        "differentPixels": 0
+      },
+      "buildPassed": true
+    },
+    "doubledDeformation": {
+      "multiplier": 2,
+      "passes": 2,
+      "frame": 292,
+      "coverageChecks": [
+        {
+          "index": 0,
+          "lostCoveragePixels": 0,
+          "maxAlphaLoss": 0
+        },
+        {
+          "index": 1,
+          "lostCoveragePixels": 0,
+          "maxAlphaLoss": 0
+        },
+        {
+          "index": 2,
+          "lostCoveragePixels": 0,
+          "maxAlphaLoss": 0
+        },
+        {
+          "index": 3,
+          "lostCoveragePixels": 0,
+          "maxAlphaLoss": 0
+        }
+      ],
+      "buildPassed": true
+    }
+  }
+}

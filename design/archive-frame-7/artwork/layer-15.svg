@@ -1,0 +1,16 @@
+<svg aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="518" height="1625" viewBox="0 876 518 1625" preserveAspectRatio="none"><g id="Group 90" xmlns="http://www.w3.org/2000/svg">
+<rect id="Rectangle 47" y="1395" width="519" height="380" fill="url(#paint2_linear_2101_199)"/>
+<g id="c3a8b16172eb27440e0ca5f2f60223b3 1">
+<rect x="518" y="1395" width="518" height="519" transform="rotate(-180 518 1395)" fill="url(#pattern1_2101_199)" style="mix-blend-mode:luminosity"/>
+</g>
+<g id="c3a8b16172eb27440e0ca5f2f60223b3 2">
+<rect width="519" height="726" transform="matrix(-1 0 0 1 519 1775)" fill="url(#pattern2_2101_199)" style="mix-blend-mode:luminosity"/>
+</g>
+</g><defs><linearGradient id="paint2_linear_2101_199" x1="259.5" y1="1395" x2="260" y2="1775" gradientUnits="userSpaceOnUse" xmlns="http://www.w3.org/2000/svg">
+<stop stop-color="#FFE2E2"/>
+<stop offset="1" stop-color="#FF9B9B"/>
+</linearGradient><pattern id="pattern1_2101_199" patternContentUnits="objectBoundingBox" width="1" height="1" xmlns="http://www.w3.org/2000/svg">
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#image1_2101_199" transform="matrix(0.00136132 0 0 0.0013587 -0.0019305 -0.0116824)"/>
+</pattern><image id="image1_2101_199" data-name="c3a8b16172eb27440e0ca5f2f60223b3(edit).jpg" width="736" height="1051" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/figma/images/image1_2101_199.png" xmlns="http://www.w3.org/2000/svg"/><pattern id="pattern2_2101_199" patternContentUnits="objectBoundingBox" width="1" height="1" xmlns="http://www.w3.org/2000/svg">
+<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#image2_2101_199" transform="matrix(0.00136132 0 0 0.000971299 -0.0019305 -0.0207482)"/>
+</pattern><image id="image2_2101_199" data-name="c3a8b16172eb27440e0ca5f2f60223b3.jpg" width="736" height="1051" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="/figma/images/image2_2101_199.jpg" xmlns="http://www.w3.org/2000/svg"/></defs></svg>

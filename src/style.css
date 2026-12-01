@@ -1,0 +1,28 @@
+﻿@font-face {
+  font-family: 'Helvetica Neue';
+  src: url('/fonts/helvetica-neue-roman.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+:root {
+  font-family: 'Helvetica Neue';
+  font-synthesis: none;
+  color-scheme: light;
+  background: #8d1616;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input { font: inherit; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

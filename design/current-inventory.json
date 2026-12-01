@@ -1,0 +1,7072 @@
+[
+  {
+    "frame": 291,
+    "width": 373,
+    "height": 4816,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "14",
+        "parent": "Group 470"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "14",
+        "parent": "Group 470"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "fontSize": "20",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "dress",
+        "text": "dress",
+        "fontSize": "80",
+        "parent": "Group 429"
+      },
+      {
+        "id": "code",
+        "text": "code",
+        "fontSize": "80",
+        "parent": "Group 429"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\n",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "ул. Рубинштейна, 40/11",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "text": "открыть\nкарту",
+        "fontSize": "80",
+        "parent": "Group 428"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "80",
+        "parent": "Group 427"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "24",
+        "parent": "Group 427"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "80",
+        "parent": "Group 430"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ â¨Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ â Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼â¨Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ â¨Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить \nи как это довезти — с радостью примем\nподарки в конвертах с вложенными \nпожеланиями нашей семье ",
+        "fontSize": "14",
+        "parent": "Group 99"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "80",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли\nбыть с нами\nв этот день?",
+        "fontSize": "40",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "14",
+        "parent": "Group 432"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "14",
+        "parent": "Group 104"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "14",
+        "parent": "Group 105"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "14",
+        "parent": "Group 106"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "40",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "40",
+        "parent": "Frame 291"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "30",
+        "parent": "Frame 291"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "30",
+        "parent": "Frame 291"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "30",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "40",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "40",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "14",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "40",
+        "parent": "Frame 291"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "24",
+        "parent": "Group 121"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым\nвопросам",
+        "fontSize": "40",
+        "parent": "Group 433"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "20",
+        "parent": "Group 433"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "20",
+        "parent": "Group 433"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "20",
+        "parent": "Group 433"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "20",
+        "parent": "Group 433"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑ Ð¸ ÑÑÐµÐ¿ÐµÑâ¨Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить\nс нами радость и трепет\nдня нашей свадьбы",
+        "fontSize": "14",
+        "parent": "Group 420"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "373",
+          "height": "4816",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-370",
+          "width": "1194",
+          "height": "679",
+          "fill": "url(#pattern0_1860_12108)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "374",
+          "height": "679",
+          "fill": "url(#paint0_linear_1860_12108)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Group 470",
+        "tag": "g",
+        "text": "\nAnna\nNikita &\n",
+        "attributes": {
+          "id": "Group 470",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "506",
+          "y": "3245",
+          "width": "639",
+          "height": "339",
+          "transform": "rotate(-180 506 3245)",
+          "fill": "url(#pattern1_1860_12108)",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "Group 471",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 471",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "x": "-20",
+          "y": "1927",
+          "width": "413",
+          "height": "758",
+          "fill": "url(#pattern2_1860_12108)",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "x": "-133",
+          "y": "1051",
+          "width": "640",
+          "height": "516",
+          "fill": "url(#paint1_linear_1860_12108)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "x": "-132",
+          "y": "1567",
+          "width": "639",
+          "height": "360",
+          "fill": "url(#pattern3_1860_12108)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "x": "-133",
+          "y": "4026",
+          "width": "639",
+          "height": "315",
+          "fill": "url(#pattern4_1860_12108)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "414",
+          "height": "758",
+          "transform": "matrix(-1 0 0 1 394 1927)",
+          "fill": "url(#paint2_linear_1860_12108)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Group 424 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 424 1",
+          "x": "-20",
+          "y": "4341",
+          "width": "413",
+          "height": "475",
+          "fill": "url(#pattern5_1860_12108)",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "781",
+          "height": "639",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 -133 3245)",
+          "fill": "url(#paint3_linear_1860_12108)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "элегантность\nромантизм лаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "attributes": {
+          "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12108)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "Group 429",
+        "tag": "g",
+        "text": "\ndress\ncode\n",
+        "attributes": {
+          "id": "Group 429",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "Vector_9",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_9",
+          "filter": "url(#filter2_f_1860_12108)",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "Group 428",
+        "tag": "g",
+        "text": "\n\n \nул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n",
+        "attributes": {
+          "id": "Group 428",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "Group 427",
+        "tag": "g",
+        "text": "\n16:00\nсбор гостей\n",
+        "attributes": {
+          "id": "Group 427",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "x": "-133",
+          "y": "679",
+          "width": "641",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12108)",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "x": "-133",
+          "y": "2685",
+          "width": "638",
+          "height": "221",
+          "fill": "#9F1717",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "Group 430",
+        "tag": "g",
+        "text": "\nподарки\n\nне ломайте голову что подарить  и как это довезти — с радостью примем подарки в конвертах с вложенными  пожеланиями нашей семье \n\n\n\n\n",
+        "attributes": {
+          "id": "Group 430",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "25.07.27",
+        "tag": "path",
+        "text": "25.07.27",
+        "attributes": {
+          "id": "25.07.27",
+          "fill": "url(#paint11_linear_1860_12108)",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "Vector_11",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_11",
+          "filter": "url(#filter4_f_1860_12108)",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "Vector_12",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_12",
+          "filter": "url(#filter5_f_1860_12108)",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint12_linear_1860_12108)",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Group 432",
+        "tag": "g",
+        "text": "\nимя и фамилия\n\n\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n\n",
+        "attributes": {
+          "id": "Group 432",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint13_linear_1860_12108)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "40",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint14_linear_1860_12108)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "40",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint15_linear_1860_12108)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "40",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint16_linear_1860_12108)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "40",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "Group 121",
+        "tag": "g",
+        "text": "\nдо встречи в этот особенный день через:\n\n\n\n",
+        "attributes": {
+          "id": "Group 121",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "Group 123",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 123",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "Group 433",
+        "tag": "g",
+        "text": "\nобращайтесь по любым вопросам\n\nНикита\nтелеграм\nАнна\nтелеграм\n",
+        "attributes": {
+          "id": "Group 433",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": "Group 420",
+        "tag": "g",
+        "text": "\nдорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы\n\n\n\n",
+        "attributes": {
+          "id": "Group 420",
+          "data-variant-layer": "43"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 290,
+    "width": 413,
+    "height": 4986,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "14",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "14",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "14",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "14",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "59.1742",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "59.1742",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "295.871",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "90.0477",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "90.0477",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "207.11",
+        "parent": "W"
+      },
+      {
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "fontSize": "24",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "dress",
+        "text": "dress",
+        "fontSize": "80",
+        "parent": "Group 429"
+      },
+      {
+        "id": "code",
+        "text": "code",
+        "fontSize": "80",
+        "parent": "Group 429"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\n",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "ул. Рубинштейна, 40/11",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "text": "открыть\nкарту",
+        "fontSize": "80",
+        "parent": "Group 428"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "80",
+        "parent": "Group 427"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "24",
+        "parent": "Group 427"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "80",
+        "parent": "Group 430"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ â¨Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ â Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼â¨Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ â¨Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить \nи как это довезти — с радостью примем\nподарки в конвертах с вложенными \nпожеланиями нашей семье ",
+        "fontSize": "14",
+        "parent": "Group 99"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "80",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли\nбыть с нами\nв этот день?",
+        "fontSize": "50",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "14",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "14",
+        "parent": "Group 104"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "14",
+        "parent": "Group 105"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "14",
+        "parent": "Group 106"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "50",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "14",
+        "parent": "Group 431"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "50",
+        "parent": "Group 431"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "40",
+        "parent": "Group 431"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "40",
+        "parent": "Group 431"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "40",
+        "parent": "Group 431"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "14",
+        "parent": "Group 431"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "50",
+        "parent": "Group 431"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "14",
+        "parent": "Group 431"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "50",
+        "parent": "Group 431"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "14",
+        "parent": "Group 431"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "50",
+        "parent": "Group 431"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "24",
+        "parent": "Group 121"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым\nвопросам",
+        "fontSize": "50",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "24",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "24",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "24",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "24",
+        "parent": "Frame 290"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑ Ð¸ ÑÑÐµÐ¿ÐµÑâ¨Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить\nс нами радость и трепет\nдня нашей свадьбы",
+        "fontSize": "14",
+        "parent": "Group 420"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "413",
+          "height": "4986",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-430",
+          "width": "1354",
+          "height": "770",
+          "fill": "url(#pattern0_1860_12001)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "414",
+          "height": "770",
+          "fill": "url(#paint0_linear_1860_12001)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "526",
+          "y": "3336",
+          "width": "639",
+          "height": "339",
+          "transform": "rotate(-180 526 3336)",
+          "fill": "url(#pattern1_1860_12001)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "y": "2018",
+          "width": "413",
+          "height": "758",
+          "fill": "url(#pattern2_1860_12001)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "x": "-113",
+          "y": "1142",
+          "width": "640",
+          "height": "516",
+          "fill": "url(#paint1_linear_1860_12001)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "x": "-112",
+          "y": "1658",
+          "width": "639",
+          "height": "360",
+          "fill": "url(#pattern3_1860_12001)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "x": "-113",
+          "y": "4204",
+          "width": "639",
+          "height": "315",
+          "fill": "url(#pattern4_1860_12001)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "414",
+          "height": "758",
+          "transform": "matrix(-1 0 0 1 414 2018)",
+          "fill": "url(#paint2_linear_1860_12001)",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Group 424 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 424 1",
+          "y": "4511",
+          "width": "413",
+          "height": "475",
+          "fill": "url(#pattern5_1860_12001)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "868",
+          "height": "639",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 -113 3336)",
+          "fill": "url(#paint3_linear_1860_12001)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "элегантность\nромантизм лаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "attributes": {
+          "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12001)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "Group 429",
+        "tag": "g",
+        "text": "\ndress\ncode\n",
+        "attributes": {
+          "id": "Group 429",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "Vector",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector",
+          "filter": "url(#filter2_f_1860_12001)",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "Group 428",
+        "tag": "g",
+        "text": "\n\n \nул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n",
+        "attributes": {
+          "id": "Group 428",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Group 427",
+        "tag": "g",
+        "text": "\n16:00\nсбор гостей\n",
+        "attributes": {
+          "id": "Group 427",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "x": "-113",
+          "y": "770",
+          "width": "641",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12001)",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "x": "-113",
+          "y": "2776",
+          "width": "638",
+          "height": "221",
+          "fill": "#9F1717",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "Group 430",
+        "tag": "g",
+        "text": "\nподарки\n\nне ломайте голову что подарить  и как это довезти — с радостью примем подарки в конвертах с вложенными  пожеланиями нашей семье \n\n\n\n\n",
+        "attributes": {
+          "id": "Group 430",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "25.07.27",
+        "tag": "path",
+        "text": "25.07.27",
+        "attributes": {
+          "id": "25.07.27",
+          "fill": "url(#paint11_linear_1860_12001)",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "Vector_3",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_3",
+          "filter": "url(#filter4_f_1860_12001)",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Vector_4",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_4",
+          "filter": "url(#filter5_f_1860_12001)",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint12_linear_1860_12001)",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "39",
+          "y1": "3491.5",
+          "x2": "374",
+          "y2": "3491.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Group 107",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 107",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "Group 431",
+        "tag": "g",
+        "text": "\ndays\n365\n:\n:\n:\nhours\n20\nminutes\n50\nseconds\n40\n",
+        "attributes": {
+          "id": "Group 431",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "Group 121",
+        "tag": "g",
+        "text": "\nдо встречи в этот особенный день через:\n\n\n\n",
+        "attributes": {
+          "id": "Group 121",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "Group 123",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 123",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "tag": "path",
+        "text": "обращайтесь по любым вопросам",
+        "attributes": {
+          "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+          "fill": "url(#paint19_linear_1860_12001)",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "Line 2",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 2",
+          "x1": "39",
+          "y1": "4132.5",
+          "x2": "374",
+          "y2": "4132.5",
+          "stroke": "url(#paint20_linear_1860_12001)",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "tag": "path",
+        "text": "Никита",
+        "attributes": {
+          "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+          "fill": "#CD2323",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "ÐÐ½Ð½Ð°",
+        "tag": "path",
+        "text": "Анна",
+        "attributes": {
+          "id": "ÐÐ½Ð½Ð°",
+          "fill": "#CD2323",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "Group 420",
+        "tag": "g",
+        "text": "\nдорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы\n\n\n\n",
+        "attributes": {
+          "id": "Group 420",
+          "data-variant-layer": "41"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 289,
+    "width": 639,
+    "height": 5514,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "14",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "14",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "14",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "14",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "67.0196",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "67.0196",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "335.098",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "101.986",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "101.986",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "234.569",
+        "parent": "W"
+      },
+      {
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑ Ð¸ ÑÑÐµÐ¿ÐµÑâ¨Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить\nс нами радость и трепет\nдня нашей свадьбы",
+        "fontSize": "14",
+        "parent": "Group 420"
+      },
+      {
+        "id": "dress",
+        "text": "dress",
+        "fontSize": "90",
+        "parent": "Group 423"
+      },
+      {
+        "id": "code",
+        "text": "code",
+        "fontSize": "90",
+        "parent": "Group 423"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\n",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "ул. Рубинштейна, 40/11",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "24",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "text": "открыть\nкарту",
+        "fontSize": "90",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "90",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "90",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "14",
+        "parent": "Group 99"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "90",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли\nбыть с нами\nв этот день?",
+        "fontSize": "50",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "14",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "14",
+        "parent": "Group 104"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "14",
+        "parent": "Group 105"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "14",
+        "parent": "Group 106"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "50",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "20",
+        "parent": "Group 426"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "66",
+        "parent": "Group 426"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "50",
+        "parent": "Group 426"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "50",
+        "parent": "Group 426"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "50",
+        "parent": "Group 426"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "20",
+        "parent": "Group 426"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "66",
+        "parent": "Group 426"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "20",
+        "parent": "Group 426"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "66",
+        "parent": "Group 426"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "20",
+        "parent": "Group 426"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "66",
+        "parent": "Group 426"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "24",
+        "parent": "Group 121"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым\nвопросам",
+        "fontSize": "50",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "24",
+        "parent": "Frame 289"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "639",
+          "height": "5514",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-428",
+          "width": "1576",
+          "height": "896",
+          "fill": "url(#pattern0_1832_12003)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "640",
+          "height": "896",
+          "fill": "url(#paint0_linear_1832_12003)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "639",
+          "y": "3635",
+          "width": "639",
+          "height": "339",
+          "transform": "rotate(-180 639 3635)",
+          "fill": "url(#pattern1_1832_12003)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "y": "2144",
+          "width": "639",
+          "height": "990",
+          "fill": "url(#pattern2_1832_12003)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "y": "1268",
+          "width": "640",
+          "height": "516",
+          "fill": "url(#paint1_linear_1832_12003)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "x": "1",
+          "y": "1784",
+          "width": "639",
+          "height": "360",
+          "fill": "url(#pattern3_1832_12003)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "4503",
+          "width": "639",
+          "height": "315",
+          "fill": "url(#pattern4_1832_12003)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "638",
+          "height": "990",
+          "transform": "matrix(-1 0 0 1 639 2144)",
+          "fill": "url(#paint2_linear_1832_12003)",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Group 424 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 424 1",
+          "y": "4818",
+          "width": "639",
+          "height": "735",
+          "fill": "url(#pattern5_1832_12003)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "868",
+          "height": "639",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 3635)",
+          "fill": "url(#paint3_linear_1832_12003)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "элегантность\nромантизм лаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "attributes": {
+          "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1832_12003)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "Group 420",
+        "tag": "g",
+        "text": "\nдорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы\n\n\n\n",
+        "attributes": {
+          "id": "Group 420",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "Group 423",
+        "tag": "g",
+        "text": "\ndress\ncode\n",
+        "attributes": {
+          "id": "Group 423",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "Vector_2",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_2",
+          "filter": "url(#filter3_f_1832_12003)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "tag": "path",
+        "text": "\n \nул. Рубинштейна, 40/11\nСезоны в Social Club\n",
+        "attributes": {
+          "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+          "fill": "#B2181F",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "tag": "g",
+        "text": "открыть карту",
+        "attributes": {
+          "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "16:00",
+        "tag": "path",
+        "text": "16:00",
+        "attributes": {
+          "id": "16:00",
+          "fill": "url(#paint9_linear_1832_12003)",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "tag": "path",
+        "text": "сбор гостей",
+        "attributes": {
+          "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+          "fill": "#B2181F",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "896",
+          "width": "641",
+          "height": "372",
+          "fill": "url(#pattern6_1832_12003)",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "y": "3134",
+          "width": "638",
+          "height": "162",
+          "fill": "#9F1717",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "tag": "path",
+        "text": "подарки",
+        "attributes": {
+          "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+          "fill": "url(#paint10_linear_1832_12003)",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Group 99",
+        "tag": "g",
+        "text": "\nне ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье \n",
+        "attributes": {
+          "id": "Group 99",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Vector_3",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_3",
+          "filter": "url(#filter4_f_1832_12003)",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "25.07.27",
+        "tag": "path",
+        "text": "25.07.27",
+        "attributes": {
+          "id": "25.07.27",
+          "fill": "url(#paint11_linear_1832_12003)",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Vector_4",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_4",
+          "filter": "url(#filter5_f_1832_12003)",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "Vector_5",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_5",
+          "filter": "url(#filter6_f_1832_12003)",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint12_linear_1832_12003)",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "133",
+          "y1": "3790.5",
+          "x2": "506",
+          "y2": "3790.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "Group 107",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 107",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "Group 426",
+        "tag": "g",
+        "text": "\ndays\n365\n:\n:\n:\nhours\n20\nminutes\n50\nseconds\n40\n\nдо встречи в этот особенный день через:\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 426",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "Group 123",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 123",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "tag": "path",
+        "text": "обращайтесь по любым вопросам",
+        "attributes": {
+          "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+          "fill": "url(#paint19_linear_1832_12003)",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "Line 2",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 2",
+          "x1": "133",
+          "y1": "4431.5",
+          "x2": "507",
+          "y2": "4431.5",
+          "stroke": "url(#paint20_linear_1832_12003)",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "tag": "path",
+        "text": "Никита",
+        "attributes": {
+          "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+          "fill": "#CD2323",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": "ÐÐ½Ð½Ð°",
+        "tag": "path",
+        "text": "Анна",
+        "attributes": {
+          "id": "ÐÐ½Ð½Ð°",
+          "fill": "#CD2323",
+          "data-variant-layer": "43"
+        }
+      },
+      {
+        "index": 44,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+          "data-variant-layer": "44"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 292,
+    "width": 767,
+    "height": 5819,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "81.1709",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "81.1709",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "405.854",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "123.521",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "123.521",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "284.098",
+        "parent": "W"
+      },
+      {
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость\nи трепет дня нашей свадьбы",
+        "fontSize": "20",
+        "parent": "Group 434"
+      },
+      {
+        "id": "dress",
+        "text": "dress",
+        "fontSize": "100",
+        "parent": "Group 438"
+      },
+      {
+        "id": "code",
+        "text": "code",
+        "fontSize": "100",
+        "parent": "Group 438"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "100",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\nул. Рубинштейна, 40/11",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "text": "открыть\nкарту",
+        "fontSize": "100",
+        "parent": "Group 435"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "100",
+        "parent": "Group 436"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "30",
+        "parent": "Group 436"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "100",
+        "parent": "Group 437"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли\nбыть с нами\nв этот день?",
+        "fontSize": "70",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "20",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "20",
+        "parent": "Group 439"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "20",
+        "parent": "Group 440"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "20",
+        "parent": "Group 441"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "70",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "90",
+        "parent": "Frame 292"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "60",
+        "parent": "Frame 292"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "60",
+        "parent": "Frame 292"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "60",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "90",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "90",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "90",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "30",
+        "parent": "Frame 292"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ â¨Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым \nвопросам",
+        "fontSize": "70",
+        "parent": "Group 444"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "30",
+        "parent": "Group 443"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 443"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "30",
+        "parent": "Group 443"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 443"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "767",
+          "height": "5819",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-364",
+          "width": "1576",
+          "height": "896",
+          "fill": "url(#pattern0_1860_12211)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "768",
+          "height": "896",
+          "fill": "url(#paint0_linear_1860_12211)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "767",
+          "y": "3753",
+          "width": "767",
+          "height": "339",
+          "transform": "rotate(-180 767 3753)",
+          "fill": "url(#pattern1_1860_12211)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "y": "2144",
+          "width": "767",
+          "height": "1057",
+          "fill": "url(#pattern2_1860_12211)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "y": "1268",
+          "width": "768",
+          "height": "516",
+          "fill": "url(#paint1_linear_1860_12211)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "y": "1784",
+          "width": "767",
+          "height": "360",
+          "fill": "url(#pattern3_1860_12211)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "4621",
+          "width": "767",
+          "height": "315",
+          "fill": "url(#pattern4_1860_12211)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "768",
+          "height": "1057",
+          "transform": "matrix(-1 0 0 1 768 2144)",
+          "fill": "url(#paint2_linear_1860_12211)",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Group 424 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 424 1",
+          "y": "4936",
+          "width": "767",
+          "height": "883",
+          "fill": "url(#pattern5_1860_12211)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "868",
+          "height": "767",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 3753)",
+          "fill": "url(#paint3_linear_1860_12211)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "элегантность\nромантизм лаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "attributes": {
+          "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12211)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "Group 434",
+        "tag": "g",
+        "text": "\nдорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы\n\n\n\n",
+        "attributes": {
+          "id": "Group 434",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "Group 438",
+        "tag": "g",
+        "text": "\ndress\ncode\n",
+        "attributes": {
+          "id": "Group 438",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "Vector_2",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_2",
+          "filter": "url(#filter3_f_1860_12211)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "896",
+          "width": "769",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12211)",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "y": "3201",
+          "width": "766",
+          "height": "213",
+          "fill": "#9F1717",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "tag": "path",
+        "text": "подарки",
+        "attributes": {
+          "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+          "fill": "url(#paint7_linear_1860_12211)",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "tag": "path",
+        "text": "не ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье ",
+        "attributes": {
+          "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+          "fill": "#FFE4E4",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "Vector_3",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_3",
+          "filter": "url(#filter4_f_1860_12211)",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "Group 437",
+        "tag": "g",
+        "text": "\n\n\n ул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n\n\n16:00\nсбор гостей\n\n25.07.27\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 437",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint12_linear_1860_12211)",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "94",
+          "y1": "3908.5",
+          "x2": "673",
+          "y2": "3908.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "Group 442",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 442",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint13_linear_1860_12211)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "90",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint14_linear_1860_12211)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "90",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint15_linear_1860_12211)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "90",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint16_linear_1860_12211)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "90",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "tag": "path",
+        "text": "до встречи в этот особенный день через:",
+        "attributes": {
+          "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+          "fill": "#FF9393",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": "Vector_6",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_6",
+          "filter": "url(#filter7_f_1860_12211)",
+          "data-variant-layer": "43"
+        }
+      },
+      {
+        "index": 44,
+        "id": "Group 123",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 123",
+          "data-variant-layer": "44"
+        }
+      },
+      {
+        "index": 45,
+        "id": "Group 444",
+        "tag": "g",
+        "text": "\nобращайтесь по любым  вопросам\n\n\nНикита\nтелеграм\nАнна\nтелеграм\n\n",
+        "attributes": {
+          "id": "Group 444",
+          "data-variant-layer": "45"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 293,
+    "width": 1023,
+    "height": 6850,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "24",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "24",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "24",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "24",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "453.762",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "317.633",
+        "parent": "W"
+      },
+      {
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "элегантность\nромантизм\nлаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "dress",
+        "text": "dress",
+        "fontSize": "120",
+        "parent": "Group 448"
+      },
+      {
+        "id": "code",
+        "text": "code",
+        "fontSize": "120",
+        "parent": "Group 448"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "120",
+        "parent": "Group 449"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "24",
+        "parent": "Group 449"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\nул. Рубинштейна, 40/11",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
+        "text": "открыть\nкарту",
+        "fontSize": "120",
+        "parent": "Group 445"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "120",
+        "parent": "Group 446"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "30",
+        "parent": "Group 446"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "120",
+        "parent": "Group 447"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость\nи трепет дня нашей свадьбы",
+        "fontSize": "24",
+        "parent": "Group 458"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли\nбыть с нами\nв этот день?",
+        "fontSize": "80",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "24",
+        "parent": "Group 454"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "24",
+        "parent": "Group 450"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "24",
+        "parent": "Group 451"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "24",
+        "parent": "Group 452"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "80",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "100",
+        "parent": "Frame 293"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "70",
+        "parent": "Frame 293"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "70",
+        "parent": "Frame 293"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "70",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "100",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "100",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "100",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "30",
+        "parent": "Frame 293"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым вопросам",
+        "fontSize": "80",
+        "parent": "Group 457"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "30",
+        "parent": "Group 456"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 456"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "30",
+        "parent": "Group 456"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 456"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "1023",
+          "height": "6850",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-236",
+          "width": "1576",
+          "height": "1008",
+          "fill": "url(#pattern0_1860_12329)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "1024",
+          "height": "1008",
+          "fill": "url(#paint0_linear_1860_12329)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "1023",
+          "y": "4252",
+          "width": "1023",
+          "height": "339",
+          "transform": "rotate(-180 1023 4252)",
+          "fill": "url(#pattern1_1860_12329)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "x": "-1",
+          "y": "2360",
+          "width": "1025",
+          "height": "1231",
+          "fill": "url(#pattern2_1860_12329)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "x": "-1",
+          "y": "1380",
+          "width": "1026",
+          "height": "620",
+          "fill": "url(#paint1_linear_1860_12329)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "x": "-1",
+          "y": "2000",
+          "width": "1025",
+          "height": "360",
+          "fill": "url(#pattern3_1860_12329)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "5358",
+          "width": "1023",
+          "height": "315",
+          "fill": "url(#pattern4_1860_12329)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "1026",
+          "height": "1231",
+          "transform": "matrix(-1 0 0 1 1025 2360)",
+          "fill": "url(#paint2_linear_1860_12329)",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Group 424 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 424 1",
+          "y": "5673",
+          "width": "1024",
+          "height": "1177",
+          "fill": "url(#pattern5_1860_12329)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "1106",
+          "height": "1023",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 4252)",
+          "fill": "url(#paint3_linear_1860_12329)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "элегантность\nромантизм лаконичность\nминимализм\nутонченность\nкомфорт\nрасслабленность\nкреатив\nвыразительность",
+        "attributes": {
+          "id": "ÑÐ»ÐµÐ³Ð°Ð½ÑÐ½Ð¾ÑÑÑ ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼â¨Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼ ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ ÐºÐ¾Ð¼ÑÐ¾ÑÑ ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ ÐºÑÐµÐ°ÑÐ¸Ð² Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12329)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "Group 448",
+        "tag": "g",
+        "text": "\ndress\ncode\n",
+        "attributes": {
+          "id": "Group 448",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "Vector",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector",
+          "filter": "url(#filter2_f_1860_12329)",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "1008",
+          "width": "1025",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12329)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "x": "-1",
+          "y": "3591",
+          "width": "1024",
+          "height": "322",
+          "fill": "#9F1717",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Group 449",
+        "tag": "g",
+        "text": "\nподарки\nне ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье \n\n\n\n",
+        "attributes": {
+          "id": "Group 449",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "Group 447",
+        "tag": "g",
+        "text": "\n\n\n ул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n\n\n16:00\nсбор гостей\n\n25.07.27\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 447",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "Group 458",
+        "tag": "g",
+        "text": "\nдорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы\n\n\n\n",
+        "attributes": {
+          "id": "Group 458",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸â¨Ð±ÑÑÑ Ñ Ð½Ð°Ð¼Ð¸â¨Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint12_linear_1860_12329)",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "Group 454",
+        "tag": "g",
+        "text": "\nимя и фамилия\n\n",
+        "attributes": {
+          "id": "Group 454",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Group 453",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 453",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint13_linear_1860_12329)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "100",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint14_linear_1860_12329)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "100",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint15_linear_1860_12329)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "100",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint16_linear_1860_12329)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "100",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "tag": "path",
+        "text": "до встречи в этот особенный день через:",
+        "attributes": {
+          "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+          "fill": "#FF9393",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "Vector_6",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_6",
+          "filter": "url(#filter7_f_1860_12329)",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "Group 455",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 455",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "Group 457",
+        "tag": "g",
+        "text": "\nобращайтесь по любым вопросам\n\n\nНикита\nтелеграм\nАнна\nтелеграм\n\n",
+        "attributes": {
+          "id": "Group 457",
+          "data-variant-layer": "42"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 294,
+    "width": 1279,
+    "height": 6865,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "24",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "24",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "453.762",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "317.633",
+        "parent": "W"
+      },
+      {
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "выразительность",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "text": "креатив",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "расслабленность",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "text": "комфорт",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "утонченность",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "text": "минимализм",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "text": "лаконичность",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "text": "романтизм",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "dress code",
+        "text": "dress code",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "120",
+        "parent": "Group 460"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "24",
+        "parent": "Group 460"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\nул. Рубинштейна, 40/11",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
+        "text": "открыть карту",
+        "fontSize": "120",
+        "parent": "Group 459"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "120",
+        "parent": "Group 446"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "30",
+        "parent": "Group 446"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость\nи трепет дня нашей свадьбы",
+        "fontSize": "24",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли быть\nс нами в этот день?",
+        "fontSize": "90",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "24",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "24",
+        "parent": "Group 450"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "24",
+        "parent": "Group 451"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "24",
+        "parent": "Group 452"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "90",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 294"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 294"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "120",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым вопросам",
+        "fontSize": "90",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Frame 294"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "1279",
+          "height": "6865",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "-108",
+          "width": "1576",
+          "height": "848",
+          "fill": "url(#pattern0_1860_12453)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "1280",
+          "height": "848",
+          "fill": "url(#paint0_linear_1860_12453)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "1279",
+          "y": "4326",
+          "width": "1279",
+          "height": "426",
+          "transform": "rotate(-180 1279 4326)",
+          "fill": "url(#pattern1_1860_12453)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "y": "2360",
+          "width": "1279",
+          "height": "1231",
+          "fill": "url(#pattern2_1860_12453)",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "y": "1331",
+          "width": "1280",
+          "height": "669",
+          "fill": "url(#paint1_linear_1860_12453)",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "y": "2000",
+          "width": "1279",
+          "height": "360",
+          "fill": "url(#pattern3_1860_12453)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "5497",
+          "width": "1279",
+          "height": "348",
+          "fill": "url(#pattern4_1860_12453)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "Group 461 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 461 1",
+          "y": "5845",
+          "width": "1279",
+          "height": "1020",
+          "fill": "url(#pattern5_1860_12453)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "1280",
+          "height": "1231",
+          "transform": "matrix(-1 0 0 1 1280 2360)",
+          "fill": "url(#paint2_linear_1860_12453)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 59",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 59",
+          "y": "848",
+          "width": "1279",
+          "height": "111",
+          "fill": "#700001",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "1171",
+          "height": "1279",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 4326)",
+          "fill": "url(#paint3_linear_1860_12453)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "выразительность",
+        "attributes": {
+          "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12453)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "tag": "path",
+        "text": "креатив",
+        "attributes": {
+          "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+          "fill": "url(#paint5_linear_1860_12453)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "расслабленность",
+        "attributes": {
+          "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint6_linear_1860_12453)",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "tag": "path",
+        "text": "комфорт",
+        "attributes": {
+          "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+          "fill": "url(#paint7_linear_1860_12453)",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "утонченность",
+        "attributes": {
+          "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint8_linear_1860_12453)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "tag": "path",
+        "text": "минимализм",
+        "attributes": {
+          "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+          "fill": "url(#paint9_linear_1860_12453)",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "лаконичность",
+        "attributes": {
+          "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint10_linear_1860_12453)",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "tag": "path",
+        "text": "романтизм",
+        "attributes": {
+          "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+          "fill": "url(#paint11_linear_1860_12453)",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "dress code",
+        "tag": "path",
+        "text": "dress code",
+        "attributes": {
+          "id": "dress code",
+          "fill": "url(#paint12_linear_1860_12453)",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "25",
+        "tag": "path",
+        "text": "25",
+        "attributes": {
+          "id": "25",
+          "fill": "#B72128",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "07",
+        "tag": "path",
+        "text": "07",
+        "attributes": {
+          "id": "07",
+          "fill": "#B72128",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Vector",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector",
+          "filter": "url(#filter2_f_1860_12453)",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "959",
+          "width": "1281",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12453)",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "y": "3591",
+          "width": "1278",
+          "height": "309",
+          "fill": "#9F1717",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "Group 460",
+        "tag": "g",
+        "text": "\nподарки\nне ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье \n\n\n\n",
+        "attributes": {
+          "id": "Group 460",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Group 459",
+        "tag": "g",
+        "text": "\n\n ул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n",
+        "attributes": {
+          "id": "Group 459",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "Group 446",
+        "tag": "g",
+        "text": "\n16:00\nсбор гостей\n",
+        "attributes": {
+          "id": "Group 446",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "25.07.27",
+        "tag": "path",
+        "text": "25.07.27",
+        "attributes": {
+          "id": "25.07.27",
+          "fill": "url(#paint17_linear_1860_12453)",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "Vector_3",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_3",
+          "filter": "url(#filter4_f_1860_12453)",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "Vector_4",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_4",
+          "filter": "url(#filter5_f_1860_12453)",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "tag": "path",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы",
+        "attributes": {
+          "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+          "fill": "#FFE6E8",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "Vector_5",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_5",
+          "filter": "url(#filter6_f_1860_12453)",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint18_linear_1860_12453)",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "168",
+          "y1": "4512.5",
+          "x2": "1112",
+          "y2": "4512.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "Group 453",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 453",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "43"
+        }
+      },
+      {
+        "index": 44,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "44"
+        }
+      },
+      {
+        "index": 45,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "45"
+        }
+      },
+      {
+        "index": 46,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint19_linear_1860_12453)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "46"
+        }
+      },
+      {
+        "index": 47,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "47"
+        }
+      },
+      {
+        "index": 48,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "48"
+        }
+      },
+      {
+        "index": 49,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "49"
+        }
+      },
+      {
+        "index": 50,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint20_linear_1860_12453)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "50"
+        }
+      },
+      {
+        "index": 51,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint21_linear_1860_12453)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "51"
+        }
+      },
+      {
+        "index": 52,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint22_linear_1860_12453)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "52"
+        }
+      },
+      {
+        "index": 53,
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "tag": "path",
+        "text": "до встречи в этот особенный день через:",
+        "attributes": {
+          "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+          "fill": "#FF9393",
+          "data-variant-layer": "53"
+        }
+      },
+      {
+        "index": 54,
+        "id": "Vector_6",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_6",
+          "filter": "url(#filter7_f_1860_12453)",
+          "data-variant-layer": "54"
+        }
+      },
+      {
+        "index": 55,
+        "id": "Group 455",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 455",
+          "data-variant-layer": "55"
+        }
+      },
+      {
+        "index": 56,
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "tag": "path",
+        "text": "обращайтесь по любым вопросам",
+        "attributes": {
+          "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+          "fill": "url(#paint25_linear_1860_12453)",
+          "data-variant-layer": "56"
+        }
+      },
+      {
+        "index": 57,
+        "id": "Line 2",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 2",
+          "x1": "168",
+          "y1": "5408.5",
+          "x2": "1112",
+          "y2": "5408.5",
+          "stroke": "url(#paint26_linear_1860_12453)",
+          "data-variant-layer": "57"
+        }
+      },
+      {
+        "index": 58,
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "tag": "path",
+        "text": "Никита",
+        "attributes": {
+          "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+          "fill": "#CD2323",
+          "data-variant-layer": "58"
+        }
+      },
+      {
+        "index": 59,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+          "data-variant-layer": "59"
+        }
+      },
+      {
+        "index": 60,
+        "id": "ÐÐ½Ð½Ð°",
+        "tag": "path",
+        "text": "Анна",
+        "attributes": {
+          "id": "ÐÐ½Ð½Ð°",
+          "fill": "#CD2323",
+          "data-variant-layer": "60"
+        }
+      },
+      {
+        "index": 61,
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "tag": "g",
+        "text": "телеграм",
+        "attributes": {
+          "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+          "data-variant-layer": "61"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 295,
+    "width": 1439,
+    "height": 6986,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "20",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "20",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "90.7524",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "453.762",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "138.101",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "317.633",
+        "parent": "W"
+      },
+      {
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "выразительность",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "text": "креатив",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "расслабленность",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "text": "комфорт",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "утонченность",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "text": "минимализм",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "text": "лаконичность",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "text": "романтизм",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "dress code",
+        "text": "dress code",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "20",
+        "parent": "Group 466"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "20",
+        "parent": "Group 466"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "20",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\nул. Рубинштейна, 40/11",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
+        "text": "открыть карту",
+        "fontSize": "120",
+        "parent": "Group 459"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "120",
+        "parent": "Group 446"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "30",
+        "parent": "Group 446"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость\nи трепет дня нашей свадьбы",
+        "fontSize": "20",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли быть\nс нами в этот день?",
+        "fontSize": "90",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "24",
+        "parent": "Group 450"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "24",
+        "parent": "Group 451"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "24",
+        "parent": "Group 452"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "90",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 295"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 295"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "120",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "24",
+        "parent": "Frame 295"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым вопросам",
+        "fontSize": "90",
+        "parent": "Group 465"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 464"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "1439",
+          "height": "6986",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "y": "-175",
+          "width": "1576",
+          "height": "1023",
+          "fill": "url(#pattern0_1860_12595)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "1439",
+          "height": "848",
+          "fill": "url(#paint0_linear_1860_12595)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "1439",
+          "y": "4376",
+          "width": "1439",
+          "height": "476",
+          "transform": "rotate(-180 1439 4376)",
+          "fill": "url(#pattern1_1860_12595)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "x": "-2",
+          "y": "2360",
+          "width": "1443",
+          "height": "1231",
+          "fill": "url(#pattern2_1860_12595)",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "y": "1331",
+          "width": "1440",
+          "height": "669",
+          "fill": "url(#paint1_linear_1860_12595)",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "x": "-2",
+          "y": "2000",
+          "width": "1443",
+          "height": "420",
+          "fill": "url(#pattern3_1860_12595)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "5547",
+          "width": "1439",
+          "height": "444",
+          "fill": "url(#pattern4_1860_12595)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "Group 461 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Group 461 1",
+          "y": "5991",
+          "width": "1439",
+          "height": "1148",
+          "fill": "url(#pattern5_1860_12595)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "1440",
+          "height": "1171",
+          "transform": "matrix(-1 0 0 1 1440 2420)",
+          "fill": "url(#paint2_linear_1860_12595)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 59",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 59",
+          "x": "1",
+          "y": "848",
+          "width": "1437",
+          "height": "111",
+          "fill": "#700001",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "1171",
+          "height": "1439",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 4376)",
+          "fill": "url(#paint3_linear_1860_12595)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "выразительность",
+        "attributes": {
+          "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12595)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "tag": "path",
+        "text": "креатив",
+        "attributes": {
+          "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+          "fill": "url(#paint5_linear_1860_12595)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "расслабленность",
+        "attributes": {
+          "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint6_linear_1860_12595)",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "tag": "path",
+        "text": "комфорт",
+        "attributes": {
+          "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+          "fill": "url(#paint7_linear_1860_12595)",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "утонченность",
+        "attributes": {
+          "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint8_linear_1860_12595)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "tag": "path",
+        "text": "минимализм",
+        "attributes": {
+          "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+          "fill": "url(#paint9_linear_1860_12595)",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "лаконичность",
+        "attributes": {
+          "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint10_linear_1860_12595)",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "tag": "path",
+        "text": "романтизм",
+        "attributes": {
+          "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+          "fill": "url(#paint11_linear_1860_12595)",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "dress code",
+        "tag": "path",
+        "text": "dress code",
+        "attributes": {
+          "id": "dress code",
+          "fill": "url(#paint12_linear_1860_12595)",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "Group 466",
+        "tag": "g",
+        "text": "\n25\n07\n\n\n\n",
+        "attributes": {
+          "id": "Group 466",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "959",
+          "width": "1441",
+          "height": "372",
+          "fill": "url(#pattern6_1860_12595)",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "x": "-1",
+          "y": "3591",
+          "width": "1440",
+          "height": "309",
+          "fill": "#9F1717",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "tag": "path",
+        "text": "подарки",
+        "attributes": {
+          "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+          "fill": "url(#paint13_linear_1860_12595)",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "tag": "path",
+        "text": "не ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье ",
+        "attributes": {
+          "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+          "fill": "#FFE4E4",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "Vector_2",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_2",
+          "filter": "url(#filter3_f_1860_12595)",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Group 459",
+        "tag": "g",
+        "text": "\n\n ул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n",
+        "attributes": {
+          "id": "Group 459",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "Group 446",
+        "tag": "g",
+        "text": "\n16:00\nсбор гостей\n",
+        "attributes": {
+          "id": "Group 446",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "25.07.27",
+        "tag": "path",
+        "text": "25.07.27",
+        "attributes": {
+          "id": "25.07.27",
+          "fill": "url(#paint17_linear_1860_12595)",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "Vector_3",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_3",
+          "filter": "url(#filter4_f_1860_12595)",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "Vector_4",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_4",
+          "filter": "url(#filter5_f_1860_12595)",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "tag": "path",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы",
+        "attributes": {
+          "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+          "fill": "#FFE6E8",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "Vector_5",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_5",
+          "filter": "url(#filter6_f_1860_12595)",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint18_linear_1860_12595)",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "240",
+          "y1": "4562.5",
+          "x2": "1199",
+          "y2": "4562.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "Group 453",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 453",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "43"
+        }
+      },
+      {
+        "index": 44,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "44"
+        }
+      },
+      {
+        "index": 45,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "45"
+        }
+      },
+      {
+        "index": 46,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint19_linear_1860_12595)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "46"
+        }
+      },
+      {
+        "index": 47,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "47"
+        }
+      },
+      {
+        "index": 48,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "48"
+        }
+      },
+      {
+        "index": 49,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "49"
+        }
+      },
+      {
+        "index": 50,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint20_linear_1860_12595)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "50"
+        }
+      },
+      {
+        "index": 51,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint21_linear_1860_12595)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "51"
+        }
+      },
+      {
+        "index": 52,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint22_linear_1860_12595)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "52"
+        }
+      },
+      {
+        "index": 53,
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "tag": "path",
+        "text": "до встречи в этот особенный день через:",
+        "attributes": {
+          "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+          "fill": "#FF9393",
+          "data-variant-layer": "53"
+        }
+      },
+      {
+        "index": 54,
+        "id": "Vector_6",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_6",
+          "filter": "url(#filter7_f_1860_12595)",
+          "data-variant-layer": "54"
+        }
+      },
+      {
+        "index": 55,
+        "id": "Group 469",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 469",
+          "data-variant-layer": "55"
+        }
+      },
+      {
+        "index": 56,
+        "id": "Group 465",
+        "tag": "g",
+        "text": "\nобращайтесь по любым вопросам\n\n\nНикита\nтелеграм\nАнна\nтелеграм\n\n",
+        "attributes": {
+          "id": "Group 465",
+          "data-variant-layer": "56"
+        }
+      }
+    ]
+  },
+  {
+    "frame": 296,
+    "width": 1919,
+    "height": 7185,
+    "texts": [
+      {
+        "id": "Anna",
+        "text": "Anna",
+        "fontSize": "20",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Nikita &",
+        "text": "Nikita &",
+        "fontSize": "20",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "eddin",
+        "text": "eddin",
+        "fontSize": "110.218",
+        "parent": "Group 419"
+      },
+      {
+        "id": "art",
+        "text": "art",
+        "fontSize": "110.218",
+        "parent": "Group 419"
+      },
+      {
+        "id": "p",
+        "text": "p",
+        "fontSize": "551.089",
+        "parent": "p"
+      },
+      {
+        "id": "y",
+        "text": "y",
+        "fontSize": "167.723",
+        "parent": "Group 419"
+      },
+      {
+        "id": "g",
+        "text": "g",
+        "fontSize": "167.723",
+        "parent": "Group 419"
+      },
+      {
+        "id": "W",
+        "text": "W",
+        "fontSize": "385.762",
+        "parent": "W"
+      },
+      {
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "text": "выразительность",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "text": "креатив",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "расслабленность",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "text": "комфорт",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "text": "утонченность",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "text": "минимализм",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "text": "лаконичность",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "text": "романтизм",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "dress code",
+        "text": "dress code",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "25",
+        "text": "25",
+        "fontSize": "20",
+        "parent": "Group 466"
+      },
+      {
+        "id": "07",
+        "text": "07",
+        "fontSize": "20",
+        "parent": "Group 466"
+      },
+      {
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "text": "подарки",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "text": "не ломайте голову что подарить и как это довезти —\nс радостью примем подарки в конвертах \nс вложенными пожеланиями нашей семье ",
+        "fontSize": "20",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "\nул. Рубинштейна, 40/11",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11",
+        "text": "Сезоны в Social Club",
+        "fontSize": "30",
+        "parent": "Ð¡ÐµÐ·Ð¾Ð½Ñ Ð² Social Clubâ¨ÑÐ». Ð ÑÐ±Ð¸Ð½ÑÑÐµÐ¹Ð½Ð°, 40/11"
+      },
+      {
+        "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
+        "text": "открыть карту",
+        "fontSize": "120",
+        "parent": "Group 459"
+      },
+      {
+        "id": "16:00",
+        "text": "16:00",
+        "fontSize": "120",
+        "parent": "Group 446"
+      },
+      {
+        "id": "ÑÐ±Ð¾Ñ Ð³Ð¾ÑÑÐµÐ¹",
+        "text": "сбор гостей",
+        "fontSize": "30",
+        "parent": "Group 446"
+      },
+      {
+        "id": "25.07.27",
+        "text": "25.07.27",
+        "fontSize": "120",
+        "parent": "Group 467"
+      },
+      {
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость\nи трепет дня нашей свадьбы",
+        "fontSize": "20",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "text": "планируете ли быть\nс нами в этот день?",
+        "fontSize": "90",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "text": "имя и фамилия",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ·Ð°ÑÐµÐ»ÑÐ½Ð¾ Ð±ÑÐ´Ñ!",
+        "text": "обязательно буду!",
+        "fontSize": "24",
+        "parent": "Group 450"
+      },
+      {
+        "id": "Ð´Ð°Ð¼ Ð¾ÑÐ²ÐµÑ Ð¿Ð¾Ð·Ð¶Ðµ",
+        "text": "дам ответ позже",
+        "fontSize": "24",
+        "parent": "Group 451"
+      },
+      {
+        "id": "Ðº ÑÐ¾Ð¶Ð°Ð»ÐµÐ½Ð¸Ñ, Ð½Ðµ Ð¿Ð¾Ð»ÑÑÐ¸ÑÑÑ",
+        "text": "к сожалению, не получится",
+        "fontSize": "24",
+        "parent": "Group 452"
+      },
+      {
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "text": "отправить",
+        "fontSize": "90",
+        "parent": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ"
+      },
+      {
+        "id": "days",
+        "text": "days",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "hours",
+        "text": "hours",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "minutes",
+        "text": "minutes",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "seconds",
+        "text": "seconds",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "365",
+        "text": "365",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": ":",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 296"
+      },
+      {
+        "id": ":_2",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 296"
+      },
+      {
+        "id": ":_3",
+        "text": ":",
+        "fontSize": "80",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "20",
+        "text": "20",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "50",
+        "text": "50",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "40",
+        "text": "40",
+        "fontSize": "120",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "text": "до встречи в этот\nособенный день через:",
+        "fontSize": "24",
+        "parent": "Frame 296"
+      },
+      {
+        "id": "Ð¾Ð±ÑÐ°ÑÐ°Ð¹ÑÐµÑÑâ¨Ð¿Ð¾ Ð»ÑÐ±ÑÐ¼ Ð²Ð¾Ð¿ÑÐ¾ÑÐ°Ð¼",
+        "text": "обращайтесь\nпо любым вопросам",
+        "fontSize": "90",
+        "parent": "Group 465"
+      },
+      {
+        "id": "ÐÐ¸ÐºÐ¸ÑÐ°",
+        "text": "Никита",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÐÐ½Ð½Ð°",
+        "text": "Анна",
+        "fontSize": "30",
+        "parent": "Group 464"
+      },
+      {
+        "id": "ÑÐµÐ»ÐµÐ³ÑÐ°Ð¼_2",
+        "text": "телеграм",
+        "fontSize": "30",
+        "parent": "Group 464"
+      }
+    ],
+    "layers": [
+      {
+        "index": 0,
+        "id": null,
+        "tag": "rect",
+        "attributes": {
+          "width": "1919",
+          "height": "7185",
+          "fill": "#8D1616",
+          "data-variant-layer": "0"
+        }
+      },
+      {
+        "index": 1,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 12_27_59 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "2",
+          "y": "-118",
+          "width": "1917",
+          "height": "1021",
+          "fill": "url(#pattern0_1860_12710)",
+          "data-variant-layer": "1"
+        }
+      },
+      {
+        "index": 2,
+        "id": "Rectangle 20",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 20",
+          "width": "1919",
+          "height": "903",
+          "fill": "url(#paint0_linear_1860_12710)",
+          "data-variant-layer": "2"
+        }
+      },
+      {
+        "index": 3,
+        "id": "Anna",
+        "tag": "path",
+        "text": "Anna",
+        "attributes": {
+          "id": "Anna",
+          "fill": "white",
+          "data-variant-layer": "3"
+        }
+      },
+      {
+        "index": 4,
+        "id": "Nikita &",
+        "tag": "path",
+        "text": "Nikita &",
+        "attributes": {
+          "id": "Nikita &",
+          "fill": "white",
+          "data-variant-layer": "4"
+        }
+      },
+      {
+        "index": 5,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 ÐºÐ¾Ð¿Ð¸Ñ 1",
+          "x": "1919",
+          "y": "4542",
+          "width": "1919",
+          "height": "551",
+          "transform": "rotate(-180 1919 4542)",
+          "fill": "url(#pattern1_1860_12710)",
+          "data-variant-layer": "5"
+        }
+      },
+      {
+        "index": 6,
+        "id": "Group 419",
+        "tag": "g",
+        "text": "\neddin\nart\n\np\n\ny\ng\n\nW\n\n",
+        "attributes": {
+          "id": "Group 419",
+          "data-variant-layer": "6"
+        }
+      },
+      {
+        "index": 7,
+        "id": "Rectangle 57",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 57",
+          "y": "2530",
+          "width": "1919",
+          "height": "1231",
+          "fill": "url(#pattern2_1860_12710)",
+          "data-variant-layer": "7"
+        }
+      },
+      {
+        "index": 8,
+        "id": "5656 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "5656 1",
+          "x": "1",
+          "y": "6164",
+          "width": "1918",
+          "height": "1020.5",
+          "fill": "url(#pattern3_1860_12710)",
+          "data-variant-layer": "8"
+        }
+      },
+      {
+        "index": 9,
+        "id": "Rectangle 47",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 47",
+          "y": "1530",
+          "width": "1920",
+          "height": "554",
+          "fill": "url(#paint1_linear_1860_12710)",
+          "data-variant-layer": "9"
+        }
+      },
+      {
+        "index": 10,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 1",
+          "y": "2084",
+          "width": "1919",
+          "height": "446",
+          "fill": "url(#pattern4_1860_12710)",
+          "data-variant-layer": "10"
+        }
+      },
+      {
+        "index": 11,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 16_37_30 2",
+          "y": "5718",
+          "width": "1919",
+          "height": "446",
+          "fill": "url(#pattern5_1860_12710)",
+          "data-variant-layer": "11"
+        }
+      },
+      {
+        "index": 12,
+        "id": "Rectangle 49",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 49",
+          "width": "1920",
+          "height": "1231",
+          "transform": "matrix(-1 0 0 1 1920 2530)",
+          "fill": "url(#paint2_linear_1860_12710)",
+          "data-variant-layer": "12"
+        }
+      },
+      {
+        "index": 13,
+        "id": "Rectangle 59",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 59",
+          "y": "903",
+          "width": "1919",
+          "height": "140",
+          "fill": "#700001",
+          "data-variant-layer": "13"
+        }
+      },
+      {
+        "index": 14,
+        "id": "Rectangle 50",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 50",
+          "width": "1176",
+          "height": "1918",
+          "transform": "matrix(1.39071e-07 1 1 -1.39071e-07 0 4542)",
+          "fill": "url(#paint3_linear_1860_12710)",
+          "data-variant-layer": "14"
+        }
+      },
+      {
+        "index": 15,
+        "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "выразительность",
+        "attributes": {
+          "id": "Ð²ÑÑÐ°Ð·Ð¸ÑÐµÐ»ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint4_linear_1860_12710)",
+          "data-variant-layer": "15"
+        }
+      },
+      {
+        "index": 16,
+        "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+        "tag": "path",
+        "text": "креатив",
+        "attributes": {
+          "id": "ÐºÑÐµÐ°ÑÐ¸Ð²",
+          "fill": "url(#paint5_linear_1860_12710)",
+          "data-variant-layer": "16"
+        }
+      },
+      {
+        "index": 17,
+        "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "расслабленность",
+        "attributes": {
+          "id": "ÑÐ°ÑÑÐ»Ð°Ð±Ð»ÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint6_linear_1860_12710)",
+          "data-variant-layer": "17"
+        }
+      },
+      {
+        "index": 18,
+        "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+        "tag": "path",
+        "text": "комфорт",
+        "attributes": {
+          "id": "ÐºÐ¾Ð¼ÑÐ¾ÑÑ",
+          "fill": "url(#paint7_linear_1860_12710)",
+          "data-variant-layer": "18"
+        }
+      },
+      {
+        "index": 19,
+        "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "утонченность",
+        "attributes": {
+          "id": "ÑÑÐ¾Ð½ÑÐµÐ½Ð½Ð¾ÑÑÑ",
+          "fill": "url(#paint8_linear_1860_12710)",
+          "data-variant-layer": "19"
+        }
+      },
+      {
+        "index": 20,
+        "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+        "tag": "path",
+        "text": "минимализм",
+        "attributes": {
+          "id": "Ð¼Ð¸Ð½Ð¸Ð¼Ð°Ð»Ð¸Ð·Ð¼",
+          "fill": "url(#paint9_linear_1860_12710)",
+          "data-variant-layer": "20"
+        }
+      },
+      {
+        "index": 21,
+        "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+        "tag": "path",
+        "text": "лаконичность",
+        "attributes": {
+          "id": "Ð»Ð°ÐºÐ¾Ð½Ð¸ÑÐ½Ð¾ÑÑÑ",
+          "fill": "url(#paint10_linear_1860_12710)",
+          "data-variant-layer": "21"
+        }
+      },
+      {
+        "index": 22,
+        "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+        "tag": "path",
+        "text": "романтизм",
+        "attributes": {
+          "id": "ÑÐ¾Ð¼Ð°Ð½ÑÐ¸Ð·Ð¼",
+          "fill": "url(#paint11_linear_1860_12710)",
+          "data-variant-layer": "22"
+        }
+      },
+      {
+        "index": 23,
+        "id": "dress code",
+        "tag": "path",
+        "text": "dress code",
+        "attributes": {
+          "id": "dress code",
+          "fill": "url(#paint12_linear_1860_12710)",
+          "data-variant-layer": "23"
+        }
+      },
+      {
+        "index": 24,
+        "id": "Group 466",
+        "tag": "g",
+        "text": "\n25\n07\n\n\n\n",
+        "attributes": {
+          "id": "Group 466",
+          "data-variant-layer": "24"
+        }
+      },
+      {
+        "index": 25,
+        "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "ChatGPT Image 14 ÑÐµÐ½Ñ. 2026 Ð³., 13_20_55 1",
+          "y": "1043",
+          "width": "1922",
+          "height": "487",
+          "fill": "url(#pattern6_1860_12710)",
+          "data-variant-layer": "25"
+        }
+      },
+      {
+        "index": 26,
+        "id": "Rectangle 58",
+        "tag": "rect",
+        "text": "",
+        "attributes": {
+          "id": "Rectangle 58",
+          "y": "3761",
+          "width": "1918",
+          "height": "309",
+          "fill": "#9F1717",
+          "data-variant-layer": "26"
+        }
+      },
+      {
+        "index": 27,
+        "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+        "tag": "path",
+        "text": "подарки",
+        "attributes": {
+          "id": "Ð¿Ð¾Ð´Ð°ÑÐºÐ¸",
+          "fill": "url(#paint13_linear_1860_12710)",
+          "data-variant-layer": "27"
+        }
+      },
+      {
+        "index": 28,
+        "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+        "tag": "path",
+        "text": "не ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах  с вложенными пожеланиями нашей семье ",
+        "attributes": {
+          "id": "Ð½Ðµ Ð»Ð¾Ð¼Ð°Ð¹ÑÐµ Ð³Ð¾Ð»Ð¾Ð²Ñ ÑÑÐ¾ Ð¿Ð¾Ð´Ð°ÑÐ¸ÑÑ Ð¸ ÐºÐ°Ðº ÑÑÐ¾ Ð´Ð¾Ð²ÐµÐ·ÑÐ¸ ââ¨Ñ ÑÐ°Ð´Ð¾ÑÑÑÑ Ð¿ÑÐ¸Ð¼ÐµÐ¼ Ð¿Ð¾Ð´Ð°ÑÐºÐ¸ Ð² ÐºÐ¾Ð½Ð²ÐµÑÑÐ°Ñ â¨Ñ Ð²Ð»Ð¾Ð¶ÐµÐ½Ð½ÑÐ¼Ð¸ Ð¿Ð¾Ð¶ÐµÐ»Ð°Ð½Ð¸ÑÐ¼Ð¸ Ð½Ð°ÑÐµÐ¹ ÑÐµÐ¼ÑÐµ",
+          "fill": "#FFE4E4",
+          "data-variant-layer": "28"
+        }
+      },
+      {
+        "index": 29,
+        "id": "Vector_2",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_2",
+          "filter": "url(#filter3_f_1860_12710)",
+          "data-variant-layer": "29"
+        }
+      },
+      {
+        "index": 30,
+        "id": "Group 467",
+        "tag": "g",
+        "text": "\n\n\n ул. Рубинштейна, 40/11\nСезоны в Social Club\n\nоткрыть карту\n\n\n16:00\nсбор гостей\n\n25.07.27\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 467",
+          "data-variant-layer": "30"
+        }
+      },
+      {
+        "index": 31,
+        "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+        "tag": "path",
+        "text": "дорогие друзья и родные!\nприглашаем вас разделить с нами радость и трепет дня нашей свадьбы",
+        "attributes": {
+          "id": "Ð´Ð¾ÑÐ¾Ð³Ð¸Ðµ Ð´ÑÑÐ·ÑÑ Ð¸ ÑÐ¾Ð´Ð½ÑÐµ! Ð¿ÑÐ¸Ð³Ð»Ð°ÑÐ°ÐµÐ¼ Ð²Ð°Ñ ÑÐ°Ð·Ð´ÐµÐ»Ð¸ÑÑ Ñ Ð½Ð°Ð¼Ð¸ ÑÐ°Ð´Ð¾ÑÑÑâ¨Ð¸ ÑÑÐµÐ¿ÐµÑ Ð´Ð½Ñ Ð½Ð°ÑÐµÐ¹ ÑÐ²Ð°Ð´ÑÐ±Ñ",
+          "fill": "#FFE6E8",
+          "data-variant-layer": "31"
+        }
+      },
+      {
+        "index": 32,
+        "id": "Vector_5",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_5",
+          "filter": "url(#filter6_f_1860_12710)",
+          "data-variant-layer": "32"
+        }
+      },
+      {
+        "index": 33,
+        "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+        "tag": "path",
+        "text": "планируете ли быть с нами в этот день?",
+        "attributes": {
+          "id": "Ð¿Ð»Ð°Ð½Ð¸ÑÑÐµÑÐµ Ð»Ð¸ Ð±ÑÑÑâ¨Ñ Ð½Ð°Ð¼Ð¸ Ð² ÑÑÐ¾Ñ Ð´ÐµÐ½Ñ?",
+          "fill": "url(#paint18_linear_1860_12710)",
+          "data-variant-layer": "33"
+        }
+      },
+      {
+        "index": 34,
+        "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+        "tag": "path",
+        "text": "имя и фамилия",
+        "attributes": {
+          "id": "Ð¸Ð¼Ñ Ð¸ ÑÐ°Ð¼Ð¸Ð»Ð¸Ñ",
+          "fill": "#ED6666",
+          "data-name-placeholder": "",
+          "data-variant-layer": "34"
+        }
+      },
+      {
+        "index": 35,
+        "id": "Line 1",
+        "tag": "line",
+        "text": "",
+        "attributes": {
+          "id": "Line 1",
+          "x1": "480",
+          "y1": "4687.5",
+          "x2": "1439",
+          "y2": "4687.5",
+          "stroke": "#CE2424",
+          "data-variant-layer": "35"
+        }
+      },
+      {
+        "index": 36,
+        "id": "Group 453",
+        "tag": "g",
+        "text": "\n\nобязательно буду!\n\n\n\nдам ответ позже\n\n\n\nк сожалению, не получится\n\n\n",
+        "attributes": {
+          "id": "Group 453",
+          "data-variant-layer": "36"
+        }
+      },
+      {
+        "index": 37,
+        "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+        "tag": "g",
+        "text": "\nотправить\n",
+        "attributes": {
+          "id": "Ð¾ÑÐ¿ÑÐ°Ð²Ð¸ÑÑ",
+          "data-variant-layer": "37"
+        }
+      },
+      {
+        "index": 38,
+        "id": "days",
+        "tag": "path",
+        "text": "days",
+        "attributes": {
+          "id": "days",
+          "fill": "#F16F6F",
+          "data-variant-layer": "38"
+        }
+      },
+      {
+        "index": 39,
+        "id": "hours",
+        "tag": "path",
+        "text": "hours",
+        "attributes": {
+          "id": "hours",
+          "fill": "#F16F6F",
+          "data-variant-layer": "39"
+        }
+      },
+      {
+        "index": 40,
+        "id": "minutes",
+        "tag": "path",
+        "text": "minutes",
+        "attributes": {
+          "id": "minutes",
+          "fill": "#F16F6F",
+          "data-variant-layer": "40"
+        }
+      },
+      {
+        "index": 41,
+        "id": "seconds",
+        "tag": "path",
+        "text": "seconds",
+        "attributes": {
+          "id": "seconds",
+          "fill": "#F16F6F",
+          "data-variant-layer": "41"
+        }
+      },
+      {
+        "index": 42,
+        "id": "365",
+        "tag": "text",
+        "text": "365",
+        "attributes": {
+          "id": "365",
+          "fill": "url(#paint19_linear_1860_12710)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "days",
+          "data-variant-layer": "42"
+        }
+      },
+      {
+        "index": 43,
+        "id": ":",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":",
+          "fill": "#F16F6F",
+          "data-variant-layer": "43"
+        }
+      },
+      {
+        "index": 44,
+        "id": ":_2",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_2",
+          "fill": "#F16F6F",
+          "data-variant-layer": "44"
+        }
+      },
+      {
+        "index": 45,
+        "id": ":_3",
+        "tag": "path",
+        "text": ":",
+        "attributes": {
+          "id": ":_3",
+          "fill": "#F16F6F",
+          "data-variant-layer": "45"
+        }
+      },
+      {
+        "index": 46,
+        "id": "20",
+        "tag": "text",
+        "text": "20",
+        "attributes": {
+          "id": "20",
+          "fill": "url(#paint20_linear_1860_12710)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "hours",
+          "data-variant-layer": "46"
+        }
+      },
+      {
+        "index": 47,
+        "id": "50",
+        "tag": "text",
+        "text": "50",
+        "attributes": {
+          "id": "50",
+          "fill": "url(#paint21_linear_1860_12710)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "minutes",
+          "data-variant-layer": "47"
+        }
+      },
+      {
+        "index": 48,
+        "id": "40",
+        "tag": "text",
+        "text": "40",
+        "attributes": {
+          "id": "40",
+          "fill": "url(#paint22_linear_1860_12710)",
+          "style": "white-space: pre",
+          "xml:space": "preserve",
+          "font-family": "Helvetica Neue",
+          "font-size": "120",
+          "letter-spacing": "0em",
+          "data-countdown": "seconds",
+          "data-variant-layer": "48"
+        }
+      },
+      {
+        "index": 49,
+        "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+        "tag": "path",
+        "text": "до встречи в этот особенный день через:",
+        "attributes": {
+          "id": "Ð´Ð¾ Ð²ÑÑÑÐµÑÐ¸ Ð² ÑÑÐ¾Ñâ¨Ð¾ÑÐ¾Ð±ÐµÐ½Ð½ÑÐ¹ Ð´ÐµÐ½Ñ ÑÐµÑÐµÐ·:",
+          "fill": "#FF9393",
+          "data-variant-layer": "49"
+        }
+      },
+      {
+        "index": 50,
+        "id": "Vector_6",
+        "tag": "g",
+        "text": "\n\n",
+        "attributes": {
+          "id": "Vector_6",
+          "filter": "url(#filter7_f_1860_12710)",
+          "data-variant-layer": "50"
+        }
+      },
+      {
+        "index": 51,
+        "id": "Group 468",
+        "tag": "g",
+        "text": "\n\n\n\n\n\n\n\n\n\n",
+        "attributes": {
+          "id": "Group 468",
+          "data-variant-layer": "51"
+        }
+      },
+      {
+        "index": 52,
+        "id": "Group 465",
+        "tag": "g",
+        "text": "\nобращайтесь по любым вопросам\n\n\nНикита\nтелеграм\nАнна\nтелеграм\n\n",
+        "attributes": {
+          "id": "Group 465",
+          "data-variant-layer": "52"
+        }
+      }
+    ]
+  }
+]

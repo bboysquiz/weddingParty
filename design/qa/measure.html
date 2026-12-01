@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><style>@font-face{font-family:'Helvetica Neue';src:url('/fonts/helvetica-neue-roman.otf')}body{margin:0}svg{display:block}button{position:fixed;right:20px;top:20px;z-index:2}</style></head><body><button id="measure">Download measurements</button><div id="artwork"></div><script type="module">
+const frame = new URLSearchParams(location.search).get('frame') || '291';
+const artwork=document.getElementById('artwork');
+artwork.innerHTML=await(await fetch(`/figma/variants/frame-${frame}.svg`)).text();
+document.body.dataset.ready=frame;
+document.getElementById('measure').onclick=async()=>{
+  const variants=await(await fetch('/src/design/variants.json')).json();
+  const results=[];
+  const bounds=node=>{
+    if(!node)return null;
+    const b=node.getBBox(),m=node.getCTM();
+    const points=[[b.x,b.y],[b.x+b.width,b.y],[b.x,b.y+b.height],[b.x+b.width,b.y+b.height]].map(([x,y])=>new DOMPoint(x,y).matrixTransform(m));
+    const xs=points.map(p=>p.x),ys=points.map(p=>p.y);
+    const x=Math.min(...xs),y=Math.min(...ys);
+    return [x,y,Math.max(...xs)-x,Math.max(...ys)-y].map(n=>Math.round(n*10000)/10000);
+  };
+  for(const variant of variants){
+    artwork.innerHTML=await(await fetch(variant.svg)).text();
+    await document.fonts.ready;
+    const svg=artwork.querySelector('svg');
+    const nodes=[...svg.querySelectorAll('[id]')];
+    const find=id=>nodes.find(n=>n.id===id);
+    results.push({frame:variant.frame,layers:[...svg.querySelectorAll('[data-variant-layer]')].map(bounds),targets:variant.targets.map(t=>{
+      const node=find(t.id);
+      const circle=t.kind==='attendance'?node?.parentElement.querySelector('circle,ellipse'):null;
+      const line=t.kind==='name'?find('Line 1'):null;
+      return {kind:t.kind,id:t.id,bounds:bounds(node),circle:bounds(circle),line:bounds(line),stroke:circle?.getAttribute('stroke'),strokeWidth:circle?.getAttribute('stroke-width')};
+    })});
+  }
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(results,null,2)],{type:'application/json'}));a.download='wedding-measurements.json';a.click();URL.revokeObjectURL(a.href);
+  document.getElementById('measure').textContent='Measurements downloaded';
+};
+</script></body></html>
