@@ -162,6 +162,28 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 
 <style scoped>
 .wedding-viewport { position: relative; overflow: hidden; }
+.wedding-viewport::after {
+  content: '';
+  position: fixed;
+  inset: -12px;
+  z-index: 1;
+  pointer-events: none;
+  background: url('/grain.png') repeat;
+  animation: grain-shift 480ms steps(1, end) infinite;
+}
+@keyframes grain-shift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  12.5% { transform: translate3d(-7px, 4px, 0); }
+  25% { transform: translate3d(8px, -5px, 0); }
+  37.5% { transform: translate3d(-3px, -9px, 0); }
+  50% { transform: translate3d(6px, 9px, 0); }
+  62.5% { transform: translate3d(-10px, -2px, 0); }
+  75% { transform: translate3d(3px, -7px, 0); }
+  87.5% { transform: translate3d(-5px, 8px, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wedding-viewport::after { animation: none; }
+}
 .wedding-canvas { position: relative; isolation: isolate; transform-origin: top left; }
 .wedding-canvas :deep(.variant-artwork) { position: absolute; inset: 0; pointer-events: none; }
 .wedding-canvas :deep(.variant-artwork > svg) { display: block; }

@@ -2,7 +2,7 @@
 import { nextTick, onUnmounted, ref, watch } from 'vue'
 import { animateAurora } from '../aurora'
 import { animateTextParallax } from '../parallax'
-import { blendSectionBackgrounds, sectionBackgroundSelector } from '../section-backgrounds'
+import { blendSectionBackgrounds, gradient, sectionBackgroundSelector } from '../section-backgrounds'
 import type { SectionLayout } from '../section-spacing'
 import type { WeddingVariant } from '../design/variant-types'
 import type { getCountdown } from '../invitation'
@@ -58,7 +58,13 @@ function updateGuestName() {
   }
 }
 
-function formatCountdown(scene: Element, variant: WeddingVariant, width: number) {
+function formatCountdown(scene: Element, defs: Element, variant: WeddingVariant, width: number) {
+  // Match the visible height of the digits within the SVG text box.
+  const fill = gradient(defs, 'countdown-digits', {
+    gradientUnits: 'objectBoundingBox', x1: 0, x2: 0, y1: 0.15, y2: 0.8,
+  }, [[0, '#ffffff'], [1, '#ff8585']])
+  for (const text of scene.querySelectorAll('[data-countdown]')) text.setAttribute('fill', fill)
+
   const targets = variant.targets.filter(target => target.kind.startsWith('timer-'))
   const bounds = targets.map(target => target.bounds)
   const center = variant.width / 2
@@ -170,7 +176,7 @@ watch([() => props.variant, () => props.canvasWidth, () => props.scale, rasterSc
   for (const index of variant.sectionText.dressLayers) {
     scene.querySelector(`[data-variant-layer="${index}"]`)?.remove()
   }
-  formatCountdown(scene, variant, props.canvasWidth)
+  formatCountdown(scene, defs, variant, props.canvasWidth)
 
   // The name is dynamic SVG text at Figma's exact baseline. A real HTML input
   // supplies keyboard, selection, autocomplete and form validation.

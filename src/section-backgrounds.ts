@@ -30,7 +30,7 @@ function element<K extends keyof SVGElementTagNameMap>(doc: Document, tag: K, at
   return node
 }
 
-function gradient(defs: Element, id: string, attributes: Record<string, string | number>, stops: GradientStop[]) {
+export function gradient(defs: Element, id: string, attributes: Record<string, string | number>, stops: GradientStop[]) {
   const doc = defs.ownerDocument
   const fill = element(doc, 'linearGradient', { id, ...attributes })
   for (const [offset, color, opacity = 1] of stops) {
