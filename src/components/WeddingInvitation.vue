@@ -230,7 +230,7 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
   display: block;
   width: 16px;
   height: 16px;
-  margin: 15px auto 5px;
+  margin: 23px auto 13px;
   background: url('/figma/hero-heart.svg') center / contain no-repeat;
 }
 .wedding-hit, .wedding-name, .wedding-option { position: absolute; pointer-events: auto; }

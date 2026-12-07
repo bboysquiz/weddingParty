@@ -77,15 +77,15 @@ function positionSections(scene: Element, variant: WeddingVariant, layout: Secti
     if (curtain) {
       const { top, height } = curtain
       const shift = curtainTrimShift(variant, top) +
-        (curtain === date ? 0 : layout.dressOffset) + (curtain === timer ? layout.rsvpOffset : 0)
-      transform = scaleSection(top, height, -curtainTrim(height), shift)
+        (curtain === date ? 0 : layout.dressOffset) + (curtain === timer ? layout.rsvpOffset + layout.timerOffset : 0)
+      transform = scaleSection(top, height, -curtainTrim(variant, curtain), shift)
       fades.get(index)?.setAttribute('transform', transform)
     } else if (node.id === 'Rectangle 47') {
       const top = date.top + date.height
       transform = scaleSection(top, dress.top - top, layout.dressOffset, curtainTrimShift(variant, top))
     } else if (node.id === 'Rectangle 50') {
       const top = rsvp.top + rsvp.height
-      transform = scaleSection(top, timer.top - top, layout.rsvpOffset, curtainTrimShift(variant, top) + layout.dressOffset)
+      transform = scaleSection(top, timer.top - top, layout.rsvpOffset + layout.timerOffset, curtainTrimShift(variant, top) + layout.dressOffset)
     } else {
       const shift = layout.shift(variant.layers[index]!.centerY)
       if (!shift) continue
@@ -174,7 +174,7 @@ function extendHeroShade(scene: Element, curtainTop: number) {
   if (intro) sceneLayer(scene, intro).remove()
 }
 
-function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, width: number, top: number, height: number) {
+function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, width: number, top: number, height: number, trimTop: number) {
   const source = patternImage(portrait)
   if (!source) return
 
@@ -204,7 +204,7 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
   imageGroup.append(element(doc, 'image', {
     href: source.href, x: (width - imageWidth) / 2, y: imageTop, width: imageWidth, height: imageHeight, mask: verticalMask,
   }))
-  layer.append(element(doc, 'rect', { y: top - overlap, width, height: height + 2 * overlap, fill }), imageGroup)
+  layer.append(element(doc, 'rect', { y: top + trimTop - overlap, width, height: height - trimTop + 2 * overlap, fill }), imageGroup)
   sceneLayer(scene, portrait).replaceWith(layer)
 }
 
@@ -242,7 +242,7 @@ export function blendSectionBackgrounds(scene: Element, defs: Element, width: nu
   const portrait = scene.querySelector<SVGRectElement>(portraitSelector)
   if (timerCurtain && portrait) {
     const top = Number(timerCurtain.getAttribute('y')) + Number(timerCurtain.getAttribute('height'))
-    fitPortrait(scene, defs, portrait, width, top, variant.height - top)
+    fitPortrait(scene, defs, portrait, width, top, variant.height - top, layout.timerTopTrim)
   }
   positionSections(scene, variant, layout, fades)
 }
