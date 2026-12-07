@@ -1,6 +1,7 @@
 import type { WeddingVariant } from './design/variant-types'
 
 const transitionGap = 28
+const venueTransitionGap = 56
 
 export function curtainTrim(variant: WeddingVariant, curtain: WeddingVariant['curtains'][number]) {
   const trim = curtain === variant.curtains[3] ? 0.7 : 0.45
@@ -17,8 +18,8 @@ export function curtainTrimShift(variant: WeddingVariant, y: number) {
 export function getSectionLayout(variant: WeddingVariant) {
   const [date, dress, rsvp, timer] = variant.curtains
   const { venueStart, venueEnd, rsvpTop } = variant.sectionText
-  const venueOffset = Math.max(0, Math.ceil(date.top + date.height + transitionGap - venueStart))
-  const dressOffset = Math.max(venueOffset, Math.ceil(venueEnd + venueOffset + transitionGap - dress.top))
+  const venueOffset = Math.max(0, Math.ceil(date.top + date.height + venueTransitionGap - venueStart))
+  const dressOffset = Math.max(venueOffset, Math.ceil(venueEnd + venueOffset + venueTransitionGap - dress.top))
   const rsvpOffset = Math.max(0, Math.ceil(rsvp.top + rsvp.height + transitionGap - rsvpTop))
   const contactsBottom = Math.max(...variant.targets.filter(target => target.kind === 'telegram')
     .map(({ bounds: [, y, , height] }) => y + height))
@@ -44,7 +45,6 @@ export function getSectionLayout(variant: WeddingVariant) {
     timerOffset,
     timerTopTrim,
     dressTop: dressEnd + curtainTrimShift(variant, dressEnd) + dressOffset,
-    venueAnchor: (venueStart + shift(venueStart) + venueEnd + shift(venueEnd)) / 2,
     height: variant.height + shift(variant.height),
   }
 }

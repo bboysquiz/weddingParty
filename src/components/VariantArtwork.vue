@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { nextTick, onUnmounted, ref, watch } from 'vue'
 import { animateAurora } from '../aurora'
-import { animateTextParallax } from '../parallax'
+import { animateParallax } from '../parallax'
 import { blendSectionBackgrounds, gradient, sectionBackgroundSelector } from '../section-backgrounds'
 import type { SectionLayout } from '../section-spacing'
 import type { WeddingVariant } from '../design/variant-types'
@@ -35,9 +35,8 @@ onUnmounted(() => {
 })
 
 function updateCountdown() {
-  const svg = host.value?.querySelector('svg')
-  if (!svg) return
-  for (const text of svg.querySelectorAll<SVGTextElement>('[data-countdown]')) {
+  if (!host.value) return
+  for (const text of host.value.querySelectorAll<SVGTextElement>('[data-countdown]')) {
     const unit = text.dataset.countdown as keyof typeof props.countdown
     const tspan = text.querySelector('tspan')
     const value = String(props.countdown[unit]).padStart(unit === 'days' ? 3 : 2, '0')
@@ -46,10 +45,8 @@ function updateCountdown() {
 }
 
 function updateGuestName() {
-  const svg = host.value?.querySelector('svg')
-  if (!svg) return
-  const placeholder = svg.querySelector<SVGElement>('[data-name-placeholder]')
-  const enteredName = svg.querySelector<SVGTextElement>('[data-entered-name]')
+  const placeholder = host.value?.querySelector<SVGElement>('[data-name-placeholder]')
+  const enteredName = host.value?.querySelector<SVGTextElement>('[data-entered-name]')
   if (placeholder) placeholder.style.visibility = props.fullName.length ? 'hidden' : ''
   if (enteredName) {
     const tspan = enteredName.querySelector('tspan')
@@ -116,14 +113,14 @@ function positionHeroDateAndTitle(svg: SVGSVGElement, frameWidth: number, scale:
     const dx = x - box.x - box.width / 2
     const dy = rowCenter - box.y - box.height / 2
     node.setAttribute('transform', `translate(${dx} ${dy})`)
-    node.closest('[data-variant-layer]')?.setAttribute('data-static-position', '')
+    node.closest('[data-variant-layer]')?.setAttribute('data-parallax-from-top', '')
   }
 
   const title = svg.querySelector<SVGGElement>('g[id="Group 419"], g[id="Group 471"]')
   if (title) {
     const top = rowCenter + rowHeight / 2 + 37 / scale
     title.setAttribute('transform', `translate(0 ${top - title.getBBox().y})`)
-    title.setAttribute('data-static-position', '')
+    title.setAttribute('data-parallax-from-top', '')
   }
 }
 
@@ -140,9 +137,8 @@ function positionHeroNames(svg: SVGSVGElement, frameWidth: number, scale: number
   const rowCenter = last.y + last.height / 2 - lift
   nikita.setAttribute('transform', `translate(${left - first.x} ${rowCenter - first.y - first.height / 2})`)
   anna.setAttribute('transform', `translate(${left + first.width + gap - last.x} ${-lift})`)
-  // Keep the names clear of the title's descenders when scrolling.
   for (const name of [nikita, anna]) {
-    name.closest('[data-variant-layer]')?.setAttribute('data-static-position', '')
+    name.closest('[data-variant-layer]')?.setAttribute('data-parallax-from-top', '')
   }
 }
 
@@ -279,7 +275,7 @@ watch([() => props.variant, () => props.canvasWidth, () => props.scale, rasterSc
   positionHeroDateAndTitle(renderedSvg, variant.width, props.scale)
   positionHeroNames(renderedSvg, variant.width, props.scale)
   stopAurora = animateAurora(renderedSvg)
-  stopParallax = animateTextParallax(renderedSvg, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant, layout)
+  stopParallax = animateParallax(renderedSvg, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant)
 }, { immediate: true })
 watch(() => props.countdown, updateCountdown, { flush: 'post' })
 watch([() => props.fullName, () => props.nameScroll], updateGuestName, { flush: 'post' })

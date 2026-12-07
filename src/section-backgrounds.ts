@@ -1,4 +1,5 @@
 import type { WeddingVariant } from './design/variant-types'
+import { photoParallaxOffset } from './parallax'
 import { curtainTrim, curtainTrimShift, type SectionLayout } from './section-spacing'
 
 const ns = 'http://www.w3.org/2000/svg'
@@ -124,6 +125,14 @@ export function patternImage(rect: SVGRectElement) {
   return { pattern, use, href, width: Number(source.getAttribute('width')), height: Number(source.getAttribute('height')) }
 }
 
+function photoClip(defs: Element, id: string, x: number, y: number, width: number, height: number) {
+  const doc = defs.ownerDocument
+  const clip = element(doc, 'clipPath', { id })
+  clip.append(element(doc, 'rect', { x, y, width, height }))
+  defs.append(clip)
+  return `url(#${id})`
+}
+
 function coverHero(scene: Element, defs: Element, hero: SVGRectElement, width: number, frameWidth: number) {
   const source = patternImage(hero)
   const transform = source?.use.transform.baseVal.consolidate()?.matrix
@@ -138,7 +147,8 @@ function coverHero(scene: Element, defs: Element, hero: SVGRectElement, width: n
   const baseHeight = baseWidth * source.height / source.width
   const baseX = Number(hero.getAttribute('x')) + transform.e * rectWidth
   const baseY = rectY + transform.f * rectHeight
-  const zoom = Math.max(1, (width + 2 * overlap) / baseWidth, (bottom + overlap) / baseHeight)
+  const photoBottom = bottom + overlap + photoParallaxOffset
+  const zoom = Math.max(1, (width + 2 * overlap) / baseWidth, photoBottom / baseHeight)
   const imageWidth = baseWidth * zoom
   const imageHeight = baseHeight * zoom
   const centerY = rectY + rectHeight / 2
@@ -147,15 +157,48 @@ function coverHero(scene: Element, defs: Element, hero: SVGRectElement, width: n
   const left = width / 2 + (baseX - frameWidth / 2) * zoom
   const top = centerY + (baseY - centerY) * zoom
   const x = Math.min(-overlap, Math.max(width + overlap - imageWidth, left))
-  const y = Math.min(0, Math.max(bottom + overlap - imageHeight, top))
+  const y = Math.min(0, Math.max(photoBottom - imageHeight, top))
 
-  const clip = element(doc, 'clipPath', { id: 'hero-photo-clip' })
-  clip.append(element(doc, 'rect', { width, height: bottom + overlap }))
-  defs.append(clip)
-  sceneLayer(scene, hero).replaceWith(element(doc, 'image', {
-    id: hero.id, 'data-variant-layer': hero.dataset.variantLayer!,
-    href: source.href, x, y, width: imageWidth, height: imageHeight, 'clip-path': 'url(#hero-photo-clip)',
+  const layer = element(doc, 'g', {
+    'data-variant-layer': hero.dataset.variantLayer!,
+    'clip-path': photoClip(defs, 'hero-photo-clip', 0, 0, width, bottom + overlap),
+  })
+  layer.append(element(doc, 'image', {
+    id: hero.id, 'data-parallax-photo': 'hero',
+    href: source.href, x, y, width: imageWidth, height: imageHeight,
   }))
+  sceneLayer(scene, hero).replaceWith(layer)
+}
+
+function prepareDressPhoto(scene: Element, defs: Element) {
+  const photo = scene.querySelector<SVGRectElement>('rect[id="Rectangle 57"]')
+  if (!photo) return
+
+  const x = photo.x.baseVal.value
+  const y = photo.y.baseVal.value
+  const width = photo.width.baseVal.value
+  const height = photo.height.baseVal.value
+  const centerX = x + width / 2
+  const centerY = y + height / 2
+  const zoom = 1 + 2 * photoParallaxOffset / height
+  const clip = photoClip(defs, 'dress-photo-clip', x, y, width, height)
+  const layer = element(defs.ownerDocument, 'g', {
+    'clip-path': clip, 'data-variant-layer': photo.dataset.variantLayer!,
+  })
+  const image = element(defs.ownerDocument, 'g', {
+    'data-parallax-photo': 'dress',
+    transform: `translate(${centerX} ${centerY}) scale(${zoom}) translate(${-centerX} ${-centerY})`,
+  })
+  photo.replaceWith(layer)
+  photo.removeAttribute('data-variant-layer')
+  image.append(photo)
+  layer.append(image)
+
+  const shade = scene.querySelector('rect[id="Rectangle 49"]')
+  shade?.setAttribute('fill', gradient(defs, 'paint-dress-shade', { x2: 0, y2: 1 }, [
+    [0, seamColor], [0.29, seamColor, 0.98], [0.44, '#230201', 0.94],
+    [0.58, '#2c0503', 0.78], [0.72, '#4a0a09', 0.3], [0.85, '#921f1e', 0.5], [1, '#9f1816'],
+  ]))
 }
 
 function extendHeroShade(scene: Element, curtainTop: number) {
@@ -179,11 +222,13 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
   if (!source) return
 
   const doc = defs.ownerDocument
-  const headroom = Math.min(44, height * 0.055)
-  const scale = Math.min(width / source.width, (height - headroom) / source.height)
+  // Leave room on both sides of the portrait's scroll movement.
+  const contentHeight = height - trimTop
+  const margin = photoParallaxOffset + 2 * overlap
+  const scale = Math.min(width / source.width, (contentHeight - 2 * margin) / source.height)
   const imageWidth = source.width * scale
   const imageHeight = source.height * scale
-  const imageTop = top + (height - imageHeight + headroom) / 2
+  const imageTop = top + trimTop + (contentHeight - imageHeight) / 2
   const imageBottom = imageTop + imageHeight
   // Match the colors along the edges of the original portraits so the backdrop
   // extends across the screen while the couple stays at a consistent scale.
@@ -200,7 +245,7 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
     [0.88, 'white'], [0.95, 'white', 0.35], [1, 'white', 0],
   ])
   const layer = element(doc, 'g', { id: portrait.id, 'data-variant-layer': portrait.dataset.variantLayer! })
-  const imageGroup = element(doc, 'g', { mask: horizontalMask })
+  const imageGroup = element(doc, 'g', { mask: horizontalMask, 'data-parallax-photo': 'timer' })
   imageGroup.append(element(doc, 'image', {
     href: source.href, x: (width - imageWidth) / 2, y: imageTop, width: imageWidth, height: imageHeight, mask: verticalMask,
   }))
@@ -211,6 +256,7 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
 export function blendSectionBackgrounds(scene: Element, defs: Element, width: number, variant: WeddingVariant, layout: SectionLayout) {
   const hero = scene.querySelector<SVGRectElement>(heroSelector)
   if (hero) coverHero(scene, defs, hero, width, variant.width)
+  prepareDressPhoto(scene, defs)
   const dateCurtain = scene.querySelector(dateCurtainSelector)
   if (dateCurtain) extendHeroShade(scene, Number(dateCurtain.getAttribute('y')))
 

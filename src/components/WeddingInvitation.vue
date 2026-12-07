@@ -29,6 +29,7 @@ const replyMessages = {
 let lastReply: RsvpReply | undefined
 let clock: ReturnType<typeof setInterval> | undefined
 let observer: ResizeObserver | undefined
+let resizeFrame = 0
 function resize() {
   viewportWidth.value = window.innerWidth
   availableWidth.value = document.documentElement.clientWidth
@@ -36,13 +37,20 @@ function resize() {
 onMounted(() => {
   resize()
   window.addEventListener('resize', resize)
-  observer = new ResizeObserver(resize)
+  observer = new ResizeObserver(() => {
+    if (resizeFrame || availableWidth.value === document.documentElement.clientWidth) return
+    resizeFrame = requestAnimationFrame(() => {
+      resizeFrame = 0
+      resize()
+    })
+  })
   observer.observe(document.documentElement)
   clock = setInterval(() => { countdown.value = getCountdown() }, 1000)
 })
 onUnmounted(() => {
   window.removeEventListener('resize', resize)
   observer?.disconnect()
+  cancelAnimationFrame(resizeFrame)
   if (clock) clearInterval(clock)
 })
 const target = (kind: string) => variant.value.targets.find(item => item.kind === kind)!
@@ -114,7 +122,7 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
         <p>дорогие друзья и родные! приглашаем вас разделить с нами радость и трепет дня нашей свадьбы</p>
         <p>25.07.27 — сбор гостей в 16:00. Сезоны в Social Club, ул. Рубинштейна, 40/11</p>
       </div>
-      <section class="dress-code" :style="{ top: `${layout.dressTop}px`, '--edge-gutter': `${15 / scale}px` }" aria-labelledby="dress-code-title">
+      <section class="dress-code" data-parallax-content="dress" :style="{ top: `${layout.dressTop}px`, '--edge-gutter': `${15 / scale}px` }" aria-labelledby="dress-code-title">
         <h2 id="dress-code-title">dress code</h2>
         <dl>
           <div>
@@ -135,10 +143,10 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
         <h2>подарки</h2>
         <p>не ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах с вложенными пожеланиями нашей семье</p>
       </div>
-      <a class="wedding-hit" :data-parallax-target="target('map').id" :style="position(target('map').bounds)"
+      <a class="wedding-hit" data-parallax-content="venue" :data-parallax-target="target('map').id" :style="position(target('map').bounds)"
         href="https://yandex.ru/maps/?text=Сезоны%20в%20Social%20Club%2C%20Санкт-Петербург%2C%20улица%20Рубинштейна%2C%2040%2F11"
         target="_blank" rel="noopener noreferrer" aria-label="Открыть карту: Сезоны в Social Club, ул. Рубинштейна, 40/11"></a>
-      <form class="wedding-form" aria-label="Подтвердить присутствие на свадьбе" @submit.prevent="submitReply">
+      <form class="wedding-form" data-parallax-content="rsvp" aria-label="Подтвердить присутствие на свадьбе" @submit.prevent="submitReply">
         <h2 class="sr-only">планируете ли быть с нами в этот день?</h2>
         <label class="sr-only" for="guest-name">имя и фамилия</label>
         <input id="guest-name" v-model="fullName" class="wedding-name" :data-parallax-target="nameTarget.id" :style="nameStyle"
@@ -156,7 +164,7 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
           type="submit" :disabled="replyState === 'sending' || replyState === 'sent'" aria-describedby="reply-status"><span class="sr-only">отправить ответ</span></button>
         <p id="reply-status" class="wedding-reply-status" :data-parallax-target="submitTarget.id" :style="replyMessageStyle" role="status">{{ replyMessages[replyState] }}</p>
       </form>
-      <nav class="wedding-contacts" aria-label="Связаться с Никитой и Анной">
+      <nav class="wedding-contacts" data-parallax-content="contacts" aria-label="Связаться с Никитой и Анной">
         <h2 class="sr-only">обращайтесь по любым вопросам</h2>
         <a class="wedding-hit" :data-parallax-target="contacts[0]!.id" :style="position(contacts[0]!.bounds)" href="https://t.me/bboysquiz" target="_blank" rel="noopener noreferrer" aria-label="Никита — телеграм, @bboysquiz"></a>
         <a class="wedding-hit" :data-parallax-target="contacts[1]!.id" :style="position(contacts[1]!.bounds)" href="https://t.me/osa_anne" target="_blank" rel="noopener noreferrer" aria-label="Анна — телеграм, @osa_anne"></a>
@@ -192,7 +200,7 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 }
 .wedding-canvas { position: relative; isolation: isolate; transform-origin: top left; }
 .wedding-canvas :deep(.variant-artwork) { position: absolute; inset: 0; pointer-events: none; }
-.wedding-canvas :deep(.variant-artwork > svg) { display: block; }
+.wedding-canvas :deep(.variant-artwork > svg[data-rendered-frame]) { position: relative; display: block; }
 .dress-code {
   position: absolute;
   inset-inline: var(--edge-gutter);
@@ -223,7 +231,10 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
   font-size: clamp(12.5px, 1.8vw, 17px);
   line-height: 1.4;
 }
-.dress-code dt { font-size: clamp(39px, 8vw, 60px); }
+.dress-code dt {
+  font-size: clamp(39px, 8vw, 60px);
+  background-image: linear-gradient(#f04b49 20%, #be302d 90%);
+}
 .dress-code dd { margin: 11px 0 0; overflow-wrap: anywhere; }
 .dress-code dl > div + div::before {
   content: '';
