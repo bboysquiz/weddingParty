@@ -1,5 +1,5 @@
 import type { WeddingVariant } from './design/variant-types'
-import { curtainTrim, sectionShift } from './section-spacing'
+import { curtainTrim, curtainTrimShift, type SectionLayout } from './section-spacing'
 
 const ns = 'http://www.w3.org/2000/svg'
 const heroSelector = 'rect[id*="12_27_59"]'
@@ -58,19 +58,38 @@ function blendCurtain(defs: Element, after: Element, { id, width, top, bottom, t
   return fade
 }
 
-function compactSections(scene: Element, variant: WeddingVariant, fades: Map<number, SVGRectElement>) {
+function scaleSection(top: number, height: number, adjustment: number, shift: number) {
+  const scale = (height + adjustment) / height
+  return `translate(0 ${top + shift}) scale(1 ${scale}) translate(0 ${-top})`
+}
+
+function positionSections(scene: Element, variant: WeddingVariant, layout: SectionLayout, fades: Map<number, SVGRectElement>) {
+  const [date, dress, rsvp, timer] = variant.curtains
   for (const node of scene.querySelectorAll<SVGElement>('[data-variant-layer]')) {
     const index = Number(node.dataset.variantLayer)
-    const curtain = variant.curtains.find(curtain => curtain.index === index)
-    const shift = sectionShift(variant, curtain?.top ?? variant.layers[index]!.centerY)
-    if (!curtain && !shift) continue
+    if (index === 0) {
+      node.setAttribute('height', String(layout.height))
+      continue
+    }
 
-    let transform = `translate(0 ${shift})`
+    const curtain = variant.curtains.find(curtain => curtain.index === index)
+    let transform: string
     if (curtain) {
       const { top, height } = curtain
-      const scale = (height - curtainTrim(height)) / height
-      transform = `translate(0 ${top + shift}) scale(1 ${scale}) translate(0 ${-top})`
+      const shift = curtainTrimShift(variant, top) +
+        (curtain === date ? 0 : layout.dressOffset) + (curtain === timer ? layout.rsvpOffset : 0)
+      transform = scaleSection(top, height, -curtainTrim(height), shift)
       fades.get(index)?.setAttribute('transform', transform)
+    } else if (node.id === 'Rectangle 47') {
+      const top = date.top + date.height
+      transform = scaleSection(top, dress.top - top, layout.dressOffset, curtainTrimShift(variant, top))
+    } else if (node.id === 'Rectangle 50') {
+      const top = rsvp.top + rsvp.height
+      transform = scaleSection(top, timer.top - top, layout.rsvpOffset, curtainTrimShift(variant, top) + layout.dressOffset)
+    } else {
+      const shift = layout.shift(variant.layers[index]!.centerY)
+      if (!shift) continue
+      transform = `translate(0 ${shift})`
     }
 
     const layer = sceneLayer(scene, node)
@@ -189,7 +208,7 @@ function fitPortrait(scene: Element, defs: Element, portrait: SVGRectElement, wi
   sceneLayer(scene, portrait).replaceWith(layer)
 }
 
-export function blendSectionBackgrounds(scene: Element, defs: Element, width: number, variant: WeddingVariant) {
+export function blendSectionBackgrounds(scene: Element, defs: Element, width: number, variant: WeddingVariant, layout: SectionLayout) {
   const hero = scene.querySelector<SVGRectElement>(heroSelector)
   if (hero) coverHero(scene, defs, hero, width, variant.width)
   const dateCurtain = scene.querySelector(dateCurtainSelector)
@@ -225,5 +244,5 @@ export function blendSectionBackgrounds(scene: Element, defs: Element, width: nu
     const top = Number(timerCurtain.getAttribute('y')) + Number(timerCurtain.getAttribute('height'))
     fitPortrait(scene, defs, portrait, width, top, variant.height - top)
   }
-  compactSections(scene, variant, fades)
+  positionSections(scene, variant, layout, fades)
 }

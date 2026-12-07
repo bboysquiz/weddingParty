@@ -3,13 +3,15 @@ import { nextTick, onUnmounted, ref, watch } from 'vue'
 import { animateAurora } from '../aurora'
 import { animateTextParallax } from '../parallax'
 import { blendSectionBackgrounds, sectionBackgroundSelector } from '../section-backgrounds'
-import { sectionShift } from '../section-spacing'
+import type { SectionLayout } from '../section-spacing'
 import type { WeddingVariant } from '../design/variant-types'
 import type { getCountdown } from '../invitation'
 
 const props = defineProps<{
   variant: WeddingVariant
+  layout: SectionLayout
   canvasWidth: number
+  scale: number
   countdown: ReturnType<typeof getCountdown>
   fullName: string
   nameScroll: number
@@ -86,7 +88,7 @@ function formatCountdown(scene: Element, variant: WeddingVariant, width: number)
   }
 }
 
-function centerHeroDate(svg: SVGSVGElement, frameWidth: number) {
+function positionHeroDateAndTitle(svg: SVGSVGElement, frameWidth: number, scale: number) {
   const day = svg.querySelector<SVGGraphicsElement>('[id="25"]')
   const month = svg.querySelector<SVGGraphicsElement>('[id="07"]')
   const heart = svg.querySelector('g[filter] > path[fill="#B2181F"]')?.closest<SVGGElement>('g')
@@ -96,7 +98,8 @@ function centerHeroDate(svg: SVGSVGElement, frameWidth: number) {
   const heartBox = heart.getBBox()
   const monthBox = month.getBBox()
   const center = frameWidth / 2
-  const rowCenter = dayBox.y + dayBox.height / 2
+  const rowHeight = Math.max(dayBox.height, heartBox.height, monthBox.height)
+  const rowCenter = 40 / scale + rowHeight / 2
   const gap = 21
   const parts = [
     { node: day, box: dayBox, x: center - heartBox.width / 2 - gap - dayBox.width / 2 },
@@ -107,10 +110,18 @@ function centerHeroDate(svg: SVGSVGElement, frameWidth: number) {
     const dx = x - box.x - box.width / 2
     const dy = rowCenter - box.y - box.height / 2
     node.setAttribute('transform', `translate(${dx} ${dy})`)
+    node.closest('[data-variant-layer]')?.setAttribute('data-static-position', '')
+  }
+
+  const title = svg.querySelector<SVGGElement>('g[id="Group 419"], g[id="Group 471"]')
+  if (title) {
+    const top = rowCenter + rowHeight / 2 + 37 / scale
+    title.setAttribute('transform', `translate(0 ${top - title.getBBox().y})`)
+    title.setAttribute('data-static-position', '')
   }
 }
 
-function centerHeroNames(svg: SVGSVGElement, frameWidth: number) {
+function positionHeroNames(svg: SVGSVGElement, frameWidth: number, scale: number) {
   const nikita = svg.querySelector<SVGGraphicsElement>('[id="Nikita &"]')
   const anna = svg.querySelector<SVGGraphicsElement>('[id="Anna"]')
   if (!nikita || !anna) return
@@ -119,16 +130,22 @@ function centerHeroNames(svg: SVGSVGElement, frameWidth: number) {
   const last = anna.getBBox()
   const gap = Math.round(first.height * 0.4)
   const left = (frameWidth - first.width - gap - last.width) / 2
-  const rowCenter = last.y + last.height / 2
+  const lift = 30 / scale
+  const rowCenter = last.y + last.height / 2 - lift
   nikita.setAttribute('transform', `translate(${left - first.x} ${rowCenter - first.y - first.height / 2})`)
-  anna.setAttribute('transform', `translate(${left + first.width + gap - last.x} 0)`)
+  anna.setAttribute('transform', `translate(${left + first.width + gap - last.x} ${-lift})`)
+  // Keep the names clear of the title's descenders when scrolling.
+  for (const name of [nikita, anna]) {
+    name.closest('[data-variant-layer]')?.setAttribute('data-static-position', '')
+  }
 }
 
-watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
+watch([() => props.variant, () => props.canvasWidth, () => props.scale, rasterScale], async () => {
   const version = ++renderVersion
   stopAurora()
   stopParallax()
   const variant = props.variant
+  const layout = props.layout
   if (!cache.has(variant.svg)) cache.set(variant.svg, fetch(variant.svg).then(response => {
     if (!response.ok) throw new Error(`Unable to load Figma frame ${variant.frame}`)
     return response.text()
@@ -139,13 +156,20 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   const svg = doc.documentElement
   svg.setAttribute('aria-hidden', 'true')
   svg.setAttribute('data-rendered-frame', String(variant.frame))
-  const height = variant.height + sectionShift(variant, variant.height)
+  const height = layout.height
   svg.setAttribute('width', String(props.canvasWidth))
   svg.setAttribute('height', String(height))
   svg.setAttribute('viewBox', `0 0 ${props.canvasWidth} ${height}`)
   const ratio = props.canvasWidth / variant.width
   const scene = Array.from(svg.children).find(node => node.localName === 'g')!
   const defs = svg.querySelector('defs')!
+  const frameClip = scene.getAttribute('clip-path')?.match(/url\(#(.+)\)/)?.[1]
+  const frameClipRect = frameClip ? doc.getElementById(frameClip)?.querySelector('rect') : null
+  frameClipRect?.setAttribute('width', String(props.canvasWidth))
+  frameClipRect?.setAttribute('height', String(height))
+  for (const index of variant.sectionText.dressLayers) {
+    scene.querySelector(`[data-variant-layer="${index}"]`)?.remove()
+  }
   formatCountdown(scene, variant, props.canvasWidth)
 
   // The name is dynamic SVG text at Figma's exact baseline. A real HTML input
@@ -179,9 +203,6 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   }
 
   if (ratio !== 1) {
-    const clipId = scene.getAttribute('clip-path')?.match(/url\(#(.+)\)/)?.[1]
-    const sceneClip = Array.from(defs.querySelectorAll('clipPath')).find(node => node.id === clipId)
-    sceneClip?.querySelector('rect')?.setAttribute('width', String(props.canvasWidth))
     for (const layer of Array.from(scene.children)) {
       const index = layer.hasAttribute('data-variant-layer') ? Number(layer.getAttribute('data-variant-layer')) : -1
       const background = variant.layers.find(item => item.index === index)?.background
@@ -212,7 +233,7 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
       use.setAttribute('transform', `matrix(${matrix.join(' ')})`)
     }
   }
-  blendSectionBackgrounds(scene, defs, props.canvasWidth, variant)
+  blendSectionBackgrounds(scene, defs, props.canvasWidth, variant, layout)
   // At fractional device scales, guard against filtering across tile borders.
   const pixelScale = rasterScale.value
   const fractionalScale = !Number.isInteger(pixelScale)
@@ -249,10 +270,10 @@ watch([() => props.variant, () => props.canvasWidth, rasterScale], async () => {
   updateCountdown()
   updateGuestName()
   const renderedSvg = host.value!.querySelector('svg')!
-  centerHeroDate(renderedSvg, variant.width)
-  centerHeroNames(renderedSvg, variant.width)
+  positionHeroDateAndTitle(renderedSvg, variant.width, props.scale)
+  positionHeroNames(renderedSvg, variant.width, props.scale)
   stopAurora = animateAurora(renderedSvg)
-  stopParallax = animateTextParallax(renderedSvg, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant)
+  stopParallax = animateTextParallax(renderedSvg, host.value!.closest<HTMLElement>('.wedding-canvas')!, variant, layout)
 }, { immediate: true })
 watch(() => props.countdown, updateCountdown, { flush: 'post' })
 watch([() => props.fullName, () => props.nameScroll], updateGuestName, { flush: 'post' })

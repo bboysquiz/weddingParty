@@ -68,6 +68,12 @@ for (const [frame, minWidth] of definitions) {
     node.setAttribute('data-variant-layer', String(index))
     return { index, id: node.getAttribute('id'), tag: node.localName, text: original.get(node.getAttribute('id'))?.textContent, attributes: Object.fromEntries(Array.from(node.attributes).filter(a => a.name !== 'd').map(a => [a.name, a.value])) }
   })
+  const layerById = new Map()
+  for (const [index, layer] of elements(scene).entries()) {
+    for (const node of all(layer)) {
+      if (node.hasAttribute('id')) layerById.set(node.getAttribute('id'), index)
+    }
+  }
   const svg = `/figma/variants/frame-${frame}.svg`
   write(path.join(root, 'public', svg.slice(1)), serializer.serializeToString(outlined))
   write(path.join(root, 'design/current-references', `frame-${frame}.svg`), serializer.serializeToString(plain))
@@ -87,7 +93,18 @@ for (const [frame, minWidth] of definitions) {
     const top = Math.round(attributes.transform ? Math.max(y, giftsBottom) : y)
     return [{ index, top, height: Math.round(y + height) - top }]
   }).sort((first, second) => first.top - second.top)
-  variants.push({ frame, minWidth, width, height, svg, timerLabels, curtains,
+  const textBounds = text => measured.layers[layerById.get(text.id)]
+  const [, venueStart] = textBounds(textInventory.find(text => text.text === '25.07.27'))
+  const [, arrivalTop, , arrivalHeight] = textBounds(textInventory.find(text => text.text === '16:00'))
+  const [, rsvpTop] = textBounds(textInventory.find(text => text.text.startsWith('планируете ли')))
+  const dressText = /^(dress(?: code)?|code|элегантность|романтизм|лаконичность|минимализм|утонченность|комфорт|расслабленность|креатив|выразительность)(?:\n|$)/
+  const sectionText = {
+    venueStart,
+    venueEnd: arrivalTop + arrivalHeight,
+    rsvpTop,
+    dressLayers: [...new Set(textInventory.filter(text => dressText.test(text.text)).map(text => layerById.get(text.id)))],
+  }
+  variants.push({ frame, minWidth, width, height, svg, timerLabels, curtains, sectionText,
     targets: targets.map(t => ({ ...t, ...measured?.targets.find(m => m.id === t.id),
       originalText: t.kind === 'name' ? t.originalText : undefined })),
     layers: layers.map(({ index, tag }) => {

@@ -31,6 +31,15 @@
         "height": 315
       }
     ],
+    "sectionText": {
+      "venueStart": 951.28,
+      "venueEnd": 1638.88,
+      "rsvpTop": 3181.8401,
+      "dressLayers": [
+        15,
+        16
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -495,6 +504,15 @@
         "height": 315
       }
     ],
+    "sectionText": {
+      "venueStart": 1042.28,
+      "venueEnd": 1729.88,
+      "rsvpTop": 3284.55,
+      "dressLayers": [
+        16,
+        17
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -949,6 +967,15 @@
         "height": 315
       }
     ],
+    "sectionText": {
+      "venueStart": 1165.1899,
+      "venueEnd": 1859.9899,
+      "rsvpTop": 3583.55,
+      "dressLayers": [
+        16,
+        18
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -1418,6 +1445,15 @@
         "height": 315
       }
     ],
+    "sectionText": {
+      "venueStart": 1152.1,
+      "venueEnd": 1885.1,
+      "rsvpTop": 3665.97,
+      "dressLayers": [
+        16,
+        18
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -1892,6 +1928,15 @@
         "height": 315
       }
     ],
+    "sectionText": {
+      "venueStart": 1262.92,
+      "venueEnd": 2074.32,
+      "rsvpTop": 4189.6802,
+      "dressLayers": [
+        16,
+        17
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑâ¨ÐºÐ°ÑÑÑ",
@@ -2351,6 +2396,22 @@
         "height": 348
       }
     ],
+    "sectionText": {
+      "venueStart": 1260.92,
+      "venueEnd": 2052.32,
+      "rsvpTop": 4239.21,
+      "dressLayers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
@@ -2905,6 +2966,22 @@
         "height": 444
       }
     ],
+    "sectionText": {
+      "venueStart": 1260.92,
+      "venueEnd": 2050.32,
+      "rsvpTop": 4283.21,
+      "dressLayers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",
@@ -3434,6 +3511,22 @@
         "height": 446
       }
     ],
+    "sectionText": {
+      "venueStart": 1364.92,
+      "venueEnd": 2150.32,
+      "rsvpTop": 4408.21,
+      "dressLayers": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
     "targets": [
       {
         "id": "Ð¾ÑÐºÑÑÑÑ ÐºÐ°ÑÑÑ",

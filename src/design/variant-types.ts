@@ -1,4 +1,5 @@
 export type Bounds = [number, number, number, number]
+type Curtain = { index: number; top: number; height: number }
 export interface DesignTarget {
   id: string
   kind: string
@@ -18,7 +19,8 @@ export interface WeddingVariant {
   height: number
   svg: string
   timerLabels: { fontSize: number; baseline: number }
-  curtains: { index: number; top: number; height: number }[]
+  curtains: [date: Curtain, dress: Curtain, rsvp: Curtain, timer: Curtain]
+  sectionText: { venueStart: number; venueEnd: number; rsvpTop: number; dressLayers: number[] }
   targets: DesignTarget[]
   layers: { index: number; background: boolean; centerY: number }[]
 }

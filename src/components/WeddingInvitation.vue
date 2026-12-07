@@ -4,7 +4,7 @@ import VariantArtwork from './VariantArtwork.vue'
 import exportedVariants from '../design/variants.json'
 import type { Bounds, DesignTarget, WeddingVariant } from '../design/variant-types'
 import { getCountdown, sendRsvp, type RsvpReply } from '../invitation'
-import { sectionShift } from '../section-spacing'
+import { getSectionLayout } from '../section-spacing'
 
 const variants = exportedVariants as unknown as WeddingVariant[]
 const viewportWidth = ref(window.innerWidth)
@@ -12,7 +12,8 @@ const availableWidth = ref(document.documentElement.clientWidth)
 const variant = computed(() => [...variants].reverse().find(item => viewportWidth.value >= item.minWidth) || variants[0]!)
 const scale = computed(() => Math.min(1, availableWidth.value / 320))
 const canvasWidth = computed(() => availableWidth.value / scale.value)
-const canvasHeight = computed(() => variant.value.height + sectionShift(variant.value, variant.value.height))
+const layout = computed(() => getSectionLayout(variant.value))
+const canvasHeight = computed(() => layout.value.height)
 const contentOffset = computed(() => (canvasWidth.value - variant.value.width) / 2)
 const fullName = ref('')
 const attendance = ref('')
@@ -50,7 +51,7 @@ const submitTarget = computed(() => target('submit'))
 const options = computed(() => variant.value.targets.filter(item => item.kind === 'attendance'))
 const contacts = computed(() => variant.value.targets.filter(item => item.kind === 'telegram'))
 function position([x, y, width, height]: Bounds) {
-  const top = y + sectionShift(variant.value, y + height / 2)
+  const top = y + layout.value.shift(y + height / 2)
   return { left: `${x + contentOffset.value}px`, top: `${top}px`, width: `${width}px`, height: `${height}px` }
 }
 const nameStyle = computed(() => {
@@ -62,7 +63,7 @@ const nameStyle = computed(() => {
 const replyMessageStyle = computed(() => {
   const [x, y, width, height] = submitTarget.value.bounds
   const messageWidth = Math.min(440, canvasWidth.value - 32)
-  const shift = sectionShift(variant.value, y + height / 2)
+  const shift = layout.value.shift(y + height / 2)
   return {
     top: `${y + height + 12 + shift}px`,
     left: `${x + contentOffset.value + (width - messageWidth) / 2}px`,
@@ -107,13 +108,24 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 <template>
   <div class="wedding-viewport" :style="{ height: `${canvasHeight * scale}px` }">
     <main class="wedding-canvas" :data-frame="variant.frame" :style="{ width: `${canvasWidth}px`, height: `${canvasHeight}px`, transform: `scale(${scale})` }" aria-label="Свадьба Никиты и Анны">
-      <VariantArtwork :variant="variant" :canvas-width="canvasWidth" :countdown="countdown" :full-name="fullName" :name-scroll="nameScroll" />
+      <VariantArtwork :variant="variant" :layout="layout" :canvas-width="canvasWidth" :scale="scale" :countdown="countdown" :full-name="fullName" :name-scroll="nameScroll" />
       <h1 class="sr-only">Wedding party — Nikita &amp; Anna</h1>
       <div class="sr-only">
         <p>дорогие друзья и родные! приглашаем вас разделить с нами радость и трепет дня нашей свадьбы</p>
         <p>25.07.27 — сбор гостей в 16:00. Сезоны в Social Club, ул. Рубинштейна, 40/11</p>
-        <h2>dress code</h2>
-        <p>элегантность, романтизм, лаконичность, минимализм, утонченность, комфорт, расслабленность, креатив, выразительность</p>
+      </div>
+      <section class="dress-code" :style="{ top: `${layout.dressTop}px`, '--edge-gutter': `${15 / scale}px` }" aria-labelledby="dress-code-title">
+        <h2 id="dress-code-title"><span>dress</span> <span>code</span></h2>
+        <dl>
+          <dt>цвет</dt>
+          <dd>любой, но без кричащих оттенков</dd>
+          <dt>стиль</dt>
+          <dd>минимализм, коктейль, вечерний шик</dd>
+          <dt>исключаем</dt>
+          <dd>повседневную/спортивную одежду<br />вычурные детали и аксессуары</dd>
+        </dl>
+      </section>
+      <div class="sr-only">
         <h2>подарки</h2>
         <p>не ломайте голову что подарить и как это довезти — с радостью примем подарки в конвертах с вложенными пожеланиями нашей семье</p>
       </div>
@@ -153,6 +165,43 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 .wedding-canvas { position: relative; isolation: isolate; transform-origin: top left; }
 .wedding-canvas :deep(.variant-artwork) { position: absolute; inset: 0; pointer-events: none; }
 .wedding-canvas :deep(.variant-artwork > svg) { display: block; }
+.dress-code {
+  position: absolute;
+  inset-inline: var(--edge-gutter);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--edge-gutter));
+  margin: 16px auto 0;
+  color: #ff8282;
+}
+.dress-code h2 {
+  display: grid;
+  justify-items: start;
+  width: 3.5em;
+  margin: 0 auto 24px;
+  font-size: clamp(80px, 10vw, 120px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.dress-code h2 span {
+  background: linear-gradient(#ea3030 10%, #951717 46%, #410908 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.dress-code h2 span:last-child {
+  justify-self: end;
+  margin-top: -0.27em;
+}
+.dress-code dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 13px clamp(12px, 25vw - 80px, 3.8em);
+  margin: 0;
+  font-size: clamp(12.5px, 2.4vw, 17px);
+  line-height: 1.4;
+}
+.dress-code dd { margin: 0; overflow-wrap: anywhere; }
 .wedding-hit, .wedding-name, .wedding-option { position: absolute; pointer-events: auto; }
 .wedding-hit { cursor: pointer; }
 .wedding-hit:focus-visible { outline: 1px solid #ce2424; outline-offset: 4px; }
