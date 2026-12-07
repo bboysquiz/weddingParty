@@ -115,14 +115,20 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
         <p>25.07.27 — сбор гостей в 16:00. Сезоны в Social Club, ул. Рубинштейна, 40/11</p>
       </div>
       <section class="dress-code" :style="{ top: `${layout.dressTop}px`, '--edge-gutter': `${15 / scale}px` }" aria-labelledby="dress-code-title">
-        <h2 id="dress-code-title"><span>dress</span> <span>code</span></h2>
+        <h2 id="dress-code-title">dress code</h2>
         <dl>
-          <dt>цвет</dt>
-          <dd>любой, но без кричащих оттенков</dd>
-          <dt>стиль</dt>
-          <dd>минимализм, коктейль, вечерний шик</dd>
-          <dt>исключаем</dt>
-          <dd>повседневную/спортивную одежду<br />вычурные детали и аксессуары</dd>
+          <div>
+            <dt>цвет</dt>
+            <dd>любой, но без кричащих оттенков</dd>
+          </div>
+          <div>
+            <dt>стиль</dt>
+            <dd>минимализм, коктейль, вечерний шик</dd>
+          </div>
+          <div>
+            <dt>исключаем</dt>
+            <dd>повседневную/спортивную одежду<br />броские детали и аксессуары</dd>
+          </div>
         </dl>
       </section>
       <div class="sr-only">
@@ -190,40 +196,43 @@ const countdownDescription = computed(() => `${countdown.value.days} дней, $
 .dress-code {
   position: absolute;
   inset-inline: var(--edge-gutter);
-  width: max-content;
-  max-width: calc(100% - 2 * var(--edge-gutter));
-  margin: 16px auto 0;
+  margin-top: 16px;
+  container-type: inline-size;
+  text-align: center;
   color: #ff8282;
 }
-.dress-code h2 {
-  display: grid;
-  justify-items: start;
-  width: 3.5em;
-  margin: 0 auto 24px;
-  font-size: clamp(80px, 10vw, 120px);
+.dress-code h2,
+.dress-code dt {
+  width: fit-content;
+  margin-inline: auto;
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.04em;
-}
-.dress-code h2 span {
   background: linear-gradient(#ea3030 10%, #951717 46%, #410908 92%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
-.dress-code h2 span:last-child {
-  justify-self: end;
-  margin-top: -0.27em;
+.dress-code h2 {
+  margin-block: 0 26px;
+  font-size: min(clamp(80px, 10vw, 120px), 21cqi);
+  white-space: nowrap;
 }
 .dress-code dl {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  gap: 13px clamp(12px, 25vw - 80px, 3.8em);
   margin: 0;
-  font-size: clamp(12.5px, 2.4vw, 17px);
+  font-size: clamp(12.5px, 1.8vw, 17px);
   line-height: 1.4;
 }
-.dress-code dd { margin: 0; overflow-wrap: anywhere; }
+.dress-code dt { font-size: clamp(39px, 8vw, 60px); }
+.dress-code dd { margin: 11px 0 0; overflow-wrap: anywhere; }
+.dress-code dl > div + div::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 15px auto 5px;
+  background: url('/figma/hero-heart.svg') center / contain no-repeat;
+}
 .wedding-hit, .wedding-name, .wedding-option { position: absolute; pointer-events: auto; }
 .wedding-hit { cursor: pointer; }
 .wedding-hit:focus-visible { outline: 1px solid #ce2424; outline-offset: 4px; }
